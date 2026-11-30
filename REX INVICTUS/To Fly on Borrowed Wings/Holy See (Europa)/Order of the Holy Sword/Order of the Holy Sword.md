@@ -23,6 +23,6 @@ Papal order that leads the neutral Purification Unit in Paris.
 
 ## Characters
 
-- [[Father Ignacio]]: Aragonese
+- [[Father Ignacio]]: Hispanian
 
 > Source: character roster section 7 and profiles, thread "Build new story section in vault", 2026-11-26.

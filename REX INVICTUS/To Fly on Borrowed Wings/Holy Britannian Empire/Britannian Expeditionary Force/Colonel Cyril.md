@@ -51,7 +51,7 @@ Not stated. The Britannian high command had suppressed news of the defeat at Sev
 
 ## Personality
 
-- Arrogant and contemptuous: calls the Aragonese "farmers" and the Saxons "barbarians", dismisses holding the town as "a fool's dream" (ch 96).
+- Arrogant and contemptuous: calls the Hispanian "farmers" and the Saxons "barbarians", dismisses holding the town as "a fool's dream" (ch 96).
 - Confident to the point of complacency: "I intend to be drinking Saxon coffee in the town's castle before lunch" (ch 96).
 - Brittle under shock: thrown from his rearing horse, he shrieks that "Saxon Mages have never appeared on the front line!" (ch 97).
 
@@ -65,7 +65,7 @@ Not stated. The Britannian high command had suppressed news of the defeat at Sev
 
 ## Relationships
 
-- [[Gabriel Jagdfeld]] - unwitting opponent whose regiment is destroyed by guns Britannia supplied to Aragon, now guided by [[Gabriel Jagdfeld]] (ch 96-97).
+- [[Gabriel Jagdfeld]] - unwitting opponent whose regiment is destroyed by guns Britannia supplied to Hispania, now guided by [[Gabriel Jagdfeld]] (ch 96-97).
 - [[Major Navarro]] - the captured gunner whose cannons wreck his regiment (no direct contact).
 
 ---

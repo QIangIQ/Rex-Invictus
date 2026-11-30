@@ -35,7 +35,7 @@ updated: 2026-11-26
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Young messenger of the Saxon army; escorts [[Gabriel Jagdfeld]] to the 1st Battalion, 33rd Infantry Regiment in Aragon (ch5, ch7).
+- Young messenger of the Saxon army; escorts [[Gabriel Jagdfeld]] to the 1st Battalion, 33rd Infantry Regiment in Hispania (ch5, ch7).
 
 ---
 
@@ -48,7 +48,7 @@ Not stated.
 ## Personality
 
 - Talkative, energetic, full of youthful vigor; opens up once he sees [[Gabriel Jagdfeld]] has no airs (ch5).
-- Repeats the official line about why Saxony is in Aragon (breaking the energy monopoly), showing army propaganda reaches ordinary soldiers (ch5).
+- Repeats the official line about why Saxony is in Hispania (breaking the energy monopoly), showing army propaganda reaches ordinary soldiers (ch5).
 - Subdued by the camp's dull mood (ch7); excitedly guesses [[Gabriel Jagdfeld]] is no ordinary person.
 
 ---

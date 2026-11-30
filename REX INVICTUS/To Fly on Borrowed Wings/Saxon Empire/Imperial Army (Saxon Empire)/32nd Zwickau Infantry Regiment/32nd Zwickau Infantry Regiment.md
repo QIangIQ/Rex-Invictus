@@ -11,7 +11,7 @@ updated: 2026-11-26
 
 **[[32nd Zwickau Infantry Regiment]]** is a faction hub of [[To Fly on Borrowed Wings]].
 
-Saxon line regiment of the Aragon expedition (called the 33rd in some early chapters). Gabriel serves in its 1st Battalion as platoon leader and then 1st Company commander (ch1-111).
+Saxon line regiment of the Hispania expedition (called the 33rd in some early chapters). Gabriel serves in its 1st Battalion as platoon leader and then 1st Company commander (ch1-111).
 
 ---
 

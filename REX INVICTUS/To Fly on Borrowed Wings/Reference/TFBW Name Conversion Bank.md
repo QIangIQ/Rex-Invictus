@@ -55,10 +55,10 @@ Naming rule used: new names match the nationality, era and form of the old one (
 | Male Side Character 29 | Jonas | Jonas | [[Lorenz (Saxon officer)]] | renamed | Jonas → Lorenz | Saxon |
 | Male Side Character 30 | Hoche Kruger | Hoche Kruger | [[Gottfried Dahlke]] | renamed | Hoche → Gottfried; Kruger → Dahlke | Saxon |
 | Male Side Character 31 | Karl von Kruger | Karl von Kruger | [[Kaspar von Ritzow]] | renamed | Karl → Kaspar; Kruger → Ritzow | Saxon |
-| Male Side Character 32 | Father Francisco | Father Francisco | [[Father Ignacio]] | renamed | Francisco → Ignacio | Aragonese |
+| Male Side Character 32 | Father Francisco | Father Francisco | [[Father Ignacio]] | renamed | Francisco → Ignacio | Hispanian |
 | Male Side Character 33 | Pierre de Cuvier | Pierre de Cuvier | [[Gaston de Lusignac]] | renamed | Pierre → Gaston; Cuvier → Lusignac | Gallic |
 | Male Side Character 34 | West-Lucia chemistry professor | West-Lucia chemistry professor | [[West-Lucia chemistry professor]] | unnamed, label kept | - | West-Lucian |
-| Male Side Character 35 | Juan de Rivera | Juan de Rivera | [[Rodrigo de Ayala]] | renamed | Juan → Rodrigo; Rivera → Ayala | Aragonese |
+| Male Side Character 35 | Juan de Rivera | Juan de Rivera | [[Rodrigo de Ayala]] | renamed | Juan → Rodrigo; Rivera → Ayala | Hispanian |
 | Male Side Character 36 | Colonel Erwin | Colonel Erwin | [[Colonel Reginald]] | renamed | Erwin → Reginald | Britannian |
 | Male Side Character 37 | Pops | Pops | [[Gaffer (Spell Jaeger captain)]] | renamed | Pops → Gaffer | Britannian |
 | Side Character 1 | Raven | Raven | [[Kestrel (Britannian intelligence)]] | renamed | Raven → Kestrel | Britannian |
@@ -75,7 +75,7 @@ Naming rule used: new names match the nationality, era and form of the old one (
 | Male Side Character 48 | Erik | Erik | [[Kurt (Saxon private)]] | renamed | Erik → Kurt | Saxon |
 | Female Side Character 5 | Madam Hauser | Madam Hauser | [[Madam Reinholt]] | renamed | Hauser → Reinholt | Saxon |
 | Male Side Character 49 | Barnes | Barnes | [[Benno Reinholt]] | renamed | Barnes → Benno | Saxon |
-| Male Side Character 50 | Major García | Major García | [[Major Navarro]] | renamed | García → Navarro; Garcia → Navarro | Aragonese |
+| Male Side Character 50 | Major García | Major García | [[Major Navarro]] | renamed | García → Navarro; Garcia → Navarro | Hispanian |
 | Male Side Character 51 | Colonel Lionel | Colonel Lionel | [[Colonel Cyril]] | renamed | Lionel → Cyril | Britannian |
 | Male Side Character 52 | Mihai Popescu | Mihai Popescu | [[Radu Vlădescu]] | renamed | Mihai → Radu; Popescu → Vlădescu | Romanian |
 | Male Side Character 53 | Jean-Clément Fournier | Jean-Clément Fournier | [[Henri-Auguste Delmas]] | renamed | Jean-Clément → Henri-Auguste; Fournier → Delmas | Gallic |
@@ -112,11 +112,11 @@ Naming rule used: new names match the nationality, era and form of the old one (
 | Male Side Character 80 | Captain Simon | Captain Simon | [[Captain Dvořáček]] | renamed | Simon → Dvořáček | Czech |
 | Male Side Character 81 | Ivan Petrov | Ivan Petrov | [[Stoyan Marinov]] | renamed | Ivan → Stoyan; Petrov → Marinov | Bulgarian |
 | Male Side Character 82 | Pope Fenlake IV | Pope Fenlake IV | [[Pope Clement XV]] | renamed | Fenlake IV → Clement XV; Fenlake → Clement | Papal |
-| Male Side Character 83 | Guerrero | Guerrero | [[Valdés (Falkenstein butler)]] | renamed | Guerrero → Valdés | Aragonese-born (Saxon service) |
+| Male Side Character 83 | Guerrero | Guerrero | [[Valdés (Falkenstein butler)]] | renamed | Guerrero → Valdés | Hispanian-born (Saxon service) |
 | Male Side Character 84 | Corporal Jonah | Corporal Jonah | [[Corporal Jost]] | renamed | Jonah → Jost | Saxon |
 | Male Side Character 85 | Schmidt (messenger) | Schmidt (messenger) | [[Seidel (messenger)]] | renamed | Schmidt → Seidel | Saxon |
-| Male Side Character 86 | Daniel | Daniel | [[Mateo (Aragonese conscript)]] | renamed | Daniel → Mateo | Aragonese |
-| Male Side Character 87 | Major Álvaro | Major Álvaro | [[Major Íñigo]] | renamed | Álvaro → Íñigo; Alvaro → Inigo | Aragonese |
+| Male Side Character 86 | Daniel | Daniel | [[Mateo (Hispanian conscript)]] | renamed | Daniel → Mateo | Hispanian |
+| Male Side Character 87 | Major Álvaro | Major Álvaro | [[Major Íñigo]] | renamed | Álvaro → Íñigo; Alvaro → Inigo | Hispanian |
 | Male Side Character 88 | Brad | Brad | [[Clive (Highland apprentice)]] | renamed | Brad → Clive | Britannian |
 | Male Side Character 89 | Colonel Henry | Colonel Henry | [[Colonel Godfrey]] | renamed | Henry → Godfrey | Britannian |
 | Male Side Character 90 | Carter | Carter | [[Tanner (Highland apprentice)]] | renamed | Carter → Tanner | Britannian |
@@ -168,7 +168,7 @@ Naming rule used: new names match the nationality, era and form of the old one (
 | Male Side Character 133 | Gerrard | Gerrard | [[Pritchard (footballer)]] | renamed | Gerrard → Pritchard | Britannian |
 | Male Side Character 134 | Owen | Owen | [[Haworth (footballer)]] | renamed | Owen → Haworth | Britannian |
 | Male Side Character 135 | Heskey | Heskey | [[Dakin (footballer)]] | renamed | Heskey → Dakin | Britannian |
-| Female Side Character 8 | Three Aragon girls | Three Aragon girls | [[Three Aragon girls (Seville)]] | unnamed, label kept | - | Aragonese |
+| Female Side Character 8 | Three Hispanian girls | Three Hispanian girls | [[Three Hispanian girls (Seville)]] | unnamed, label kept | - | Hispanian |
 | Male Side Character 136 | Richard von Eltztal | Richard von Eltztal | [[Ulrich von Elsterau]] | renamed | Richard → Ulrich; Eltztal → Elsterau | Saxon |
 | Male Side Character 137 | Florian von Schwarzenberg | Florian von Schwarzenberg | [[Valentin von Hohenfels]] | renamed | Florian → Valentin; Schwarzenberg → Hohenfels | Saxon |
 | Male Side Character 138 | Sebastian von Meissen | Sebastian von Meissen | [[Benedikt von Wurzen]] | renamed | Sebastian → Benedikt; Meissen → Wurzen | Saxon |

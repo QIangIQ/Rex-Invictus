@@ -11,7 +11,7 @@ updated: 2026-11-26
 
 **[[International Brigades (Europa)]]** is a faction hub of [[To Fly on Borrowed Wings]].
 
-Volunteer brigades fighting beside the Saxon expeditionary force in Aragon, including the West-Lucia (Western Rus) contingent.
+Volunteer brigades fighting beside the Saxon expeditionary force in Hispania, including the West-Lucia (Western Rus) contingent.
 
 ---
 

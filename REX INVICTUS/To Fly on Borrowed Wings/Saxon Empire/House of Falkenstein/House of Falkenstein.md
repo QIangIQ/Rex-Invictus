@@ -28,6 +28,6 @@ Therese von Falkenstein's household and the Empire's largest radiant crystal con
 - [[Magdalena (Falkenstein head maid)]]: Saxon
 - [[Stahl (manor guard)]]: Saxon
 - [[Therese von Falkenstein]]: Saxon
-- [[Valdés (Falkenstein butler)]]: Aragonese-born (Saxon service)
+- [[Valdés (Falkenstein butler)]]: Hispanian-born (Saxon service)
 
 > Source: character roster section 7 and profiles, thread "Build new story section in vault", 2026-11-26.

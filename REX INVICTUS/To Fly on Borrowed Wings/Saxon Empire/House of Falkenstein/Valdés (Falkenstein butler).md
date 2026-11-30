@@ -10,7 +10,7 @@ tags:
 type: character
 status: reference
 story: "[[To Fly on Borrowed Wings]]"
-nationality: "Aragonese-born (Saxon service)"
+nationality: "Hispanian-born (Saxon service)"
 gender: male
 first_appearance: "ch328"
 draft_tag: "Male Side Character 83"
@@ -86,7 +86,7 @@ Not stated after ch328.
 - **Story:** [[To Fly on Borrowed Wings]]
 - **Faction:** Saxon Empire (private service)
 - **Placement:** [[Saxon Empire]] > [[House of Falkenstein]]
-- **Nationality:** Aragonese-born (Saxon service)
+- **Nationality:** Hispanian-born (Saxon service)
 - **Gender:** male
 - **First appearance:** ch328
 - **Origin:** Original character, renamed on 2026-11-26

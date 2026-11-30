@@ -52,7 +52,7 @@ Known in the story as:
 
 ## Background
 
-- Burly with a handlebar mustache; lacks promotion seniority (ch425). He was brigade commander when [[Gabriel Jagdfeld]] was drawn into the Aragonese Civil War (ch424). Not clearly a real historical person.
+- Burly with a handlebar mustache; lacks promotion seniority (ch425). He was brigade commander when [[Gabriel Jagdfeld]] was drawn into the Hispanian Civil War (ch424). Not clearly a real historical person.
 
 ---
 

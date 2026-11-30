@@ -46,7 +46,7 @@ updated: 2026-11-26
 
 ## Personality
 
-- Arrogant and contemptuous of allies; says in stiff Aragonese "Watch closely, peasants. Next, you'll witness how a real war is fought" (ch53). Loses his head under pressure, grabbing a messenger's collar (ch54) and refusing retreat: "The army of our Holy Britannian Empire must never retreat in front of these peasants!" (ch54).
+- Arrogant and contemptuous of allies; says in stiff Hispanian "Watch closely, peasants. Next, you'll witness how a real war is fought" (ch53). Loses his head under pressure, grabbing a messenger's collar (ch54) and refusing retreat: "The army of our Holy Britannian Empire must never retreat in front of these peasants!" (ch54).
 
 ---
 
@@ -58,8 +58,8 @@ updated: 2026-11-26
 
 ## Relationships
 
-- [[Ainsley (Highland High Mentor)]] - fellow expeditionary leader; mildly rebukes his insult to the Aragonese (ch53) and confers with him when the attack collapses (ch54).
-- General José Sanjurjo (real historical name) - Aragonese ally he humiliates; the Britannians take over the assault (ch53).
+- [[Ainsley (Highland High Mentor)]] - fellow expeditionary leader; mildly rebukes his insult to the Hispanian (ch53) and confers with him when the attack collapses (ch54).
+- General José Sanjurjo (real historical name) - Hispanian ally he humiliates; the Britannians take over the assault (ch53).
 - [[Colonel Bertram]] - fellow Britannian colonel, killed in the first duel; the news stuns him (ch54).
 
 ---

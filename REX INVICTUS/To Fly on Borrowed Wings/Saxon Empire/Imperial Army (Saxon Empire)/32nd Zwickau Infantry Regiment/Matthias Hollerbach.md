@@ -63,7 +63,7 @@ Known in the story as:
 
 ## Abilities
 
-- Rifleman with Gew.98 (ch93); bayonet fighting; did not gain magic (ch65). Tries and fails to speak Aragon to a farmer (ch19).
+- Rifleman with Gew.98 (ch93); bayonet fighting; did not gain magic (ch65). Tries and fails to speak Hispanian to a farmer (ch19).
 
 ---
 

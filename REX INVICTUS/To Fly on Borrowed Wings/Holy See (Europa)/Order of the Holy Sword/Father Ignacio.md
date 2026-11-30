@@ -10,7 +10,7 @@ tags:
 type: character
 status: reference
 story: "[[To Fly on Borrowed Wings]]"
-nationality: "Aragonese"
+nationality: "Hispanian"
 gender: male
 first_appearance: "ch 356"
 draft_tag: "Male Side Character 32"
@@ -89,7 +89,7 @@ Alive as of ch371; later fate not stated.
 - **Story:** [[To Fly on Borrowed Wings]]
 - **Faction:** Holy See (Order of the Holy Sword)
 - **Placement:** [[Holy See (Europa)]] > [[Order of the Holy Sword]]
-- **Nationality:** Aragonese
+- **Nationality:** Hispanian
 - **Gender:** male
 - **First appearance:** ch 356
 - **Origin:** Original character, renamed on 2026-11-26

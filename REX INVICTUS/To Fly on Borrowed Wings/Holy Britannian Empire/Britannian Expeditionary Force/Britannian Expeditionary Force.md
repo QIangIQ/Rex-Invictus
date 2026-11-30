@@ -11,7 +11,7 @@ updated: 2026-11-26
 
 **[[Britannian Expeditionary Force]]** is a faction hub of [[To Fly on Borrowed Wings]].
 
-Britannian field army units, Knight orders and colonial legions facing the Saxons in Aragon and on the Western Front.
+Britannian field army units, Knight orders and colonial legions facing the Saxons in Hispania and on the Western Front.
 
 ---
 

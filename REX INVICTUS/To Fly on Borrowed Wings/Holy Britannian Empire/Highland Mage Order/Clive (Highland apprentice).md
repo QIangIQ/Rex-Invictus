@@ -39,13 +39,13 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Apprentice Mage of the Britannian High-Level Mage [[Ainsley (Highland High Mentor)]], one of three hand-picked apprentices brought to Aragon (ch55). Killed before ch55; only mentioned posthumously.
+- Apprentice Mage of the Britannian High-Level Mage [[Ainsley (Highland High Mentor)]], one of three hand-picked apprentices brought to Hispania (ch55). Killed before ch55; only mentioned posthumously.
 
 ---
 
 ## Background
 
-- Brought to Aragon so overseas combat experience would help his promotion, as with the other apprentices (ch55). Nothing else stated.
+- Brought to Hispania so overseas combat experience would help his promotion, as with the other apprentices (ch55). Nothing else stated.
 
 ---
 

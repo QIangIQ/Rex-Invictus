@@ -10,7 +10,7 @@ tags:
 type: character
 status: reference
 story: "[[To Fly on Borrowed Wings]]"
-nationality: "Aragonese"
+nationality: "Hispanian"
 gender: male
 first_appearance: "ch 91"
 draft_tag: "Male Side Character 50"
@@ -18,7 +18,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Major Navarro]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Aragon]] of the [[Kingdom of Aragon]].
+**[[Major Navarro]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Hispania]] of the [[Kingdom of Hispania]].
 
 Known in the story as:
 
@@ -29,7 +29,7 @@ Known in the story as:
 ## Hierarchical Placement
 
 - [[To Fly on Borrowed Wings]]
-    - [[Kingdom of Aragon]]
+    - [[Kingdom of Hispania]]
         - [[Major Navarro]]
 
 ---
@@ -38,8 +38,8 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Major, commander of the Magic Crystal Cannon Battalion of the Aragonese Kingdom Army, coordinating the artillery defense of San Lorenzo de la Parrilla (ch 91).
-- Captured when [[Gabriel Jagdfeld]] takes the town and forced to operate his six Magic Crystal Cannons for the Saxons (ch 96). Speaks Aragonese.
+- Major, commander of the Magic Crystal Cannon Battalion of the Hispanian Kingdom Army, coordinating the artillery defense of San Lorenzo de la Parrilla (ch 91).
+- Captured when [[Gabriel Jagdfeld]] takes the town and forced to operate his six Magic Crystal Cannons for the Saxons (ch 96). Speaks Hispanian.
 
 ---
 
@@ -87,9 +87,9 @@ Not stated after ch 96 (presumably a prisoner of war).
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Kingdom of Aragon (Kingdom Army)
-- **Placement:** [[Kingdom of Aragon]]
-- **Nationality:** Aragonese
+- **Faction:** Kingdom of Hispania (Kingdom Army)
+- **Placement:** [[Kingdom of Hispania]]
+- **Nationality:** Hispanian
 - **Gender:** male
 - **First appearance:** ch 91
 - **Origin:** Original character, renamed on 2026-11-26

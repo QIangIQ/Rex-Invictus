@@ -64,7 +64,7 @@ Known in the story as:
 
 ## Background
 
-- Family man with a wife and children at home (ch103, ch301). Veteran of the Aragon campaign. Earlier life: not stated.
+- Family man with a wife and children at home (ch103, ch301). Veteran of the Hispania campaign. Earlier life: not stated.
 
 ---
 

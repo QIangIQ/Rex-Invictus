@@ -11,7 +11,7 @@ tags:
 type: character
 status: reference
 story: "[[To Fly on Borrowed Wings]]"
-nationality: "Aragonese"
+nationality: "Hispanian"
 gender: male
 first_appearance: "ch 91"
 draft_tag: "Male Side Character 87"
@@ -19,7 +19,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Major Íñigo]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Aragon]] of the [[Kingdom of Aragon]].
+**[[Major Íñigo]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Hispania]] of the [[Kingdom of Hispania]].
 
 Known in the story as:
 
@@ -31,7 +31,7 @@ Known in the story as:
 ## Hierarchical Placement
 
 - [[To Fly on Borrowed Wings]]
-    - [[Kingdom of Aragon]]
+    - [[Kingdom of Hispania]]
         - [[Major Íñigo]]
 
 ---
@@ -40,13 +40,13 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Major, commander of the Kingdom Army Infantry Battalion holding San Lorenzo de la Parrilla, in a regiment led by a Lieutenant Colonel (32nd Infantry Regiment per ch94). Aragonese. Appears ch91, captured ch94.
+- Major, commander of the Kingdom Army Infantry Battalion holding San Lorenzo de la Parrilla, in a regiment led by a Lieutenant Colonel (32nd Infantry Regiment per ch94). Hispanian. Appears ch91, captured ch94.
 
 ---
 
 ## Background
 
-- Not stated beyond his post. His garrison had lost its mage cannon-spotter when the Britannians pressed Aragon's High Command to pull all mages back to Madrid (ch91).
+- Not stated beyond his post. His garrison had lost its mage cannon-spotter when the Britannians pressed Hispania's High Command to pull all mages back to Madrid (ch91).
 
 ---
 
@@ -85,9 +85,9 @@ Known in the story as:
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Kingdom of Aragon (Kingdom Army)
-- **Placement:** [[Kingdom of Aragon]]
-- **Nationality:** Aragonese
+- **Faction:** Kingdom of Hispania (Kingdom Army)
+- **Placement:** [[Kingdom of Hispania]]
+- **Nationality:** Hispanian
 - **Gender:** male
 - **First appearance:** ch 91
 - **Origin:** Original character, renamed on 2026-11-26

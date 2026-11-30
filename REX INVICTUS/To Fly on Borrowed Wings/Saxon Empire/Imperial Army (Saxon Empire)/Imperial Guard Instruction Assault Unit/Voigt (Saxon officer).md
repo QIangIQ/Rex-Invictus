@@ -51,7 +51,7 @@ Known in the story as:
 
 ## Background
 
-- Veteran of the Aragon campaign. The name is a football-player joke (the Christmas match uses similar names). Earlier life: not stated.
+- Veteran of the Hispania campaign. The name is a football-player joke (the Christmas match uses similar names). Earlier life: not stated.
 
 ---
 

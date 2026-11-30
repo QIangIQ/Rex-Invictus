@@ -42,7 +42,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Bearded commander in the International Brigades ("Eastern Europa Brigade, 2nd Regiment, 1st Battalion"), a volunteer fighting alongside Saxon forces in Aragon (ch33-50). Not Saxon; from the "West-Lucia Provisional National Government".
+- Bearded commander in the International Brigades ("Eastern Europa Brigade, 2nd Regiment, 1st Battalion"), a volunteer fighting alongside Saxon forces in Hispania (ch33-50). Not Saxon; from the "West-Lucia Provisional National Government".
 
 ---
 

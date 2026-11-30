@@ -38,7 +38,7 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | Helmuth von Moltke the Younger | REAL | Helmuth von Moltke (1848-1916), Chief of the General Staff 1906-1914 and formerly aide-de-camp to Wilhelm II. He was really replaced after the Marne in September 1914 and died in June 1916. The novel keeps him as Chief into May 1915 and makes him 68 (he was really 66 in 1914). |
 | Erich von Falkenhayn | REAL | Erich von Falkenhayn (1861-1922), Prussian War Minister 1913-1915 and Chief of the General Staff from September 1914. The novel uses only his War Minister role; it skips his succession to Moltke because Moltke stays in office. In reality he also led the 1916 Romanian campaign. |
 | Theobald von Bethmann Hollweg | REAL | Theobald von Bethmann Hollweg (1856-1921), Chancellor 1909-1917. His role largely matches; the Luminite vein and the 'Greater Saxony' scheming are invented. |
-| Maximilian von Prittwitz | REAL | Maximilian von Prittwitz (1848-1917) commanded the 8th Army in East Prussia and was relieved in August 1914 after Gumbinnen. The novel moves his failure and relief to the Aragon expedition in early 1914. |
+| Maximilian von Prittwitz | REAL | Maximilian von Prittwitz (1848-1917) commanded the 8th Army in East Prussia and was relieved in August 1914 after Gumbinnen. The novel moves his failure and relief to the Hispania expedition in early 1914. |
 | Hans von Seeckt | REAL | Hans von Seeckt (1866-1936), full name Johannes Friedrich Leopold. In 1914 he was a colonel and chief of staff of III Corps, and in 1915 chief of staff of Mackensen's 11th Army. The novel makes him a Lieutenant General and gives him two children, Konrad and [[Eugenia von Seeckt]]; in reality he had none of his own. |
 | Erich Ludendorff | REAL | Erich Ludendorff (1865-1937). At Liège he really did take over the 14th Brigade after Wussow was killed (6 August 1914). He was then sent east to Tannenberg; the novel instead keeps him in the West at Charleroi, Arras and Amiens. |
 | Karl von Bülow | REAL | Karl von Bülow (1846-1921) commanded the 2nd Army in 1914. The novel makes him 66 (he was really 68). |
@@ -76,7 +76,7 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | Oskar Potiorek | REAL | Oskar Potiorek (1853-1933), Governor of Bosnia. He was in the car at Sarajevo. |
 | István Tisza | REAL | István Tisza (1861-1918), Hungarian Prime Minister 1913-1917, assassinated in 1918. The kidnapping is invented. |
 | Queen Victoria | REAL | Victoria (1819-1901) really died in 1901. Her age of 94 in 1914 matches her real birth year. The novel keeps her alive and magically young, still the grandmother of the Kaiser figure. |
-| Douglas Haig | REAL | Douglas Haig (1861-1928) commanded I Corps of the BEF in 1914 and became BEF commander in December 1915. His Aragon command is invented. |
+| Douglas Haig | REAL | Douglas Haig (1861-1928) commanded I Corps of the BEF in 1914 and became BEF commander in December 1915. His Hispania command is invented. |
 | Sir John French | REAL | John French (1852-1925), BEF commander from August 1914 to December 1915. Mackensen as his 'colonial adversary' is invented. |
 | Sir Edward Grey | REAL | Edward Grey (1862-1933), Foreign Secretary 1905-1916. His role matches. |
 | H. H. Asquith | REAL | H. H. Asquith (1852-1928), Prime Minister 1908-1916. His role matches. |
@@ -122,7 +122,7 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | Captain Marwitz | UNSURE | The surname matches the real cavalry general Georg von der Marwitz (II Cavalry Corps, 1914), but a Captain and liaison is a very different role. It may be a homage or a coincidence. |
 | General Horatio Smith | UNSURE | No real general of this name was found. He may be the other half of a split Smith-Dorrien, given the Smith/Dorrien pairing, but that is unconfirmed. |
 | Prince of Wales | UNSURE | Unnamed. The real Prince of Wales in 1914 was Edward (later Edward VIII), but with Victoria still reigning the title holder here could be someone else. The colonial governorship is invented. |
-| Crown Prince Alfonso of Aragon | UNSURE | The real Spanish king in 1914 was Alfonso XIII, and Ferdinand VII (died 1833) is a real former king. Whether this claimant is meant to be Alfonso XIII, or the 'Ferdinand VII' here is meant to be the real one, is unclear. |
+| Crown Prince Alfonso of Hispania | UNSURE | The real Spanish king in 1914 was Alfonso XIII, and Ferdinand VII (died 1833) is a real former king. Whether this claimant is meant to be Alfonso XIII, or the 'Ferdinand VII' here is meant to be the real one, is unclear. |
 | Ernst August, Duke of Brunswick | UNSURE | The real Ernest Augustus (1887-1953), who married Wilhelm II's daughter in 1913, was too young to have led a past colonial campaign. Whether this is the same man as the 'Ernest Augustus III' in Albert II's entry is unclear. The Brunswick Hussars really wore the death's head. |
 | Ferdinand VII | UNSURE | The name of a real Spanish king (died 1833). In 1914 the real king was Alfonso XIII, so it is unclear who is meant. |
 | [[Gabriel Jagdfeld]] | OC | Original protagonist; no historical counterpart. |
@@ -172,7 +172,7 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | [[Pope Clement XV]] | OC | Invented. The real pope from September 1914 was Benedict XV. |
 | [[Rodrigo de Ayala]] | OC | Original. The surname is shared with the Primo de Rivera family, but no link is drawn. |
 | Majors [[Major Íñigo]] and [[Major Navarro]] | OC | Original. |
-| [[Mateo (Aragonese conscript)]] | OC | Original. |
+| [[Mateo (Hispanian conscript)]] | OC | Original. |
 | [[Ainsley (Highland High Mentor)]] | OC | Original. |
 | [[Clive (Highland apprentice)]] | OC | Original. |
 | Colonels Godfrey and [[Colonel Bertram]] | OC | Original. |
@@ -247,14 +247,14 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | [[Vojtěch (Bohemian conscript)]] | OC | Original. |
 | [[Stoyan Marinov]] | OC | Original. |
 | [[Salvatore (Neapolitan priest)]], [[Matteo (Neapolitan priest)]] | OC | Original. |
-| [[Three Aragon girls (Seville)]] | OC | Original (unnamed). |
+| [[Three Hispanian girls (Seville)]] | OC | Original (unnamed). |
 | [[Ulrich von Elsterau]], Hohenfels, Wurzen | OC | Original walk-ons with noble-sounding names. |
 
 ---
 
 ## 1. Premise and protagonist background
 
-**Setting.** The story is an alternate-history Europe ("Europa") on the eve of and during the First World War, with D&D-style magic and "magitech" (ch5-6, ch65-66, ch119). Nations are renamed analogues: the **Saxon Empire** (Germany, ruled by the House of Wettin from Dresden), the **Holy Britannian Empire** (Britain, under an ageless "Eternal Queen" Victoria), the **Gallic Republic** (France), the **Kingdom of Aragon** (Spain), the **United Kingdom / Grand Duchy of Flanders** (merged Netherlands, Belgium and Luxembourg), and others (ch1, ch5-6, ch71, ch146). The story opens in early 1914 (ch70 telegram dated 11 February 1914) during the Aragonese civil war. It moves through the outbreak of the Great War (August 1914, ch144-145), the Western Front campaigns of 1914, and the Balkan and Romanian campaigns of spring 1915 (ch409-473). An author's note (ch73) says the map combines Victoria 3 with an "English Peace" mod for Hearts of Iron 4. In that map Britain holds over 90% of North America and most of Africa, and "Saxony" is a pun on the Holy Roman Empire.
+**Setting.** The story is an alternate-history Europe ("Europa") on the eve of and during the First World War, with D&D-style magic and "magitech" (ch5-6, ch65-66, ch119). Nations are renamed analogues: the **Saxon Empire** (Germany, ruled by the House of Wettin from Dresden), the **Holy Britannian Empire** (Britain, under an ageless "Eternal Queen" Victoria), the **Gallic Republic** (France), the **Kingdom of Hispania** (Spain), the **United Kingdom / Grand Duchy of Flanders** (merged Netherlands, Belgium and Luxembourg), and others (ch1, ch5-6, ch71, ch146). The story opens in early 1914 (ch70 telegram dated 11 February 1914) during the Hispanian civil war. It moves through the outbreak of the Great War (August 1914, ch144-145), the Western Front campaigns of 1914, and the Balkan and Romanian campaigns of spring 1915 (ch409-473). An author's note (ch73) says the map combines Victoria 3 with an "English Peace" mod for Hearts of Iron 4. In that map Britain holds over 90% of North America and most of Africa, and "Saxony" is a pun on the Holy Roman Empire.
 
 **Who he is.** The protagonist is a 21st-century military-academy cadet from "Blue Star" (modern Earth; hints point to China: "Red Scarf and Party Badge", ch23; "a certain mysterious Eastern nation", ch463; studied "under the red flag", ch441). He was playing a game ("line-climbing") on a holiday when he woke inside the body of a Saxon Second Lieutenant, also named [[Gabriel Jagdfeld]] (ch1, ch9). The host body is **[[Gabriel Jagdfeld]]**, a newly commissioned (ten days) graduate of the Lichterfelde Central Military Academy (ch1). He comes from an impoverished Junker military family (ch4, ch120, ch417). His parents are dead and his father drank away the family fortune (ch4, ch104). He was a notorious Dresden ballroom playboy who learned languages to seduce women (ch19, ch107, ch255). Born 26 December 1892 in Dresden (ch294). **[Conflict]** ch334 links his birthday to 25/26 December and says it was also his birthday "in another world".
 
@@ -275,7 +275,7 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
   - the MG14 light MG and MP14 SMG, built with Helga Schmeisser (ch128-134);
   - the Type 56 chest rig (ch133), tracer rounds (ch319), spaced and composite armor (ch254, ch306-307), Tachankas (ch203, ch210), the two-seat Armored Knight (ch243-244), and half-tracks (ch313, ch381).
 - **Super-soldier body** (from ch369). In the Paris underground lab Fritz Haber injected him with a Gallic "Second Generation Sentinel" modification potion. The system purged its addiction (ch370). It gives superhuman strength, speed, healing and perception, plus a huge appetite (ch371, ch386, ch410-411, ch443, ch457).
-- **Languages.** He automatically understands Britannian English, Aragonese and others. The host body was a polyglot (ch1-2, ch19), and later he speaks Gaulish, Netherlandic and Czech (ch152, ch281, ch396).
+- **Languages.** He automatically understands Britannian English, Hispanian and others. The host body was a polyglot (ch1-2, ch19), and later he speaks Gaulish, Netherlandic and Czech (ch152, ch281, ch396).
 
 ---
 
@@ -330,7 +330,7 @@ Sentinel modification level: 5% just after injection (ch370), 20% after a month 
 
 | Chapters | Arc |
 |---|---|
-| ch1-24: Seville captivity and San Isidro | Wakes in a Britannian cellar and is rescued with Mackensen (ch1-3). Turns in captured MI9 papers (ch4). Takes over the 80-man 3rd Platoon (ch7). At San Isidro he flanks and destroys a Vickers MG nest with zero platoon casualties (ch12-15) and holds the first "post-action review" (ch16). His bicycle reconnaissance infiltrates Seville (ch17-21). He kills Royal Army officers and stabs [[Rodrigo de Ayala]] after interrogating him (ch22), rigs booby traps, frees [[Three Aragon girls (Seville)]], and flees when [[Ainsley (Highland High Mentor)]] senses him (ch23-24). |
+| ch1-24: Seville captivity and San Isidro | Wakes in a Britannian cellar and is rescued with Mackensen (ch1-3). Turns in captured MI9 papers (ch4). Takes over the 80-man 3rd Platoon (ch7). At San Isidro he flanks and destroys a Vickers MG nest with zero platoon casualties (ch12-15) and holds the first "post-action review" (ch16). His bicycle reconnaissance infiltrates Seville (ch17-21). He kills Royal Army officers and stabs [[Rodrigo de Ayala]] after interrogating him (ch22), rigs booby traps, frees [[Three Hispanian girls (Seville)]], and flees when [[Ainsley (Highland High Mentor)]] senses him (ch23-24). |
 | ch25-48: Battle for Seville | Briefs up the chain to Brigade and is overruled (ch26-27). Saves his platoon from airbursts by ordering dispersal (ch30). Flanks with the Vickers and leads bayonet counter-charges (ch31-34). Rifle volleys crack [[Ainsley (Highland High Mentor)]]'s Mage Armor (ch37). Meets Konrad (ch38). Defuses a looting standoff with allies (ch41). Designs an urban-warfare system (ch43-44) and the improvised HEAT "can opener" with [[West-Lucia chemistry professor]] (ch45-48). |
 | ch49-72: Siege of Seville and awakening | HEAT test succeeds (ch49). City fighting; kills two Apprentice Mages with [[Matthias Hollerbach]] and loots their manuals (ch58). Reinholt dies saving him (ch62). Fires the guidance flare for airship L30, which kills [[Ainsley (Highland High Mentor)]] (ch63-64). Takes over 3rd Company and gains magic (ch65-66). Madrid falls and the Expeditionary Force is cut off (ch67-68). |
 | ch73-96: Promotion and San Lorenzo | Reveals his spellcasting to Konrad (ch74-75). Interviewed by Mackensen and promoted (ch77-79). Trains 1st Company in modern tactics (ch80-82, ch86). Receives the Iron Cross from Crown Prince Georg (ch83-84). Night trench approach (ch87-90), then a Misty Step assault that takes Castle Garcimuñoz and a Kingdom Army regimental HQ (ch91-94). Guides captured Griffin IV cannons onto the Worcestershire Regiment (ch95-96). |
@@ -624,7 +624,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **Real vs original:** **[REAL-BASED]** Modelled on Wilhelm II (b. 1859): grandson of Victoria, six sons and one daughter, Victoria Louise, who married Ernest Augustus of Brunswick, brother-in-law of Constantine I, the 'place in the sun' line and the blank cheque. He is merged with the Saxon House of Wettin: Archduchess Maria Josepha was really the sister of King Frederick Augustus III of Saxony. He is also made the brother of Ferdinand of Romania, who was really a Hohenzollern-Sigmaringen. The name echoes King Albert of Saxony (r. 1873-1902).
 - House of Wettin. Seats are Dresden and Sanssouci, Potsdam (ch6). Grandson of Queen Victoria (ch71).
 - Family: father August III; never disabled (ch379). ADHD since childhood (ch405). Has six sons and one daughter, Victoria Louise, who married Ernest Augustus III of Brunswick (ch417) **[REAL]** *Wilhelm II's only daughter (1892-1980) and her husband (married 1913). Both are real.*. Brother of Archduchess Maria Josepha (ch405) and elder brother of Ferdinand I of Romania (ch454). Brother-in-law of Constantine I of Greece (ch392).
-- Political actions: orders six brigades into Aragon and recalls Mackensen (ch5-6). "Saxony needs its place in the sun" (ch71). Gives the Austrian "blank check" (ch140). Orders mobilization (ch144).
+- Political actions: orders six brigades into Hispania and recalls Mackensen (ch5-6). "Saxony needs its place in the sun" (ch71). Gives the Austrian "blank check" (ch140). Orders mobilization (ch144).
 - Dealings with [[Gabriel Jagdfeld]]: pins the Blue Max on him at Koblenz (ch296-297), considers a title to bind him to the throne (ch295), and makes him Baron (ch375). Wants to secure [[Gabriel Jagdfeld]]'s loyalty (ch416-417). Hatches the "Greater Saxony Plan" (ch405).
 - First mentioned ch5.
 
@@ -645,7 +645,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 **August von Mackensen** (Real)
 - **Real vs original:** **[REAL]** August von Mackensen (1849-1945), Prussian field marshal who served in the Death's Head (Life) Hussars. In 1914 he was already a full cavalry general commanding XVII Corps in East Prussia. He led the Gorlice-Tarnów breakthrough and the Serbian campaign in 1915 and the Romanian campaign in 1916. The novel makes him a Lieutenant General in a Spanish-style civil war in 1914, then a Western Front army group commander at Amiens and Paris. His 'Forward Marshal' nickname and his Balkan fame are kept.
 - **Variants:** "Makensen"; "the old general"; "Forward Marshal"; "old lion".
-- **Rank progression:** Lieutenant General and head of the Military Observation Group and the Aragon Expeditionary Force (ch1-9). Recalled (ch9), then returns with twelve divisions (ch68-77). General commanding the First Army Group (ch145-). "Generaloberst" in part-11 notes.
+- **Rank progression:** Lieutenant General and head of the Military Observation Group and the Hispania Expeditionary Force (ch1-9). Recalled (ch9), then returns with twelve divisions (ch68-77). General commanding the First Army Group (ch145-). "Generaloberst" in part-11 notes.
 - **How the text treats his historicity:** **[Conflict in notes]** Early notes say the text does not flag him as real (ch27, ch68). From ch77 the text explicitly ties him to the real German field marshal of the Balkan campaign, nicknamed "Forward Marshal".
 - **Portrayal:** a "Living Fossil" colonial veteran (ch6) who was beaten in North Africa by a mage meteor attack (ch8; a Tier-9 Meteor Swarm per ch351). Aggressive, gruff, and fond of [[Gabriel Jagdfeld]], whom he treats like a grandson and calls "Gabriel" (ch84). He mocks him as "the notorious playboy of Dresden" (ch235, ch255).
 - **Relationship to [[Gabriel Jagdfeld]]:** friend of [[Gabriel Jagdfeld]]'s late grandfather from the Brunswick Death Hussars (ch4, ch104, ch381). **[Conflict]** ch27 calls [[Gabriel Jagdfeld]] his "deceased friend's son". He coerced the original [[Gabriel Jagdfeld]] into the army (ch75, ch294).
@@ -671,11 +671,11 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 
 **Theobald von Bethmann-Hollweg** (Real; "Hollweg")
 - **Real vs original:** **[REAL]** Theobald von Bethmann Hollweg (1856-1921), Chancellor 1909-1917. His role largely matches; the Luminite vein and the 'Greater Saxony' scheming are invented.
-- Imperial Chancellor. Reveals the Aragon Luminite vein (ch6). Wants a short Balkan war (ch140). Schemes the stalled Gallic armistice and Greater Saxony (ch392, ch405).
+- Imperial Chancellor. Reveals the Hispania Luminite vein (ch6). Wants a short Balkan war (ch140). Schemes the stalled Gallic armistice and Greater Saxony (ch392, ch405).
 - First appearance ch6.
 
 **Maximilian von Prittwitz** (Real)
-- **Real vs original:** **[REAL]** Maximilian von Prittwitz (1848-1917) commanded the 8th Army in East Prussia and was relieved in August 1914 after Gumbinnen. The novel moves his failure and relief to the Aragon expedition in early 1914.
+- **Real vs original:** **[REAL]** Maximilian von Prittwitz (1848-1917) commanded the 8th Army in East Prussia and was relieved in August 1914 after Gumbinnen. The novel moves his failure and relief to the Hispania expedition in early 1914.
 - Replaces Mackensen (ch6, ch9). His retreat loses Cuenca and Valencia and gets him called "a complete and utter pig" (ch67-68). He is relieved (ch79). The narration calls him "the worst German general of WWI".
 - First mentioned ch6.
 
@@ -789,7 +789,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
   - Rules for nearly a century, from a throne of gold and magic crystal. She is 94 but looks young, with black hair (ch71). She stayed young after an assassination attempt in North America (ch303, ch388).
   - Grandmother of Albert II (ch71).
   - Orders the hunt for [[Gabriel Jagdfeld]] (ch345) and wants the war over by mid-1915 (ch303).
-- **Douglas Haig** (Real): **[REAL]** *Douglas Haig (1861-1928) commanded I Corps of the BEF in 1914 and became BEF commander in December 1915. His Aragon command is invented.* Expeditionary Force commander in Aragon (ch98-101). Later a rearguard commander in Gaul (ch208).
+- **Douglas Haig** (Real): **[REAL]** *Douglas Haig (1861-1928) commanded I Corps of the BEF in 1914 and became BEF commander in December 1915. His Hispania command is invented.* Expeditionary Force commander in Hispania (ch98-101). Later a rearguard commander in Gaul (ch208).
 - **Sir John French** (Real): **[REAL]** *John French (1852-1925), BEF commander from August 1914 to December 1915. Mackensen as his 'colonial adversary' is invented.* Field Marshal and commander of the Britannian Expeditionary Force in Gaul. Mackensen's old colonial adversary (ch201).
   - Quarrels with Joffre (ch202) and escapes Arras by train (ch211).
   - Holds Rouen and lets the Gauls bleed (ch238, ch258).
@@ -816,21 +816,21 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
   - Kerensky leads the West-Lucia government (ch48, ch141, ch373). Lenin is unknown in this world (ch48). **[REAL]** *A real person who, per the novel, does not exist in this world.*
 - **Ferdinand I of Bulgaria** (Real): **[REAL]** *Ferdinand I of Bulgaria (1861-1948) really joined the Central Powers, but only in October 1915.* ally of the Central Powers (ch392, ch420).
 - **Constantine I, Venizelos, Kountouriotis and Enver Pasha** (Real): **[REAL]** *Constantine I of Greece, Eleftherios Venizelos, Admiral Pavlos Kountouriotis and Enver Pasha are all real.* mentioned only (ch392).
-- **Crown Prince Alfonso of Aragon:** **[UNSURE]** *The real Spanish king in 1914 was Alfonso XIII, and Ferdinand VII (died 1833) is a real former king. Whether this claimant is meant to be Alfonso XIII, or the 'Ferdinand VII' here is meant to be the real one, is unclear.* Saxon-educated reformist claimant backed by the National Army (ch6, ch47). Ferdinand VII is called the "legitimate ruler" (ch1). **[UNSURE]** *The name of a real Spanish king (died 1833). In 1914 the real king was Alfonso XIII, so it is unclear who is meant.*
+- **Crown Prince Alfonso of Hispania:** **[UNSURE]** *The real Spanish king in 1914 was Alfonso XIII, and Ferdinand VII (died 1833) is a real former king. Whether this claimant is meant to be Alfonso XIII, or the 'Ferdinand VII' here is meant to be the real one, is unclear.* Saxon-educated reformist claimant backed by the National Army (ch6, ch47). Ferdinand VII is called the "legitimate ruler" (ch1). **[UNSURE]** *The name of a real Spanish king (died 1833). In 1914 the real king was Alfonso XIII, so it is unclear who is meant.*
 - **[[Pope Clement XV]]** **[OC]** *Invented. The real pope from September 1914 was Benedict XV.* (Papal State; ch469).
 
 ---
 
 ## 5. Antagonists and enemy figures
 
-### Aragon Royal Army (ch1-96)
+### Hispania Royal Army (ch1-96)
 - **General José Sanjurjo** (Real name; spelled "Sanjurho" in ch54) **[REAL]** *José Sanjurjo (1872-1936), Spanish general of the Rif War and leader of the 1932 coup. In 1914 he was a mid-ranking colonial officer, not yet a general. His corruption and command of a royalist division in a civil war are invented.*
   - Commander, 24th Division. Corrupt: sells vacancies and tolerated [[Rodrigo de Ayala]]'s crimes for bribes. Was asleep with his mistress when the attack began (ch23-25).
   - [[Ainsley (Highland High Mentor)]] strips him of command (ch53).
   - **[Conflict in notes]** ch23 says the text presents him as the real Spanish general. ch25 and ch51 say it does not flag this.
 - **[[Rodrigo de Ayala]]:** **[OC]** *Original. The surname is shared with the Primo de Rivera family, but no link is drawn.* 1st Battalion, 126th Regiment. Bought his rank and preyed on civilians. Interrogated and stabbed by [[Gabriel Jagdfeld]] (ch21-22). His death triggers a booby trap (ch24-25).
 - **Majors [[Major Íñigo]] and [[Major Navarro]]:** **[OC]** *Original.* captured at San Lorenzo. [[Major Navarro]] is forced to fire his Magic Crystal cannons for [[Gabriel Jagdfeld]] (ch91-96).
-- **[[Mateo (Aragonese conscript)]]:** **[OC]** *Original.* conscript farmer and one-chapter viewpoint (ch51).
+- **[[Mateo (Hispanian conscript)]]:** **[OC]** *Original.* conscript farmer and one-chapter viewpoint (ch51).
 
 ### Britannian mages and agents
 - **[[Ainsley (Highland High Mentor)]]** **[OC]** *Original.*
@@ -965,7 +965,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **Tomáš Masaryk** (Real): **[REAL]** *Tomáš Masaryk (1850-1937), later the first president of Czechoslovakia. He went into exile in December 1914 and campaigned abroad in 1915, so leading an armed coup in Vienna is invented.* Czech coup leader in Vienna (ch394-404).
 - **[[Stoyan Marinov]]:** **[OC]** *Original.* Bulgarian 5th-circle mage killed at Rila (ch466-467).
 - **[[Salvatore (Neapolitan priest)]] and [[Matteo (Neapolitan priest)]]:** **[OC]** *Original.* Naples priests guarding the Heart (ch454).
-- **Unnamed three Aragon girls:** **[OC]** *Original (unnamed).* rescued in Seville; one calls [[Gabriel Jagdfeld]] a "bad man" (ch23).
+- **Unnamed three Hispanian girls:** **[OC]** *Original (unnamed).* rescued in Seville; one calls [[Gabriel Jagdfeld]] a "bad man" (ch23).
 - **Ernst August, Duke of Brunswick:** **[UNSURE]** *The real Ernest Augustus (1887-1953), who married Wilhelm II's daughter in 1913, was too young to have led a past colonial campaign. Whether this is the same man as the 'Ernest Augustus III' in Albert II's entry is unclear. The Brunswick Hussars really wore the death's head.* led the Death Hussars in North Africa. Past figure (ch8).
 - **[[Ulrich von Elsterau]], [[Valentin von Hohenfels]], [[Benedikt von Wurzen]]:** **[OC]** *Original walk-ons with noble-sounding names.* battalion staff walk-ons (ch123).
 - **Gavrilo Princip, Dragutin Dimitrijević** (Real): **[REAL]** *Princip (the assassin) and Dimitrijević ('Apis', head of the Black Hand) are both real.* Black Hand, from Intelligence entries (ch131).
@@ -989,7 +989,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
   - Rivals Britannia over Africa and holds Gibraltar and North Africa (ch77).
   - Mage order: the Eye of the Loire, with 525 mages (ch264). Holy Sepulchre Knights fly "Charlemagne II" Knights (ch252); Templar Knights are also mentioned.
   - The government flees to Bordeaux. Paris becomes a "Domain of the Dead" (ch289, ch444). Gaul asks for a ceasefire (ch371) and signs the Sedan armistice on 6 May 1915, ceding Alsace-Lorraine (ch444-445).
-- **Kingdom of Aragon.** Spain analogue, in a civil war. The Britannian-backed Royal/Kingdom Army fights the Saxon-backed National Army and International Brigades (ch1, ch6). Contested over a vast Luminite / "brilliant crystal" ore vein (ch6, ch85).
+- **Kingdom of Hispania.** Spain analogue, in a civil war. The Britannian-backed Royal/Kingdom Army fights the Saxon-backed National Army and International Brigades (ch1, ch6). Contested over a vast Luminite / "brilliant crystal" ore vein (ch6, ch85).
 - **United Kingdom / Grand Duchy of Flanders.** Merged Netherlands, Belgium and Luxembourg. Effectively a Britannian protectorate, with the Order of the Golden Fleece Knights (ch146, ch154).
 - **Austro-Hungarian Empire.** Weak ally. The Vienna coup (ch395-404) is followed by Conrad's counter-rebellion, which abolishes the 1867 Compromise (ch418).
 - **Russia.** **[Conflict]** Called "Great Russia / Great Rus / Great Lucian Empire". It collapsed "one year earlier" per ch48 (in 1914), but a "February Revolution" in 1911 is given in ch379. The Romanovs were hanged. Factions: the West-Lucia (Western Rus/Russia) Provisional National Government, which is Saxony's ally; Kolchak's Britannian-backed "Supreme Autocratic Principality"; Denikin; and a Black Sea Republic (ch48, ch141, ch373).

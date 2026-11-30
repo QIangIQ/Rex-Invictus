@@ -12,7 +12,7 @@ tags:
 type: character
 status: reference
 story: "[[To Fly on Borrowed Wings]]"
-nationality: "Aragonese"
+nationality: "Hispanian"
 gender: male
 first_appearance: "ch 21"
 draft_tag: "Male Side Character 35"
@@ -20,7 +20,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Rodrigo de Ayala]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Aragon]] of the [[Kingdom of Aragon]].
+**[[Rodrigo de Ayala]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Hispania]] of the [[Kingdom of Hispania]].
 
 Known in the story as:
 
@@ -33,7 +33,7 @@ Known in the story as:
 ## Hierarchical Placement
 
 - [[To Fly on Borrowed Wings]]
-    - [[Kingdom of Aragon]]
+    - [[Kingdom of Hispania]]
         - [[Rodrigo de Ayala]]
 
 ---
@@ -42,7 +42,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Lieutenant Colonel, commander of 1st Battalion, 126th Regiment, 48th Brigade, 24th Infantry Division, Aragon Royal Army, stationed in Seville (ch22).
+- Lieutenant Colonel, commander of 1st Battalion, 126th Regiment, 48th Brigade, 24th Infantry Division, Hispania Royal Army, stationed in Seville (ch22).
 
 ---
 
@@ -90,9 +90,9 @@ Dead (ch22-24).
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Aragon Royal Army
-- **Placement:** [[Kingdom of Aragon]]
-- **Nationality:** Aragonese
+- **Faction:** Hispania Royal Army
+- **Placement:** [[Kingdom of Hispania]]
+- **Nationality:** Hispanian
 - **Gender:** male
 - **First appearance:** ch 21
 - **Origin:** Original character, renamed on 2026-11-26
