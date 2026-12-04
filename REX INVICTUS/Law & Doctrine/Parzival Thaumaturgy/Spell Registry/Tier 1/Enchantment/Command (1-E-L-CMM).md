@@ -203,6 +203,17 @@ Forces a sentry to drop a weapon or halt.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Command** (rank 1 divine spell; chapters 1005). A one-word order the target must obey.
+  - Source figures: cost: divine force.
+  - How it was derived or tested: Listed in the chip's divine spell catalogue.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Enchantment]] · [[Spell Breakdown Procedure]] · [[Parzival]]

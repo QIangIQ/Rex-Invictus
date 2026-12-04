@@ -204,6 +204,19 @@ A large-area cryo munition that can be handed to non-casters as a grenade or sli
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Freezing Sphere** (World of Gods level 6 (Weave); chapters 911). A freezing burst thrown at the red dragon's wings.
+  - Source figures: cast time: instant; cost: spell slot; duration: instant.
+  - How it was derived or tested: None; standard combat use.
+
+Magus World variants filed as their own workings: [[Iceberg Torrent (4-V-L-ITE)|Iceberg Torrent]] (4).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 6 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

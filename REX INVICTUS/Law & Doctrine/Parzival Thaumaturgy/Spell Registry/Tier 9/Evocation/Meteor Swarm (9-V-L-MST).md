@@ -203,6 +203,19 @@ Comparable to a heavy artillery barrage delivered in a single action, able to de
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Meteor Blast** (legendary; chapters 986). Four large fireballs fall from the sky and explode on the target.
+  - Source figures: cast time: near instant; range: long; cost: legendary slot; duration: instant; other: four large fireballs.
+  - How it was derived or tested: None.
+
+Magus World variants filed as their own workings: [[Fire Rain Annihilation (5-V-M-FRA)|Fire Rain Annihilation]] (5) · [[Meteor Explosion (10-V-L-MET)|Meteor Explosion]] (10).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 9 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

@@ -202,6 +202,15 @@ Instant detention for a dangerous target or an instant bunker against incoming f
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Gaia's Cage (4-C-L-GSC)|Gaia's Cage]] (4) · [[Dimensional Imprisonment (10-A-L-DI)|Dimensional Imprisonment]] (10).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 7 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

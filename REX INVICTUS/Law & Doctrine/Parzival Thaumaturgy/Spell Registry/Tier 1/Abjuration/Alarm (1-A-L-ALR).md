@@ -201,6 +201,15 @@ A field-deployable tripwire that leaves no electronic signature, suited to secur
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Sentinel Slates (2-C-M-SST)|Sentinel Slates]] (2).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Abjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

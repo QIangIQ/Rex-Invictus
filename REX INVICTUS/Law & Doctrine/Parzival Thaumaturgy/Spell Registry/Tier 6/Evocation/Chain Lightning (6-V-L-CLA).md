@@ -203,6 +203,17 @@ Engages several dispersed soldiers or drones in one action.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Chain Lightning** (World of Gods (Weave, scroll); chapters 863, 911). Silver-white lightning chains leap through a group of enemies. Arcing lightning strikes the red dragon's wings.
+  - Source figures: cast time: tear a scroll; cost: scroll.
+  - How it was derived or tested: No measurement. None; standard combat use.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 6 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

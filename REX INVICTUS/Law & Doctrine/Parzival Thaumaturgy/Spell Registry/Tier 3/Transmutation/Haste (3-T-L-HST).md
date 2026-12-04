@@ -200,6 +200,19 @@ Doubles the output of an elite soldier or vehicle crew member for a single engag
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Haste** (World of Gods level 3 (Weave); chapters 914). Speeds the caster so he can run out of a collapsing workshop.
+  - Source figures: cast time: instant; range: self; cost: spell slot; other: several stacked on himself.
+  - How it was derived or tested: None.
+
+Magus World variants filed as their own workings: [[Wings of Lightning (4-T-L-WL)|Wings of Lightning]] (4).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 3 Workings]] · [[Transmutation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

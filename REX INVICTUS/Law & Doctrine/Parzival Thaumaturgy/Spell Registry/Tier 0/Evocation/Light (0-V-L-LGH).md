@@ -199,6 +199,19 @@ A cheap illumination source that cannot be shot out like a lamp, useful for mark
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Light** (World of Gods level 0 (Weave); chapters 799). Makes an object shed light.
+  - How it was derived or tested: Unlocked by Rank 0 Weave 100%.
+- **Illumination** (rank 0 Shadow Weave spell; chapters 1075). Creates light.
+  - Source figures: cost: 200 Seres per use via Rapid Shadow.
+  - How it was derived or tested: Sold as a pay-per-use download.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 0 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

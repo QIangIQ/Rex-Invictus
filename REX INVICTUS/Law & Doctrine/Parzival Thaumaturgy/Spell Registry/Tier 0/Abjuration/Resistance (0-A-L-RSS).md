@@ -198,6 +198,20 @@ Minor pre-contact protection for a single trooper.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Resistance** (World of Gods level 0 (Weave); chapters 799). Standard rank 0 protective cantrip.
+  - Source figures: other: Unlocked by Rank 0 Weave 100%.
+  - How it was derived or tested: Unlocked with all rank 0 models when the chip finished decoding the rank 0 Weave.
+- **Increase Resistance** (rank 0 Shadow Weave spell; chapters 1075). Raises the target's resistance.
+  - Source figures: cost: 300 Seres per use.
+  - How it was derived or tested: Sold as a pay-per-use download.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 0 Workings]] · [[Abjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

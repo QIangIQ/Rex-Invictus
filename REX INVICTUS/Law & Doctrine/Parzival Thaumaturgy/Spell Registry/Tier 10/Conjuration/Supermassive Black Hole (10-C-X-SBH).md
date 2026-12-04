@@ -209,6 +209,15 @@ Strategic area annihilation and a permanent barrier until removed; dangerous to 
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Void Devourer (5-P-L-VDI)|Void Devourer]] (5) · [[World Devour (9-C-L-WDR)|World Devour]] (9).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 10 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

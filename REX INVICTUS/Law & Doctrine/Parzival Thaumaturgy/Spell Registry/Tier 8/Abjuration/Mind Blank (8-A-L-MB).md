@@ -198,6 +198,15 @@ Protects heads of state, commanders and agents carrying secrets against interrog
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Soul Guard (5-A-L-SGU)|Soul Guard]] (5).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 8 Workings]] · [[Abjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

@@ -198,6 +198,19 @@ Gives casters and non-combat staff light protection without weight or bulk. It d
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Mage Armour** (World of Gods level 1 (Weave); chapters 801, 805). A transparent protective force field.
+  - Source figures: range: self; cost: one rank 1 slot.
+  - How it was derived or tested: Slot use tracked as prepared rank 1 spells falling by one.
+
+Magus World variants filed as their own workings: [[Scales of Kemoyin (2-A-L-SK)|Scales of Kemoyin]] (2) · [[Soul Armour (5-A-L-SAU)|Soul Armour]] (5).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Abjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

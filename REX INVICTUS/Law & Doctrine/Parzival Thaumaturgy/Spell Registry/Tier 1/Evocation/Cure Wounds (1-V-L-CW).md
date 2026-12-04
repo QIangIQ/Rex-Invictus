@@ -199,6 +199,19 @@ Basic combat medicine at the point of injury.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Cure Light Wounds (and Mass)** (rank 1 divine (mass version rank 5); chapters 1005). Heals wounds; the mass version heals groups.
+  - Source figures: range: touch / group; cost: divine force; duration: instant.
+  - How it was derived or tested: Listed in the chip's divine spell catalogue.
+
+Magus World variants filed as their own workings: [[Cure Moderate Wounds (2-V-L-CMW)|Cure Moderate Wounds]] (2).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

@@ -1,0 +1,28 @@
+.gpt-fps-overlay {
+	position: absolute;
+	left: 8px;
+	bottom: 8px;
+	z-index: 10;
+	padding: 2px 8px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	color: var(--text-muted);
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+	pointer-events: none;
+	opacity: 0.85;
+}
+
+.gpt-settings .gpt-diagnostics {
+	margin-bottom: 1em;
+	padding: 8px 12px;
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.gpt-settings .gpt-warning {
+	margin-top: 6px;
+	color: var(--text-warning);
+}

@@ -1,0 +1,9 @@
+{
+  "id": "graph-hires-export",
+  "name": "Graph High-Res Export",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Exports the graph view as a sharp PNG at 2x to 8x screen resolution, or as a vector SVG, with your colours, labels and links.",
+  "author": "QIangIQ",
+  "isDesktopOnly": false
+}

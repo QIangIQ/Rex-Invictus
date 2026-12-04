@@ -198,6 +198,15 @@ A no-resistance assassination tool for officers and specialists of modest durabi
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Death's Decree (10-N-L-DSD)|Death's Decree]] (10).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 9 Workings]] · [[Enchantment]] · [[Spell Breakdown Procedure]] · [[Parzival]]

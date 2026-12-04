@@ -202,6 +202,21 @@ A versatile close-support manipulator for crushing light cover, restraining a ta
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Arcane Hand** (World of Gods (Weave); chapters 849). A huge magical palm that blocks a blade strike.
+  - How it was derived or tested: No measurement.
+- **Bigby's Crushing Hand** (World of Gods level 9 (Weave); chapters 983). A giant force hand that crushes the last werecreatures to dust.
+  - Source figures: cast time: instant; cost: spell slot.
+  - How it was derived or tested: None.
+
+Magus World variants filed as their own workings: [[Desas' Flying Palm (5-V-L-DFP)|Desas' Flying Palm]] (5) · [[Flying Palm (5-P-L-FPY)|Flying Palm]] (5) · [[Shattering Fist (9-P-L-SFT)|Shattering Fist]] (9).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 5 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

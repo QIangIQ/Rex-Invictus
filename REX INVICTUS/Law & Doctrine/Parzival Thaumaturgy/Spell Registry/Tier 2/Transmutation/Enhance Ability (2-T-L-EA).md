@@ -200,6 +200,17 @@ Supports load carrying, climbing and fall tolerance for one soldier per casting.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Mass Bull's Strength (Bull's Strength, Bear's Endurance)** (rank 2 divine / wizard spell (mass version higher); chapters 901, 1005). Raises the strength (or endurance) of a group of knights.
+  - Source figures: cast time: instant; range: allies; cost: spell slot; other: Bear's Endurance and Bull's Strength are listed among the rank 2 divine spells Leylin can bestow.
+  - How it was derived or tested: None; part of the divine spell list read from the chip in 1005.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 2 Workings]] · [[Transmutation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

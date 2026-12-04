@@ -203,6 +203,17 @@ Neutralises a heavy melee threat, such as a powered brute, for the length of an 
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Ray of Enfeeblement** (World of Gods (Weave); chapters 813). Saps the target's strength so they drop their weapon.
+  - Source figures: range: ray; other: Chained with Sleep and Web.
+  - How it was derived or tested: No measurement.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 2 Workings]] · [[Necromancy (School)|Necromancy]] · [[Spell Breakdown Procedure]] · [[Parzival]]

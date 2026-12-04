@@ -204,6 +204,18 @@ Area denial against infantry for a minute; ineffective against vehicles.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Vine Winding** (rank 1; chapters 356). Vines bind enemies on the city wall.
+  - How it was derived or tested: Observed only in a siege volley.
+
+Magus World variants filed as their own workings: [[Greater Entanglement (4-C-M-GE)|Greater Entanglement]] (4).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

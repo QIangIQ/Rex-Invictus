@@ -197,6 +197,19 @@ A last-instant personal defence against a single incoming attack.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Shield (Shadow Weave)** (rank 1 Shadow Weave spell; chapters 1075). A protective shield.
+  - Source figures: range: self; cost: 1000 Seres per use.
+  - How it was derived or tested: Sold as a pay-per-use download.
+
+Magus World variants filed as their own workings: [[Floating Light (3-A-L-FLO)|Floating Light]] (3) · [[Protection of Andes (3-C-L-PAO)|Protection of Andes]] (3) · [[Scale Shield (4-A-L-SSL)|Scale Shield]] (4) · [[Thunderstorm Shield (4-A-L-TSN)|Thunderstorm Shield]] (4) · [[Bloodline Shield (5-A-L-BSO)|Bloodline Shield]] (5).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Abjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

@@ -203,6 +203,15 @@ A field-raised heavy combatant usable as a breaching or blocking asset; loss of 
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Fog Giant (3-C-M-FG)|Fog Giant]] (3) · [[Mass Summon Earth Elementals (10-C-L-MSEE)|Mass Summon Earth Elementals]] (10).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 5 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

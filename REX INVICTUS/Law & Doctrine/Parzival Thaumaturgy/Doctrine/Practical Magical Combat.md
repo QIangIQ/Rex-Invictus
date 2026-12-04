@@ -134,6 +134,10 @@ Its likely MCM, MCCM and MCCCM interactions are worked out at the same time.
 
 ---
 
+## Modern ward practice
+
+A prepared mage no longer stacks generic wards or trusts one high-tier ward. The standard is an attuned dynamic ward tuned to the expected school or aspect, retuned as attacks change: see [[Attuned Wards and Deflectors]] and the catalogue in [[Shields, Wards and Barriers]].
+
 ## Related
 
 [[Magical Countermeasures and Magical Intelligence (MCM-MINT)]] · [[Combat Combination Analysis]] · [[Recast Tension and Combination Affinity]] · [[Arcane Spectrometer]] · [[Concealment and Illusion]] · [[Divination and Sensing]]

@@ -201,6 +201,17 @@ Makes the caster hard to pin down in close fighting.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Blink** (World of Gods level 3 (Weave); chapters 914). The caster flickers and reappears outside the workshop.
+  - Source figures: cast time: instant; range: self; cost: spell slot.
+  - How it was derived or tested: None.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 3 Workings]] · [[Transmutation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

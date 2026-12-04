@@ -44,6 +44,7 @@ See [[Mana-Parzival Conversion]] for the derivation.
 - [[Thaumic Field Model]]: the field, its minima, field return and light emission.
 - [[Parzival Energy Budget]]: how a working's draw is computed, calibration rules C1 to C8, handling points.
 - [[Caster Capacity and Tiers]]: tiers 0 to 14, quanta, reservoirs.
+- [[Magus Rank and Degree Conversion]]: Magus World degrees, ranks and spiritual force in Parzivals.
 
 ### Notation
 
@@ -70,14 +71,21 @@ See [[Mana-Parzival Conversion]] for the derivation.
 
 - [[Spell Breakdown Procedure]]: how to profile any working, step by step.
 - [[Recast Tension and Combination Affinity]]: repeat-cast growth and link costs.
-- [[Combat Combination Analysis]]: ten costed combinations, from the Skymark Flare to the Magical Railcannon.
+- [[Combat Combination Analysis]]: thirteen costed combinations, from the Skymark Flare to the Magical Railcannon.
 - [[Magical Countermeasures and Magical Intelligence (MCM-MINT)]]: spectrometers, counter rings and the counter ladder.
 - [[Practical Magical Combat]]: why tier is not destiny, deception, the cost of perception and why mages are not simply assassins.
+- [[Attuned Wards and Deflectors]]: school and aspect-tuned dynamic wards that scatter and harvest; the modern standard defence.
+- [[Shields, Wards and Barriers]]: every protective working by class, and how wards meet air, heat, light, sound, ground and allies.
+- [[Deductive Spell Simulation]]: scan, model, simulate, predict, test and revise (Magus World method).
+- [[Elemental Essence Conversion]]: element conversion percentage as channel efficiency.
+- [[Potion Formulation and Tolerance]]: formula development, success rates and dose tolerance.
+- [[Bloodline Refinement and Gene Locks]]: bloodline purity, purification, culture and the gene lock.
 
 ### Registry and browsing
 
-- [[Spell Registry]]: all 445 workings, with tier pages ([[Tier 0 Workings]] to [[Tier 10 Workings]]).
+- [[Spell Registry]]: all 589 workings, with tier pages ([[Tier 0 Workings]] to [[Tier 10 Workings]]).
 - [[Spell Families]]: browse by function (for example [[Wards and Shields]]) or by element (for example [[Fire Workings]] and [[Cold and Ice Workings]]).
+- [[Magus World Registry]]: Magus World potions, techniques, bloodlines, formations and artifacts. Source hub: [[Warlock of the Magus World Series]].
 - Schools: [[Abjuration]] · [[Conjuration]] · [[Divination]] · [[Enchantment]] · [[Evocation]] · [[Illusion]] · [[Necromancy (School)|Necromancy]] · [[Transmutation]] · [[Pure]] · [[Composite]].
 - [[Science Spellbook Registry]]: the 107 science workings, including those past the XVI cap.
 

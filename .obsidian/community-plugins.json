@@ -1,10 +1,10 @@
 [
   "table-editor-obsidian",
-  "dataview",
   "recent-files-obsidian",
   "obsidian-git",
   "local-backup",
   "webpage-html-export",
   "mcp-tools-istefox",
-  "obsidian-tracker"
+  "graph-performance-tuner",
+  "graph-hires-export"
 ]

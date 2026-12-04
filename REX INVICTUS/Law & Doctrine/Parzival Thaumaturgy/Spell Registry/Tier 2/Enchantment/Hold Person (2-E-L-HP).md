@@ -201,6 +201,18 @@ Freezes a gunner, pilot or sentry in place for capture or a decisive strike.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Hold Person** (World of Gods (Weave); chapters 865, 899). Paralyses a humanoid.
+  - How it was derived or tested: No measurement.
+
+Magus World variants filed as their own workings: [[Battle Chain (2-C-L-BCT)|Battle Chain]] (2).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 2 Workings]] · [[Enchantment]] · [[Spell Breakdown Procedure]] · [[Parzival]]

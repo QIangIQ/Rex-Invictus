@@ -9,7 +9,7 @@ updated: 2026-11-16
 ---
 
 
-**[[Tier 1 Workings]]** lists the 83 registered workings of the 1st Tier in [[Parzival Thaumaturgy]]. A 1st Tier working is supplied by a slot quantum of **350 Pz** (0.53 MJ), per [[Mana-Parzival Conversion]].
+**[[Tier 1 Workings]]** lists the 96 registered workings of the 1st Tier in [[Parzival Thaumaturgy]]. A 1st Tier working is supplied by a slot quantum of **350 Pz** (0.53 MJ), per [[Mana-Parzival Conversion]].
 
 ---
 
@@ -23,17 +23,21 @@ updated: 2026-11-16
 
 | Working | Tag | School | Draw (Pz) | T_E | Grade | Incantation | Source |
 |---|---|---|---|---|---|---|---|
+| [[Acidic Aqua Shot (1-V-L-AAS)\|Acidic Aqua Shot]] | `1-V-L-AAS` | [[Evocation]] | 8.5 | -2.72 | L | *Sucid-’bas* | Warlock of the Magus World |
 | [[Alarm (1-A-L-ALR)\|Alarm]] | `1-A-L-ALR` | [[Abjuration]] | 32.6 | -1.37 | L | *Sa’-Bousiniy* | SRD |
 | [[Alter Difraction Pattern (1-I-L-ADP)\|Alter Difraction Pattern]] | `1-I-L-ADP` | [[Illusion]] | 9.9 | -2.57 | L | *Sailixsi* | Science Spellbook |
 | [[Alter Weight (1-T-L-AWT)\|Alter Weight]] | `1-T-L-AWT` | [[Transmutation]] | 224 | 0.55 | L | *Sieusinsi* | Science Spellbook |
 | [[Animal Friendship (1-E-M-AF)\|Animal Friendship]] | `1-E-M-AF` | [[Enchantment]] | 440 | 1.23 | M | *Sousinl* | SRD |
+| [[Animate Rope (1-T-L-ARI)\|Animate Rope]] | `1-T-L-ARI` | [[Transmutation]] | 17.8 | -1.98 | L | *Siewyne* | Warlock of the Magus World |
 | [[Arcane Gyroscope (1-T-L-AG)\|Arcane Gyroscope]] | `1-T-L-AG` | [[Transmutation]] | 21.5 | -1.79 | L | *Sielixa* | Science Spellbook |
 | [[Arcane Ward (1-A-L-AW)\|Arcane Ward]] | `1-A-L-AW` | [[Abjuration]] | 9.4 | -2.62 | L | *Saporiy* | Rex Invictus |
 | [[Bane (1-E-L-BAN)\|Bane]] | `1-E-L-BAN` | [[Enchantment]] | 6.3 | -3.02 | L | *Sousinse* | SRD |
+| [[Basic Transfiguration (1-T-L-BTS)\|Basic Transfiguration]] | `1-T-L-BTS` | [[Transmutation]] | 9.1 | -2.65 | L | *Siepora* | Warlock of the Magus World |
 | [[Blast (1-V-L-BLS)\|Blast]] | `1-V-L-BLS` | [[Evocation]] | 904 | 1.95 | L | *Suder-Sewyn* | Rex Invictus |
 | [[Bless (1-E-L-BLSS)\|Bless]] | `1-E-L-BLSS` | [[Enchantment]] | 6.3 | -3.02 | L | *Sousinse* | SRD |
 | [[Burning Hands (1-V-L-BH)\|Burning Hands]] | `1-V-L-BH` | [[Evocation]] | 150 | 0.15 | L | *Suire-Nupor* | SRD |
 | [[Charm Person (1-E-L-CP)\|Charm Person]] | `1-E-L-CP` | [[Enchantment]] | 26.0 | -1.60 | L | *Sousina* | SRD |
+| [[Cloud of Afterlife (1-C-M-CAO)\|Cloud of Afterlife]] | `1-C-M-CAO` | [[Conjuration]] | 485 | 1.33 | M | *Secid-Sowynbo* | Warlock of the Magus World |
 | [[Color Spray (1-I-L-CS)\|Color Spray]] | `1-I-L-CS` | [[Illusion]] | 6.9 | -2.92 | L | *Sai’-Nupori* | SRD |
 | [[Command (1-E-L-CMM)\|Command]] | `1-E-L-CMM` | [[Enchantment]] | 8.9 | -2.67 | L | *Sowyni* | SRD |
 | [[Comprehend Languages (1-D-L-CL)\|Comprehend Languages]] | `1-D-L-CL` | [[Divination]] | 23.4 | -1.71 | L | *Sipora* | SRD |
@@ -47,6 +51,7 @@ updated: 2026-11-16
 | [[Disguise Self (1-I-L-DS)\|Disguise Self]] | `1-I-L-DS` | [[Illusion]] | 3.6 | -3.59 | L | *Saipora* | SRD |
 | [[Divine Favor (1-V-L-DF)\|Divine Favor]] | `1-V-L-DF` | [[Evocation]] | 5.0 | -3.24 | L | *Sunat-’porse* | SRD |
 | [[Electrify (1-V-L-ELC)\|Electrify]] | `1-V-L-ELC` | [[Evocation]] | 6.8 | -2.94 | L | *Sunin-’lixly* | Science Spellbook |
+| [[Enchant Item (1-T-L-EI)\|Enchant Item]] | `1-T-L-EI` | [[Transmutation]] | 9.3 | -2.63 | L | *Sielixa* | Warlock of the Magus World |
 | [[Entangle (1-C-M-ENT)\|Entangle]] | `1-C-M-ENT` | [[Conjuration]] | 748 | 1.76 | M | *Se’-Boylarse* | SRD |
 | [[Entangled Attacks (1-E-L-EAT)\|Entangled Attacks]] | `1-E-L-EAT` | [[Enchantment]] | 3.8 | -3.52 | L | *Sonosine* | Science Spellbook |
 | [[Expectation Values (1-D-L-EV)\|Expectation Values]] | `1-D-L-EV` | [[Divination]] | 4.5 | -3.35 | L | *Siusin* | Science Spellbook |
@@ -56,13 +61,16 @@ updated: 2026-11-16
 | [[Faraday Cage (1-A-L-FCR)\|Faraday Cage]] | `1-A-L-FCR` | [[Abjuration]] | 8.4 | -2.73 | L | *Salixos* | Science Spellbook |
 | [[Feather Fall (1-T-L-FFA)\|Feather Fall]] | `1-T-L-FFA` | [[Transmutation]] | 483 | 1.32 | L | *Siewyne* | SRD |
 | [[Find Familiar (1-C-H-FFN)\|Find Familiar]] | `1-C-H-FFN` | [[Conjuration]] | 212 | 0.50 | H | *Sespul* | SRD |
+| [[Flaming Cloud of Afterlife (1-C-M-FCA)\|Flaming Cloud of Afterlife]] | `1-C-M-FCA` | [[Conjuration]] | 485 | 1.33 | M | *Secid-Sowynse* | Warlock of the Magus World |
 | [[Floating Disk (1-P-M-FD)\|Floating Disk]] | `1-P-M-FD` | [[Conjuration]] | 116 | -0.10 | M | *Seusina* | SRD |
 | [[Focusing Lens (1-V-L-FLC)\|Focusing Lens]] | `1-V-L-FLC` | [[Evocation]] | 3.9 | -3.49 | L | *Suire-’bal* | Science Spellbook |
 | [[Fog Cloud (1-C-L-FC)\|Fog Cloud]] | `1-C-L-FC` | [[Conjuration]] | 11.2 | -2.44 | L | *Se’-Somulsi* | SRD |
 | [[Glue (1-T-L-GLU)\|Glue]] | `1-T-L-GLU` | [[Transmutation]] | 21.6 | -1.79 | L | *Sieusina* | Rex Invictus |
 | [[Goodberry (1-T-L-GDB)\|Goodberry]] | `1-T-L-GDB` | [[Transmutation]] | 565 | 1.48 | L | *Sielix* | SRD |
 | [[Grease (1-C-L-GRS)\|Grease]] | `1-C-L-GRS` | [[Conjuration]] | 11.9 | -2.38 | L | *Se’-Bewyne* | SRD |
+| [[Ground Spear (1-T-L-GSO)\|Ground Spear]] | `1-T-L-GSO` | [[Transmutation]] | 21.4 | -1.79 | L | *Sieix-’wyn* | Warlock of the Magus World |
 | [[Guiding Bolt (1-V-L-GB)\|Guiding Bolt]] | `1-V-L-GB` | [[Evocation]] | 7.0 | -2.91 | L | *Sunat-’muli* | SRD |
+| [[Hastening (1-T-L-HSTT)\|Hastening]] | `1-T-L-HSTT` | [[Transmutation]] | 90.4 | -0.35 | L | *Sieporly* | Warlock of the Magus World |
 | [[Hawking's Mark (1-N-L-HSMK)\|Hawking's Mark]] | `1-N-L-HSMK` | [[Necromancy (School)\|Necromancy]] | 4.7 | -3.31 | L | *Souusinis* | Science Spellbook |
 | [[Healing Word (1-V-L-HW)\|Healing Word]] | `1-V-L-HW` | [[Evocation]] | 5.2 | -3.22 | L | *Suwyn* | SRD |
 | [[Hellish Rebuke (1-V-L-HR)\|Hellish Rebuke]] | `1-V-L-HR` | [[Evocation]] | 12.1 | -2.37 | L | *Suire-’wyn* | SRD |
@@ -75,6 +83,7 @@ updated: 2026-11-16
 | [[Jump (1-T-L-JMP)\|Jump]] | `1-T-L-JMP` | [[Transmutation]] | 19.4 | -1.89 | L | *Sielixe* | SRD |
 | [[Kilonova (1-V-M-KLN)\|Kilonova]] | `1-V-M-KLN` | [[Evocation]] | 1,054 | 2.10 | M | *Suire-Seusin* | Science Spellbook |
 | [[Ladder Operation (1-E-L-LOD)\|Ladder Operation]] | `1-E-L-LOD` | [[Enchantment]] | 4.5 | -3.35 | L | *Solix* | Science Spellbook |
+| [[Level Two Lock (1-A-L-LTL)\|Level Two Lock]] | `1-A-L-LTL` | [[Abjuration]] | 27 | -1.56 | L | *Salixis* | Warlock of the Magus World |
 | [[Longstrider (1-T-L-LNG)\|Longstrider]] | `1-T-L-LNG` | [[Transmutation]] | 199 | 0.43 | L | *Sielixa* | SRD |
 | [[Mage Armor (1-P-L-MA)\|Mage Armor]] | `1-P-L-MA` | [[Abjuration]] | 16.0 | -2.09 | L | *Salixiy* | SRD |
 | [[Magic Antenna (1-D-L-MAG)\|Magic Antenna]] | `1-D-L-MAG` | [[Divination]] | 7.0 | -2.91 | L | *Si’-Sébalsi* | Science Spellbook |
@@ -91,8 +100,11 @@ updated: 2026-11-16
 | [[Reduce Relative Velocity (1-T-L-RRV)\|Reduce Relative Velocity]] | `1-T-L-RRV` | [[Transmutation]] | 9.7 | -2.58 | L | *Sieusini* | Science Spellbook |
 | [[Refraction (1-A-L-RFR)\|Refraction]] | `1-A-L-RFR` | [[Abjuration]] | 4.8 | -3.30 | L | *Saspul* | Science Spellbook |
 | [[Resonant Shatter (1-V-L-RSO)\|Resonant Shatter]] | `1-V-L-RSO` | [[Evocation]] | 529 | 1.41 | L | *Suix-Sewyn* | Science Spellbook |
+| [[Reveal All (1-D-L-RA)\|Reveal All]] | `1-D-L-RA` | [[Divination]] | 4.5 | -3.35 | L | *Silix* | Warlock of the Magus World |
 | [[Reverb (1-I-L-RVR)\|Reverb]] | `1-I-L-RVR` | [[Illusion]] | 3.5 | -3.59 | L | *Sai’-Seilixs* | Science Spellbook |
 | [[Sanctuary (1-A-L-SNC)\|Sanctuary]] | `1-A-L-SNC` | [[Abjuration]] | 22.9 | -1.73 | L | *Sausine* | SRD |
+| [[Shadow Sphere (1-V-L-SSA)\|Shadow Sphere]] | `1-V-L-SSA` | [[Evocation]] | 4.9 | -3.27 | L | *Surho-’usin* | Warlock of the Magus World |
+| [[Shapeshifting (1-T-L-SHPP)\|Shapeshifting]] | `1-T-L-SHPP` | [[Transmutation]] | 13.3 | -2.27 | L | *Sieporiy* | Warlock of the Magus World |
 | [[Shield (1-P-L-SHL)\|Shield]] | `1-P-L-SHL` | [[Abjuration]] | 6.4 | -3.01 | L | *Sapori* | SRD |
 | [[Shield of Faith (1-A-L-SFI)\|Shield of Faith]] | `1-A-L-SFI` | [[Abjuration]] | 7.4 | -2.86 | L | *Sawynly* | SRD |
 | [[Silent Image (1-I-L-SI)\|Silent Image]] | `1-I-L-SI` | [[Illusion]] | 6.5 | -2.99 | L | *Sai’-Béwynly* | SRD |
@@ -103,6 +115,7 @@ updated: 2026-11-16
 | [[Summon Liquid (1-C-L-SL)\|Summon Liquid]] | `1-C-L-SL` | [[Conjuration]] | 304 | 0.86 | L | *Seusin* | Rex Invictus |
 | [[Summon Metal (1-C-L-SM)\|Summon Metal]] | `1-C-L-SM` | [[Conjuration]] | 4.2 | -3.41 | L | *Selix* | Rex Invictus |
 | [[Thunderwave (1-V-L-THN)\|Thunderwave]] | `1-V-L-THN` | [[Evocation]] | 785 | 1.81 | L | *Suder-Bépor* | SRD |
+| [[Umbra's Hand (1-N-L-USH)\|Umbra's Hand]] | `1-N-L-USH` | [[Necromancy (School)\|Necromancy]] | 11 | -2.46 | L | *Sourho-’usini* | Warlock of the Magus World |
 | [[Unseen Servant (1-C-M-US)\|Unseen Servant]] | `1-C-M-US` | [[Conjuration]] | 237 | 0.61 | M | *Sewyna* | SRD |
 | [[Vapour Deposition (1-T-L-VD)\|Vapour Deposition]] | `1-T-L-VD` | [[Transmutation]] | 117 | -0.10 | L | *Sielix* | Science Spellbook |
 | [[Volcanum (1-D-L-VLC)\|Volcanum]] | `1-D-L-VLC` | [[Divination]] | 4.5 | -3.35 | L | *Silix* | Science Spellbook |

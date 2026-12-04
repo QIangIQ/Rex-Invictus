@@ -201,6 +201,17 @@ Detection of field traps, enchanted gear and concealed workings during sweeps.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Detect Magic** (World of Gods level 0 (Weave); chapters 799). Senses magic nearby.
+  - Source figures: other: Rank 0 in WMW, tier 1 in PT.
+  - How it was derived or tested: Unlocked by Rank 0 Weave 100%.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Divination]] · [[Spell Breakdown Procedure]] · [[Parzival]]

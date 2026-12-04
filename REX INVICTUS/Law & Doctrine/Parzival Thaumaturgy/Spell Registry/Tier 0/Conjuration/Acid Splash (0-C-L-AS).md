@@ -205,6 +205,18 @@ A low-cost harassment tool for degrading gaskets, cabling and unarmored personne
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Acid Splash** (World of Gods level 0 (Weave); chapters 799). Hurls a bubble of acid.
+  - How it was derived or tested: Unlocked by Rank 0 Weave 100%.
+
+Magus World variants filed as their own workings: [[Acidic Aqua Shot (1-V-L-AAS)|Acidic Aqua Shot]] (1).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 0 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

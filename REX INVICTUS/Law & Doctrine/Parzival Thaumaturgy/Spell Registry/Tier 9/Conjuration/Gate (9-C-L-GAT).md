@@ -199,6 +199,15 @@ Strategic-scale troop and materiel transfer between planes, or a summons that ca
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Extradimensional Summon (9-C-L-ES)|Extradimensional Summon]] (9) · [[Summon Demonic Army (10-C-M-SDAM)|Summon Demonic Army]] (10).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 9 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

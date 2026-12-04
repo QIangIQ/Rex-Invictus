@@ -201,6 +201,17 @@ Cheap force multiplier for a fireteam during a short engagement.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Blessing** (rank 1 divine spell; chapters 1005). Basic divine buff granted to followers.
+  - Source figures: cost: divine force bestowed on priests.
+  - How it was derived or tested: Read from the chip's list of divine spells Leylin can bestow; chip later bestowed 13,286 spells (1011).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Enchantment]] · [[Spell Breakdown Procedure]] · [[Parzival]]

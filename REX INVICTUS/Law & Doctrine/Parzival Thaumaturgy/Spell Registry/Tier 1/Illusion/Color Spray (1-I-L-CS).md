@@ -200,6 +200,17 @@ Close-range flash device against small groups.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Colour Spray** (World of Gods level 2 (Weave); chapters 899). Rainbow rays that stun targets briefly.
+  - Source figures: cast time: instant; duration: brief pause; other: Nine cast in a row.
+  - How it was derived or tested: Leylin showed massed casts of a weak spell cause a qualitative change.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Illusion]] · [[Spell Breakdown Procedure]] · [[Parzival]]

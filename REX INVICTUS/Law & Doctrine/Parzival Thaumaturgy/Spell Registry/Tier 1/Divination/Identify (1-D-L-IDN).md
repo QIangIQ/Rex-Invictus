@@ -198,6 +198,17 @@ Used by logistics and intelligence staff to triage captured enchanted materiel a
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Appraisal / Identify** (World of Gods (Weave); chapters 851, 865). Reveals an item's properties and hidden content.
+  - Source figures: range: touch; other: Results digitised by the chip into name, weight, materials, effects.
+  - How it was derived or tested: Chip converted Identify results into structured appraisals (e.g. Wizard Ring 11g).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Divination]] · [[Spell Breakdown Procedure]] · [[Parzival]]

@@ -202,6 +202,16 @@ Cheap terrain denial on stairs, ramps and choke points, and an obstacle for whee
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Grease** (World of Gods level 1 (Weave); chapters 823). Coats an area in slippery grease.
+  - How it was derived or tested: No measurement.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

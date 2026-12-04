@@ -9,7 +9,7 @@ updated: 2026-11-16
 ---
 
 
-**[[Tier 6 Workings]]** lists the 35 registered workings of the 6th Tier in [[Parzival Thaumaturgy]]. A 6th Tier working is supplied by a slot quantum of **51,945 Pz** (77.92 MJ), per [[Mana-Parzival Conversion]].
+**[[Tier 6 Workings]]** lists the 40 registered workings of the 6th Tier in [[Parzival Thaumaturgy]]. A 6th Tier working is supplied by a slot quantum of **51,945 Pz** (77.92 MJ), per [[Mana-Parzival Conversion]].
 
 ---
 
@@ -32,9 +32,13 @@ updated: 2026-11-16
 | [[Contingency (6-V-L-CNTI)\|Contingency]] | `6-V-L-CNTI` | [[Evocation]] | 1,491 | 2.45 | L | *Rupory* | SRD |
 | [[Create Chimera (6-T-L-CCE)\|Create Chimera]] | `6-T-L-CCE` | [[Transmutation]] | 13,039 | 4.62 | L | *Rielix* | Science Spellbook |
 | [[Create Undead (6-N-L-CU)\|Create Undead]] | `6-N-L-CU` | [[Necromancy (School)\|Necromancy]] | 16,399 | 4.85 | L | *Rouspul* | SRD |
+| [[Devour (6-N-L-DVR)\|Devour]] | `6-N-L-DVR` | [[Necromancy (School)\|Necromancy]] | 3,525 | 3.31 | L | *Rourho-’lix* | Warlock of the Magus World |
 | [[Disintegrate (6-P-L-DSN)\|Disintegrate]] | `6-P-L-DSN` | [[Transmutation]] | 19,734 | 5.03 | L | *Rieton-Bewyn* | SRD |
+| [[Distrait Dream (6-E-L-DDS)\|Distrait Dream]] | `6-E-L-DDS` | [[Enchantment]] | 1,081 | 2.13 | L | *Ro’-Sowynse* | Warlock of the Magus World |
+| [[Explosive Cloudkill (6-C-L-EC)\|Explosive Cloudkill]] | `6-C-L-EC` | [[Conjuration]] | 6,376 | 3.90 | L | *Renis-Somully* | Warlock of the Magus World |
 | [[Eyebite (6-N-L-EYB)\|Eyebite]] | `6-N-L-EYB` | [[Necromancy (School)\|Necromancy]] | 781 | 1.80 | L | *Rouporse* | SRD |
 | [[Find the Path (6-D-L-FP)\|Find the Path]] | `6-D-L-FP` | [[Divination]] | 9,550 | 4.31 | L | *Riporyi* | SRD |
+| [[Flaming Undead Aves (6-V-L-FUA)\|Flaming Undead Aves]] | `6-V-L-FUA` | [[Evocation]] | 74,025 | 6.35 | L | *Ruire-Napor* | Warlock of the Magus World |
 | [[Flesh to Stone (6-T-L-FSE)\|Flesh to Stone]] | `6-T-L-FSE` | [[Transmutation]] | 1,019 | 2.07 | L | *Riewynse* | SRD |
 | [[Forbiddance (6-A-L-FRBB)\|Forbiddance]] | `6-A-L-FRBB` | [[Abjuration]] | 14,822 | 4.75 | L | *Ra’-Bielixl* | SRD |
 | [[Freezing Sphere (6-V-M-FSZ)\|Freezing Sphere]] | `6-V-M-FSZ` | [[Evocation]] | 189,647 | 7.29 | M | *Rulod-Sisphin* | SRD |
@@ -52,6 +56,7 @@ updated: 2026-11-16
 | [[Programmed Illusion (6-I-L-PI)\|Programmed Illusion]] | `6-I-L-PI` | [[Illusion]] | 697 | 1.69 | L | *Rai’-Bormulis* | SRD |
 | [[Summon Demon Core (6-A-M-SDC)\|Summon Demon Core]] | `6-A-M-SDC` | [[Abjuration]] | 343,601 | 7.89 | M | *Ranat-Seusinis* | Science Spellbook |
 | [[Sunbeam (6-V-L-SNB)\|Sunbeam]] | `6-V-L-SNB` | [[Evocation]] | 11,489 | 4.49 | L | *Runat-Leporse* | SRD |
+| [[Thorned Thundercry (6-V-L-TT)\|Thorned Thundercry]] | `6-V-L-TT` | [[Evocation]] | 28,888 | 5.41 | L | *Ruder-Nipor* | Warlock of the Magus World |
 | [[Transport via Plants (6-C-L-TP)\|Transport via Plants]] | `6-C-L-TP` | [[Conjuration]] | 64,519 | 6.22 | L | *Respuli* | SRD |
 | [[True Seeing (6-D-L-TSU)\|True Seeing]] | `6-D-L-TSU` | [[Divination]] | 805 | 1.83 | L | *Rilixa* | SRD |
 | [[Wall of Ice (6-V-M-WI)\|Wall of Ice]] | `6-V-M-WI` | [[Evocation]] | 88,169 | 6.53 | M | *Rulod-Semully* | SRD |

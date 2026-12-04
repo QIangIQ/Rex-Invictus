@@ -1,0 +1,9 @@
+{
+  "id": "graph-performance-tuner",
+  "name": "Graph Performance Tuner",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Makes the graph view lighter on large vaults: frame-rate cap, reduced render resolution, label and link limits, and hiding low-link notes.",
+  "author": "QIangIQ",
+  "isDesktopOnly": false
+}

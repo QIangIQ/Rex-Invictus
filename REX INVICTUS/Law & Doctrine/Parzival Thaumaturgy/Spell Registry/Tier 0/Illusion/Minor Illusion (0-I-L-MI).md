@@ -199,6 +199,15 @@ A cheap distraction, such as footsteps down a corridor or a crate to hide behind
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Ghost Sound (0-I-L-GS)|Ghost Sound]] (0).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 0 Workings]] · [[Illusion]] · [[Spell Breakdown Procedure]] · [[Parzival]]

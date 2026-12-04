@@ -199,6 +199,17 @@ A substitute for night-vision equipment for one soldier for a full night patrol.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Night Vision** (acolyte / rank 1 utility; chapters 324). Lets the caster see in the dark as if it were day without giving off light.
+  - Source figures: range: self; duration: sustained.
+  - How it was derived or tested: Standard subterranean-world spell; used alongside the chip's 3D maze model.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 2 Workings]] · [[Transmutation]] · [[Spell Breakdown Procedure]] · [[Parzival]]
