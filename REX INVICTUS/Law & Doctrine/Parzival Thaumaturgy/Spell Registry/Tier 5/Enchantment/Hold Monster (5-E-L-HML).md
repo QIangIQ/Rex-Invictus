@@ -202,6 +202,17 @@ Neutralises a large beast, alien or war construct with a biological mind for a d
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Hold Monster** (World of Gods level 5 (Weave); chapters 910, 1026). Wraps the target in light that leaves it unable to move.
+  - Source figures: cast time: noiseless, near instant; cost: spell slot; other: held an earth dragon and later a flame balor.
+  - How it was derived or tested: Cast noiselessly so the earth dragon could not even warn its comrade.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 5 Workings]] · [[Enchantment]] · [[Spell Breakdown Procedure]] · [[Parzival]]

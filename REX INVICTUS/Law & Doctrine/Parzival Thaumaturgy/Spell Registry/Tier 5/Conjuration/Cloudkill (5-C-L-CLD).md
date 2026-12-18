@@ -210,6 +210,19 @@ Area denial and bunker clearing; harms even sealed breathing.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Cloudkill** (World of Gods (Weave); chapters 865, 901, 1187). Black corrosive clouds descend and blind and harm the enemy. A poisonous cloud that kills those caught in it.
+  - Source figures: range: area.
+  - How it was derived or tested: No measurement. None.
+
+Magus World variants filed as their own workings: [[Cloud of Afterlife (1-C-M-CAO)|Cloud of Afterlife]] (1) · [[Flaming Cloud of Afterlife (1-C-M-FCA)|Flaming Cloud of Afterlife]] (1) · [[Toxic Bile (3-C-L-TBX)|Toxic Bile]] (3) · [[Explosive Cloudkill (6-C-L-EC)|Explosive Cloudkill]] (6).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 5 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

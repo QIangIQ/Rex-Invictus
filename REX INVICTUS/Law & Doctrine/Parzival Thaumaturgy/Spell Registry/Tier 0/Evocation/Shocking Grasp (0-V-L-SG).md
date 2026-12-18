@@ -202,6 +202,15 @@ Close-quarters stun-strike, effective against armoured targets.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Electric Jolt (0-V-L-EJ)|Electric Jolt]] (0).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 0 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

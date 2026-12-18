@@ -201,6 +201,19 @@ Gives an infantry soldier personal flight for 10 minutes, enough for rooftop ins
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Fly** (World of Gods level 3 (Weave); chapters 818, 823). Lets the caster fly.
+  - Source figures: range: self; cost: one rank 3 slot; other: 60 feet per second.
+  - How it was derived or tested: Speed noted as 60 feet a second.
+
+Magus World variants filed as their own workings: [[Shadow Wings (3-T-L-SWA)|Shadow Wings]] (3) · [[Flight of the Dragon (4-T-L-FDI)|Flight of the Dragon]] (4).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 3 Workings]] · [[Transmutation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

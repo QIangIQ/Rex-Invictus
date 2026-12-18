@@ -23,3 +23,30 @@ Equipped with [[Weapon Parts and Variants]]
 - Fire control reads the spinal ports and puts the rifle on target ~40 ms before the pilot decides to shoot.
 - 1,200 vector nozzles and 35 ms leg muscle bundles.
 - Named here: TW-SP-PKAX "Tau Seneschal" (reserve pilot Rudolf Würger). Chief Engineer Mihail Popescu-Vrancea and Apprentice Ines Bauer of the Forge Cohort.
+
+## Honour Titan visual reference (author ruling, 2026-11-30)
+The author supplied five reference images (saved in [[Reference]]: titan-ref-1 to titan-ref-5) that set the Honour Titans' scale, silhouette and look. They replace the earlier lean, slate-blue, reverse-jointed AC-style profile.
+- **Scale:** about 110 m standing, taller than a cathedral spire. Kneeling, a Titan still overtops city spires, and infantry and knights stand ankle-high to it. Mass stays at about 400,000 t ("heavier than most high-rises").
+- **Silhouette:** an armoured knight fused with a machine. Humanoid plated legs end in clawed sabatons. Overlapping lames of plate cover the chest and thighs, great rounded pauldrons hide the shoulder racks, and a hunched, predatory stance carries the weight. The narrow helm is crowned with swept-back spikes and has a single glowing visor slit.
+- **Dress:** tabards or capes of ablative mesh, with Lance banners and ribbons at the shoulder.
+- **Palette:** blackened gunmetal and dark steel, with glow lines in ember red or ice blue (visor, vents, thrusters). Thruster wash is red-orange, and the vents glow ember.
+- **Weapons seen:** a long rifle-lance, a heavy gun-arm or gatling with glowing cooling vents, shoulder-mounted pods, a crystalline blue energy greatsword, and, on some variants, mechanical serpent-limbs.
+- **Capabilities stay as written:** the 23-layer protection stack, multi-axis boosts up to 2 km/s, pinwheels at about 30 PJ, pilots in perfluorocarbon capsules, and optional Athenian demigod AI integration (Eule on Kappa Margrave).
+- **Applied:** XXI 0639 Kappa Margrave draft (2026-11-30). The XXI Google Doc still carries the old profile at 0616 Titan Deck, the 0630 marsh drop, Columbus Circle 0614 and one "sixty-metre" line, and is pending the author's OK.
+
+### Amendment (author ruling, 2026-11-30): amalgamated profile
+The author ruled that the Titans merge both looks, and this overrides the knight-only silhouette above.
+- **Keeps the original profile:**
+  - reverse-jointed "chicken" legs bending backward at the knee to three-clawed feet;
+  - a narrow waist and broad, heavy shoulders carrying the racks;
+  - a small blunt wedge head with one visor slit;
+  - the rifle and the gun-arm;
+  - the slate-blue and gun-bronze paint.
+- **Adds from the reference images:**
+  - overlapping knightly plate lames, soot-darkened, from hip to hock and across the chest;
+  - great rounded pauldrons over the racks;
+  - a crown of swept-back spikes on the wedge head, with a red visor glow;
+  - a mesh tabard with the Lance banner;
+  - ember-glowing cooling vents;
+  - a standing height of about 110 m.
+- The weapon options and capabilities listed above are unchanged.

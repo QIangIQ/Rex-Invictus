@@ -199,6 +199,15 @@ Secures hatches and vaults against breaching without power; the gold dust anchor
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Level Two Lock (1-A-L-LTL)|Level Two Lock]] (1).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 2 Workings]] · [[Abjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

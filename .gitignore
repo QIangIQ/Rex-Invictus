@@ -15,3 +15,4 @@ desktop.ini
 
 # Bundled third-party plugin code (reinstalled by Obsidian; trips secret scanning)
 .obsidian/plugins/mcp-tools-istefox/main.js
+.obsidian/plugins/mcp-tools-istefox/data.json

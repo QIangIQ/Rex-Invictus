@@ -206,6 +206,19 @@ Breaching walls, hulls and force barriers, and permanent elimination of a single
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Disintegrate** (World of Gods level 6 (Weave); chapters 911). A disintegrating ray used to cripple the red dragon.
+  - Source figures: cast time: instant; cost: spell slot; duration: instant.
+  - How it was derived or tested: None; standard combat use.
+
+Magus World variants filed as their own workings: [[Fatality's Tip (4-V-L-FST)|Fatality's Tip]] (4) · [[Absolute Break (10-T-L-ABS)|Absolute Break]] (10).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 6 Workings]] · [[Transmutation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

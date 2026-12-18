@@ -32,6 +32,7 @@ updated: 2026-11-16
 | [[Skymark Flare (MM-LK-AL-LT-SK)\|Skymark Flare]] | Marker round for counter-artillery | 46 | −1.03 | field tactic |
 | [[Haze Screen (ML)\|Haze Screen]] | Smoke by bounding | 83 | −0.44 | field tactic |
 | [[Ghost Battery (SIM-LT-CK-ML)\|Ghost Battery]] | Decoy casters that drain hostile counters | 196 | 0.42 | proposal |
+| [[Hush Cell (SI-INV-SH-TI-GW)\|Hush Cell]] | Soundproof cell: two force shells with a vacuum gap under Silence and Invisibility | 283 | 0.79 | proposal |
 | [[Periscope Eye (AE-LK-CK-SK)\|Periscope Eye]] | Hidden observation over a parapet or corner | 542 | 1.44 | proposal |
 | [[Magical Railcannon (SM-S-G-A-C)\|Magical Railcannon]] | Cloaked hypervelocity bolt | 730 | 1.74 | field tactic |
 | [[Mire Line (SL-TI-GL-FC)\|Mire Line]] | Trench floor to adhesive mud | 1,077 | 2.12 | proposal |
@@ -40,6 +41,7 @@ updated: 2026-11-16
 | [[Breach Stack (KN-SI-BL-LT-ML)\|Breach Stack]] | Silent room entry | 1,395 | 2.38 | proposal |
 | [[Anti-Mage Primer (SP-TI-MM-DM-SH-AC-BL-AL)\|Anti-Mage Primer]] | Opens a ward stack for a killing working | 1,838 | 2.66 | field tactic |
 | [[Mist Picket (FC-TI-TR-AL)\|Mist Picket]] | Tripwired mist that releases a defence stack against missiles | about 5,800 | 3.8 | author concept, estimated |
+| [[Prism Harvest Formation (DM-AW-AW-TI)\|Prism Harvest Formation]] | Attuned ward formation: outer scatters beams, inner harvests supply | 5,210 | 3.70 | proposal |
 
 ### Variants
 
@@ -76,7 +78,7 @@ The analysis began with three tactics already in use. Ranked by cost they are Sk
 
 ## The five proposals
 
-Five further combinations were designed for urban and trench fighting: [[Breach Stack (KN-SI-BL-LT-ML)|Breach Stack]], [[Skyfall Mortar (SM-BL-AL-SK)|Skyfall Mortar]], [[Periscope Eye (AE-LK-CK-SK)|Periscope Eye]], [[Ghost Battery (SIM-LT-CK-ML)|Ghost Battery]] and [[Mire Line (SL-TI-GL-FC)|Mire Line]]. They are proposals, not canon, until used in a chapter.
+Five further combinations were designed for urban and trench fighting: [[Breach Stack (KN-SI-BL-LT-ML)|Breach Stack]], [[Skyfall Mortar (SM-BL-AL-SK)|Skyfall Mortar]], [[Periscope Eye (AE-LK-CK-SK)|Periscope Eye]], [[Ghost Battery (SIM-LT-CK-ML)|Ghost Battery]] and [[Mire Line (SL-TI-GL-FC)|Mire Line]]. They are proposals, not canon, until used in a chapter. [[Hush Cell (SI-INV-SH-TI-GW)|Hush Cell]] (2026-11-28) adds sound isolation: two force shells 3 mm apart with the gap pumped to vacuum, under Silence and Invisibility. [[Prism Harvest Formation (DM-AW-AW-TI)|Prism Harvest Formation]] (2026-11-28) is the worked example of an attuned dynamic ward; see [[Attuned Wards and Deflectors]].
 
 ## The primer payoff
 

@@ -201,6 +201,20 @@ Flexible light anti-personnel fire.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Scorching Touch** (rank 2; chapters 267, 277, 282, 285, 310, 341, 357). Shoots lines of fiery energy that can combine into one thick beam piercing the target. Thrown red powder becomes two long, narrow scorching rays that burn holes through targets.
+  - Source figures: other: uses a cloud of red powder; streaks can merge to arm thickness.
+  - How it was derived or tested: Chip analysed the model mid-fight once Leylin reached rank 2, then drilled it in simulation until it handled like decades of practice. Casting it at rank 1 with only part of his spiritual force solidified caused backlash and cracked his spiritual crystal (ch 310).
+- **Scorching Ray (arcane model)** (arcane spell (Weave-free); chapters 900, 914). Fires a ray of fire. Rays of fire fired in rapid succession.
+  - Source figures: range: ray; cost: ambient elemental particles, no Weave.
+  - How it was derived or tested: Self-built arcane model, converting a Weave spell to draw on elemental particles in the air. None.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 2 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

@@ -202,6 +202,16 @@ A field-craft convenience for warming rations, marking surfaces and lighting fir
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Prestidigitation** (World of Gods level 0 (Weave); chapters 799). Minor magical tricks.
+  - How it was derived or tested: Unlocked by Rank 0 Weave 100%.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 0 Workings]] · [[Transmutation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

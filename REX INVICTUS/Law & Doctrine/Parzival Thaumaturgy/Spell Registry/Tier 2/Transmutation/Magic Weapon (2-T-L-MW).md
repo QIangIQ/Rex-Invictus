@@ -200,6 +200,19 @@ Lets standard-issue blades and bayonets harm creatures that ignore conventional 
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Enchant Weapon** (World of Gods low rank; chapters 901). Magically empowers the knights' weapons for battle.
+  - Source figures: cast time: instant; range: allies' weapons; cost: spell slot.
+  - How it was derived or tested: None.
+
+Magus World variants filed as their own workings: [[Enchant Item (1-T-L-EI)|Enchant Item]] (1).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 2 Workings]] · [[Transmutation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

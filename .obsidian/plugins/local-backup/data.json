@@ -1,6 +1,6 @@
 {
   "versionValue": "0.1.7",
-  "startupBackupStatus": true,
+  "startupBackupStatus": false,
   "lifecycleValue": "3",
   "backupsPerDayValue": "3",
   "maxRetriesValue": "1",

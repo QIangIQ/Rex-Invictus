@@ -163,6 +163,10 @@ The [[Chinese Pantheon]] was the Divine civilization ruled by the Jade Emperor. 
 
 ---
 
+## Chinese Myth (IRL)
+
+Called Yuhuang Dadi (玉皇大帝) in Taoism, the Jade Emperor rules the gods as the first of the Four Sovereigns. Unlike the heads of many other pantheons he is not the supreme deity: he ranks below the [[Three Purities]], and some traditions treat him as their deputy. Some also identify him as the Heaven Officer of the Sanguan. In Chinese fantasy novels his court, the [[Heavenly Palace]], usually stands for rigid hierarchy and the taboos of traditional society, which is what [[Sun Wukong]] rebels against. Folk tales make him the uncle of [[Erlang Shen]] and [[Huashan Shengmu]]. See [[Chinese Mythological Figures#Taoism|Chinese Mythological Figures]].
+
 ## Sources
 
 - *My Three Wives Are Beautiful Vampires* Wiki (Fandom), "Jade Emperor".

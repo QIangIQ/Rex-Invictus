@@ -202,6 +202,15 @@ Removes a single key enemy, such as a commander or heavy combatant, from the fig
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Distorted Labyrinth (5-C-M-DLS)|Distorted Labyrinth]] (5).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 8 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

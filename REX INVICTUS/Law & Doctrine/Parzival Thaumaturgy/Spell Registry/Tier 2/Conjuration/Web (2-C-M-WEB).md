@@ -201,6 +201,17 @@ Cheap immobilisation of infantry in corridors; it burns away quickly.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Web** (World of Gods level 2 (Weave); chapters 801, 813). A huge sticky white web erupts from the ground and binds the target.
+  - Source figures: cast time: prepared a day ahead; cost: one rank 2 slot; other: So sticky a bull could not escape.
+  - How it was derived or tested: Chip stored it as a rank 2 slot node; preparation erased the model from memory, which the chip re-transmitted.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 2 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

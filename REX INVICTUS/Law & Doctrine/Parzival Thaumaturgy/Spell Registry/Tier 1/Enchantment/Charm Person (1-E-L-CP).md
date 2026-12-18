@@ -202,6 +202,17 @@ Social engineering at checkpoints; the target's later awareness is an intelligen
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Charm Person** (World of Gods level 1 (Weave); chapters 808). Charms the mind of a person, leaving them dazed and obedient.
+  - Source figures: range: eye contact; success rate: strong on commoners, weak on Professionals.
+  - How it was derived or tested: Leylin judged it would only daze a strong warrior for a few seconds.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Enchantment]] · [[Spell Breakdown Procedure]] · [[Parzival]]

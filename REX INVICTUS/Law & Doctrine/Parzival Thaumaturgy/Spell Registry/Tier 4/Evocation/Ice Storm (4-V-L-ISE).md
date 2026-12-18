@@ -206,6 +206,19 @@ A fire-support option against troops in the open or under light cover, with a li
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Ice Storm** (World of Gods level 4 (Weave); chapters 836). A snow storm that turns a wide area into ice and snow.
+  - Source figures: range: large area.
+  - How it was derived or tested: No measurement.
+
+Magus World variants filed as their own workings: [[Ice Age (10-V-L-IA)|Ice Age]] (10).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 4 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

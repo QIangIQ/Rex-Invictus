@@ -198,6 +198,19 @@ Removes enemy wards, buffs and field traps; a staple of counter-caster teams.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Dispel Magic** (World of Gods level 3 (divine and arcane); chapters 823, 832). Strips active protective spells and briefly cuts a wizard off from the Weave.
+  - Source figures: duration: Weave isolation countdown 5 seconds; other: Cut access to level 2 and 3 Weave only; fully decoded levels 0 and 1 unaffected.
+  - How it was derived or tested: Chip logged the 5 second loss of levels 2 and 3 and showed decoded layers are immune.
+
+Magus World variants filed as their own workings: [[Greater Disjunction (10-A-L-GD)|Greater Disjunction]] (10).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 3 Workings]] · [[Abjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

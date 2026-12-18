@@ -204,6 +204,24 @@ The standard artillery round of a field-caster, comparable to a heavy grenade or
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Secondary Energy Fireball** (rank 1 (Magus spell; model sold to acolytes); chapters 12, 29, 84, 356). Summons a large fireball that explodes on the target, leaving a crater. A fireball cast by defending Magi in a siege volley.
+  - Source figures: degrees: crater 3 m wide, 2 m deep; other: at least 1000 degrees Celsius; prerequisites Foundations of Negative Energy, Construction of Spell Models.
+  - How it was derived or tested: The chip measured a Magus's cast at over 1000 degrees (ch 12); Leylin recorded the model and the chip's analysis ran slowly (9.23% after hours, ch 84). Observed only.
+- **Explosive Fireball** (rank 2; chapters 421, 425, 433). Fires many giant fireballs that explode on the target.
+  - How it was derived or tested: Observed only.
+- **Fireball** (World of Gods level 3 (Weave); chapters 812, 836, 849, 864, 899, 914, 926, 935). An exploding ball of flame that engulfs an area. Hurls an exploding ball of fire that burns everything in the blast.
+  - Source figures: cast time: instant after level decoded; cost: one rank 3 slot; other: Burns everything within about five metres; massed with Flaming Sphere to mimic Meteor Swarm.
+  - How it was derived or tested: Once rank 3 Weave hit 100% (897) it needed no materials and could be cast in large numbers. No new testing; used as a standard Weave spell and built into the Red Dragon Sword as a 3-per-day item ability.
+
+Magus World variants filed as their own workings: [[Latent Fireball (2-V-L-LF)|Latent Fireball]] (2) · [[Phantom Fireball (3-V-M-PFA)|Phantom Fireball]] (3).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 3 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

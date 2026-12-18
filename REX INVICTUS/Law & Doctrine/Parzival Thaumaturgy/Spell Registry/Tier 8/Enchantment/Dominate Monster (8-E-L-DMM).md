@@ -204,6 +204,15 @@ Capture of an enemy champion, pilot or large creature as an asset for an hour.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+Magus World variants filed as their own workings: [[Fall of Seven Sins (10-E-L-FSSL)|Fall of Seven Sins]] (10).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 8 Workings]] · [[Enchantment]] · [[Spell Breakdown Procedure]] · [[Parzival]]

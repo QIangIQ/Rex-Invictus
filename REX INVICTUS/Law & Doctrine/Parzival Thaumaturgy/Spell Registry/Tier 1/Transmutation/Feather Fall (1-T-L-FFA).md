@@ -198,6 +198,16 @@ A reaction-speed safety net for airborne insertion, ejected aircrew or troops bl
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Floating Feather** (rank 0; chapters 108, 109). Lightens the targets' weight so they float down safely.
+  - How it was derived or tested: Used on the whole team to descend a shaft.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Transmutation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

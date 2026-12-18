@@ -200,6 +200,22 @@ Strategic insertion and extraction with no transit exposure; poor intelligence o
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Teleport** (World of Gods (Weave); chapters 849). Opens a teleportation gate to move people.
+  - Source figures: cost: one slot; extra uses need scrolls.
+  - How it was derived or tested: No measurement.
+- **Teleport / Greater Teleportation** (World of Gods level 7 (Weave); chapters 973, 1026). Moves the caster instantly off the battlefield.
+  - Source figures: range: long; cost: spell slot or scroll; duration: instant; other: Greater Teleportation used from a scroll; pit fiends cast it innately.
+  - How it was derived or tested: None.
+
+Magus World variants filed as their own workings: [[Space-time Shift (10-C-L-STS)|Space-time Shift]] (10).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 7 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

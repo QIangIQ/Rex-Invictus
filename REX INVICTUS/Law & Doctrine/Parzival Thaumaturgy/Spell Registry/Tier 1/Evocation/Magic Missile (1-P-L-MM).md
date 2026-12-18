@@ -201,6 +201,19 @@ A cheap, flat-shooting dart for drones, lightly protected targets and fuzed payl
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Magic Missile** (World of Gods level 1 (Weave); chapters 866). A homing force bolt that leaves a sunken wound.
+  - Source figures: other: Curved trajectory, knocks arrows aside without losing power.
+  - How it was derived or tested: No measurement.
+
+Magus World variants filed as their own workings: [[Arcane Missile (2-P-L-AMC)|Arcane Missile]] (2).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 1 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

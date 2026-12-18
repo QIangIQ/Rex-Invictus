@@ -197,6 +197,17 @@ Buys several free actions for repositioning, preparation or escape, though it ca
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Timestop** (legendary arcane spell; chapters 974, 983, 984, 1005). Stops time so the caster can kill two legendaries before they react.
+  - Source figures: cast time: instant; range: self; cost: legendary arcane slot; other: useless on demigods and gods with Epic Magic Resistance or a Divine Body.
+  - How it was derived or tested: Chip scans note that Epic Magic Resistance and Divine Body make targets immune to it.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 9 Workings]] · [[Transmutation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

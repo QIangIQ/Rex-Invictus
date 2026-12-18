@@ -203,10 +203,22 @@ Although the Chinese Pantheon no longer exists as an independent Divine faction,
 - [[Diablo]] originally intended to eliminate the Chinese Gods while exploiting the Demonic forces of their [[Greek Underworld|Underworld]]. His plan escalated into the destruction of the entire Pantheon because of the immense number of Souls required for his manifestation.[6]
 - The destruction allowed other supernatural factions to obtain Divine resources previously belonging to the Pantheon. Evie Moriarty received a particularly valuable collection through her cooperation with Diablo.[5]
 - The Chinese Hell was later incorporated into Hindu Hell rather than restored as an independent Underworld.[2]
-- Although Chinese mythology includes figures such as Pangu, Nüwa, Fuxi, [[Sun Wukong]], [[Nezha]] and the Dragon Kings, their membership and abilities in the novel's Chinese Pantheon have not been independently established by the sources used for this article.
+- Although Chinese mythology includes figures such as [[Pangu]], [[Nüwa]], [[Fuxi]], [[Sun Wukong]], [[Nezha]] and the Dragon Kings ([[Ao Guang]]), their membership and abilities in the novel's Chinese Pantheon have not been independently established by the sources used for this article.
 - The destruction of the Pantheon should not be confused with the complete disappearance of Chinese culture or the extinction of every Human living in China. The novel identifies the destruction of the supernatural Pantheon and the devastating Demonic invasion of its associated territory, not the erasure of Chinese civilization from all existence.
 
 ---
+
+## Chinese Myth (IRL)
+
+The real-world gods behind this pantheon are catalogued in [[Chinese Mythological Figures]], grouped by origin. Main entry points:
+
+- **Taoist heaven:** the [[Three Purities]] ([[Yuanshi Tianzun]], [[Taishang Laojun]]), the [[Jade Emperor]], [[Xiwangmu]], the [[Eight Immortals]], [[Taiyi Zhenren]], [[Zhenwu Dadi]].
+- **Buddhist figures:** [[Guanyin]], [[Buddha]].
+- **Creation and ancient legend:** [[Pangu]], [[Nüwa]], [[Fuxi]], [[Huangdi]], [[Shennong]], [[Chiyou]], [[Gonggong]], [[Zhurong]], [[Hou Yi]], [[Chang'e]], [[Da Yu]].
+- **Journey to the West:** [[Sun Wukong]], [[Tang Sanzang]], [[Zhu Bajie]], [[Sha Wujing]], [[Bai Long Ma]], [[Niu Mo Wang]], [[Tieshan Gongzhu]], [[Hong Haier]], [[Baigu Jing]].
+- **Investiture of the Gods:** [[Jiang Ziya]], [[Nezha]], [[Li Jing]], [[Erlang Shen]], [[Lei Zhenzi]], [[Da Ji]], [[Shengong Bao]], [[Tongtian Jiaozhu]], [[Nanji Xianweng]], [[Zhou Wu Wang]].
+- **Folk legends and deified heroes:** [[Bai Suzhen]], [[Fahai]], [[Huashan Shengmu]], [[Ao Guang]], [[Mazu]], [[Guan Yu]], [[Zhong Kui]].
+- **Chinese Hell:** [[Yanluo Wang]], [[Dongyue Dadi]], [[Meng Po]].
 
 ## Sources
 

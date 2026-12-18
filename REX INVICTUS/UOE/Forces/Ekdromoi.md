@@ -157,6 +157,18 @@ Ekdromoi are among the few Imperial personnel authorized for black-tier ordnance
 - [[VAS-762R RIP ”NAIIL”]] frangible anti-personnel rounds
 - [[IA-762R THMNCLR “PROMETHEUS-IX”]], a micro-thermonuclear round restricted to black-tier deployment
 - Miniature thermal anti-armor grenades
+- **Spinal howitzer** on heavy armor: an artillery cannon carried along the operator's back and fired from a braced stance (see *Firing brace* below)
+
+#### Firing brace
+
+*Author's ruling, 2026-11-28.*
+
+The spinal howitzer of Ekdromoi heavy armor does two jobs. On the move, the rifled barrel lies along the back and doubles as armor over the wearer's spine. To fire, the operator braces and the suit mechanically shifts the spine forward until it sits between the lungs.
+
+The brace is the cannon's price:
+
+- It is very painful, and the operator is almost completely immobile for as long as the gun is firing.
+- While braced, the operator cannot walk, turn or take cover. A heavy that braces has committed to the shot.
 
 #### Electronic Warfare
 

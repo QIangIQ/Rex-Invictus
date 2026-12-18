@@ -9,7 +9,7 @@ updated: 2026-11-16
 ---
 
 
-**[[Tier 8 Workings]]** lists the 20 registered workings of the 8th Tier in [[Parzival Thaumaturgy]]. A 8th Tier working is supplied by a slot quantum of **383,822 Pz** (575.73 MJ), per [[Mana-Parzival Conversion]].
+**[[Tier 8 Workings]]** lists the 21 registered workings of the 8th Tier in [[Parzival Thaumaturgy]]. A 8th Tier working is supplied by a slot quantum of **383,822 Pz** (575.73 MJ), per [[Mana-Parzival Conversion]].
 
 ---
 
@@ -23,6 +23,7 @@ updated: 2026-11-16
 
 | Working | Tag | School | Draw (Pz) | T_E | Grade | Incantation | Source |
 |---|---|---|---|---|---|---|---|
+| [[Alternative World Reincarnation (8-N-L-AWR)\|Alternative World Reincarnation]] | `8-N-L-AWR` | [[Necromancy (School)\|Necromancy]] | 154,898 | 7.09 | L | *Noubaxbiy* | Warlock of the Magus World |
 | [[Animal Shapes (8-T-M-ASM)\|Animal Shapes]] | `8-T-M-ASM` | [[Transmutation]] | 40,635 | 5.75 | M | *Nieusinyi* | SRD |
 | [[Antimagic Field (8-A-L-AFT)\|Antimagic Field]] | `8-A-L-AFT` | [[Abjuration]] | 432,992 | 8.12 | L | *Na’-Seporsi* | SRD |
 | [[Antipathy-Sympathy (8-E-L-ASP)\|Antipathy/Sympathy]] | `8-E-L-ASP` | [[Enchantment]] | 91,199 | 6.56 | L | *No’-Baiwyny* | SRD |

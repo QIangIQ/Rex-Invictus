@@ -205,6 +205,17 @@ A heavy single-target kill with a strategic side effect: each fallen enemy soldi
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Finger of Death** (World of Gods level 7 (Weave); chapters 935, 1002). Dark rays enter the target's forehead and kill it.
+  - Source figures: cast time: instant; range: touch range of a ray; cost: spell slot; duration: instant.
+  - How it was derived or tested: None.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 7 Workings]] · [[Necromancy (School)|Necromancy]] · [[Spell Breakdown Procedure]] · [[Parzival]]

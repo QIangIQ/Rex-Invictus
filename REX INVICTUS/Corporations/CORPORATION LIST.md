@@ -1,6 +1,6 @@
 Corporations that operate within the [[UOE]], or alongside it
 
-| [[Akvantages Mercenary Liaison Organization]]                 |
+| [[Akvantages Mercenary Liaison Organization]]              |
 | ---------------------------------------------------------- |
 | [[Aldra Mercenary Liaison Organization]]                   |
 | [[ARES technicha]]                                         |
@@ -43,12 +43,12 @@ Corporations that operate within the [[UOE]], or alongside it
 | [[Vanguard Armament Solutions]]                            |
 | [[Vestal Fringe Corporation]]                              |
 
-| [[Thousand Peaks Trading Company]] |
-| ---------------------------------- |
-|                                    |
-|                                    |
-|                                    |
-|                                    |
-|                                    |
-|                                    |
-|                                    |
+| [[Thousand Peaks Trading Company]]      |
+| --------------------------------------- |
+| [[Taixuan Heavy Industries]]            |
+| [[Nanzhou Mechanical Academy Workshop]] |
+|                                         |
+|                                         |
+|                                         |
+|                                         |
+|                                         |

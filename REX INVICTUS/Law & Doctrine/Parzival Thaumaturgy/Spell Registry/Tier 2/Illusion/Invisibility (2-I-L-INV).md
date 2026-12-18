@@ -200,6 +200,19 @@ Supports infiltration, reconnaissance and hostage recovery against visual observ
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Invisibility** (World of Gods (Weave); chapters 864, 865). Makes the caster transparent and unseen.
+  - Source figures: range: self; other: Stacked with Dust of Disappearance; only a detection spell reveals it.
+  - How it was derived or tested: Chip simulation rated mercenary invisibility potions easy to detect.
+
+Magus World variants filed as their own workings: [[Shadow Concealment (2-I-L-SCD)|Shadow Concealment]] (2) · [[Shadow Stealth (2-I-L-SSD)|Shadow Stealth]] (2) · [[Illusory Body (Second Stage) (3-I-L-IBSS)|Illusory Body (Second Stage)]] (3).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 2 Workings]] · [[Illusion]] · [[Spell Breakdown Procedure]] · [[Parzival]]

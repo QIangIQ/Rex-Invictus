@@ -205,6 +205,17 @@ A mobile area-denial charge that can be rolled down corridors and over low walls
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Flaming Sphere** (World of Gods level 2 (Weave); chapters 899). A rolling sphere of fire.
+  - Source figures: cast time: instant; other: Massed with Fireball to mimic Meteor Swarm.
+  - How it was derived or tested: No measurement.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 2 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

@@ -201,6 +201,17 @@ Handles suspect packages, triggers mechanisms and retrieves items from exposed p
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Mage Hand** (World of Gods level 0 (Weave); chapters 794, 799). Moves an object with an invisible magical hand.
+  - Source figures: cast time: gesture and command.
+  - How it was derived or tested: Chip recorded the cast, letting Leylin deduce prepared Weave casting.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 0 Workings]] · [[Conjuration]] · [[Spell Breakdown Procedure]] · [[Parzival]]

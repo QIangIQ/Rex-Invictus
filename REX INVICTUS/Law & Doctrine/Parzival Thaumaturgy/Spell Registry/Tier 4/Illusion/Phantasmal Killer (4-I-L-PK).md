@@ -206,6 +206,17 @@ Breaks the nerve of a single officer or champion and may disable it outright. St
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Phantasmal Killer** (high-ranked; chapters 985). Fear phantoms that delay the targets from acting.
+  - Source figures: cast time: prepared beforehand; other: blocked Lillian and Alegor.
+  - How it was derived or tested: None.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 4 Workings]] · [[Illusion]] · [[Spell Breakdown Procedure]] · [[Parzival]]

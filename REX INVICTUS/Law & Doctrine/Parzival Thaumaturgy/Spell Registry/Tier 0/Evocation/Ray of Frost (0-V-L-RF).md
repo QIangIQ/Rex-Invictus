@@ -202,6 +202,19 @@ A cheap ranged attack that also slows pursuers.
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **Ray of Frost** (World of Gods level 0 (Weave); chapters 799, 836). A freezing ray.
+  - Source figures: cast time: instant; range: ray; other: Cast alongside Fireball on a pirate ship.
+  - How it was derived or tested: Unlocked by Rank 0 Weave 100%; then castable without preparation or forgetting.
+
+Magus World variants filed as their own workings: [[Frost Innate (2-V-L-FI)|Frost Innate]] (2).
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 0 Workings]] · [[Evocation]] · [[Spell Breakdown Procedure]] · [[Parzival]]

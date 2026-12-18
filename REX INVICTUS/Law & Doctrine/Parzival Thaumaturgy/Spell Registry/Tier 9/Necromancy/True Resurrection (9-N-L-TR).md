@@ -197,6 +197,17 @@ Recovers irreplaceable personnel regardless of the state of the remains, at very
 
 ---
 
+<!-- wmw -->
+## Magus World Canon (WMW)
+
+(Lore adapted from *Warlock of the Magus World*; see [[Warlock of the Magus World Series]]. Figures convert under [[Magus Rank and Degree Conversion]].)
+
+- **True Resurrection** (divine spell, caster rank 19; chapters 966). Restores a dead person to full life.
+  - Source figures: range: touch; cost: very expensive; other: mistaken by onlookers for Poison Removal.
+  - How it was derived or tested: None.
+
+---
+
 ## Related
 
 [[Parzival Thaumaturgy]] · [[Spell Registry]] · [[Tier 9 Workings]] · [[Necromancy (School)|Necromancy]] · [[Spell Breakdown Procedure]] · [[Parzival]]
