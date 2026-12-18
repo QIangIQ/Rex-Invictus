@@ -63,7 +63,7 @@ Known in the story as:
 
 ## Abilities
 
-- Siegfried Type 1 Armored Knight with a battle-axe. Performs an uncapped charge and leap, reaching about the machine's own height, to punch High Mentor [[Ainsley (Highland High Mentor)]] out of the air (ch61).
+- Siegfried Type 1 Armored Knight with a battle-axe. Performs an uncapped charge and leap, reaching about the machine's own height, to punch High Mentor [[Ainsley (Avalonic High Mentor)]] out of the air (ch61).
 
 ---
 
@@ -71,7 +71,7 @@ Known in the story as:
 
 - [[Konrad von Seeckt]] - commander and friend; calls him "Colonel" in battle (ch61). Follows his patient ambush plan (ch35-36).
 - [[Gabriel Jagdfeld]] - meets him on the bell tower in ch40 with a surprised look, then goes downstairs at [[Konrad von Seeckt]]'s word.
-- [[Ainsley (Highland High Mentor)]] - the Britannian High Mentor who kills him.
+- [[Ainsley (Avalonic High Mentor)]] - the Britannian High Mentor who kills him.
 
 ---
 
@@ -81,8 +81,8 @@ Known in the story as:
 - ch36-37 - Fights beside [[Konrad von Seeckt]] against the white Armored Knights.
 - ch40 - Present at the cathedral bell tower and leaves when told.
 - ch60 - Helps kill the last St. George Type 3 with his axe, severing an arm.
-- ch61 - Shouts a warning when [[Ainsley (Highland High Mentor)]]'s force-field sword strikes; after the other knights fall he charges the mage and punches him from the sky.
-- ch62-63 - Rampages among Britannian infantry; [[Ainsley (Highland High Mentor)]] kills him with a Sixth-Circle Disintegrate scroll, leaving only the machine's legs.
+- ch61 - Shouts a warning when [[Ainsley (Avalonic High Mentor)]]'s force-field sword strikes; after the other knights fall he charges the mage and punches him from the sky.
+- ch62-63 - Rampages among Britannian infantry; [[Ainsley (Avalonic High Mentor)]] kills him with a Sixth-Circle Disintegrate scroll, leaving only the machine's legs.
 
 ---
 

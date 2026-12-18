@@ -70,7 +70,7 @@ Known in the story as:
 
 - [[Gabriel Jagdfeld]] - the assigned target; he snipes at him and tracks him as he vanishes into the Ethereal Plane (ch346-349). Never prevails.
 - Team A (Spell Jaegers and Heavy Armor Sergeants) - close comrades after years of joint training; most die (ch349-350).
-- MI6 / Highland Mage Order - sponsors of the operation (ch345-346).
+- MI6 / Avalonic Order - sponsors of the operation (ch345-346).
 
 ---
 

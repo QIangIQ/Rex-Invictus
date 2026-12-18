@@ -5,7 +5,7 @@ aliases:
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -18,7 +18,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Master Pennington]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Master Pennington]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -30,7 +30,7 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
+        - [[Avalonic Order]]
             - [[Master Pennington]]
 
 ---
@@ -39,7 +39,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Elderly Tier-8 Transmutation Archmage of the Highland Mage Order; the Order's highest combat power in the Britannian Expeditionary Force (ch350). Wears a deep purple robe and carries a staff with a large sapphire.
+- Elderly Tier-8 Transmutation Archmage of the Avalonic Order; the Order's highest combat power in the Britannian Expeditionary Force (ch350). Wears a deep purple robe and carries a staff with a large sapphire.
 
 ---
 
@@ -84,8 +84,8 @@ Known in the story as:
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Holy Britannian Empire (Highland Mage Order)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Holy Britannian Empire (Avalonic Order)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian
 - **Gender:** male
 - **First appearance:** ch 350

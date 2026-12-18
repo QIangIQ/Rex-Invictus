@@ -6,7 +6,7 @@ aliases:
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -19,7 +19,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Ellis Whitcombe]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Ellis Whitcombe]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -32,7 +32,7 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
+        - [[Avalonic Order]]
             - [[Ellis Whitcombe]]
 
 ---
@@ -41,7 +41,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- High Mentor and Seventh-Circle Evocation mage, addressed as "Master" by the Britannian staff. Leader of the 18 Highland Mages attached to the Britannian Expeditionary Force at Amiens (ch217). Elderly, white hair and beard, staff of white oak, dark silver-runed robe.
+- High Mentor and Seventh-Circle Evocation mage, addressed as "Master" by the Britannian staff. Leader of the 18 Avalonic Mages attached to the Britannian Expeditionary Force at Amiens (ch217). Elderly, white hair and beard, staff of white oak, dark silver-runed robe.
 
 ---
 
@@ -66,7 +66,7 @@ Known in the story as:
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - hunts him for killing his apprentices and recognises him as the "[[Gabriel Jagdfeld]]"; nearly kills him but is wounded by his street bomb (ch225-229).
-- [[Lachlan (Highland archmage)]] - fellow Seventh-Circle mage and ally; dies in the explosion.
+- [[Lachlan (Avalonic archmage)]] - fellow Seventh-Circle mage and ally; dies in the explosion.
 - Field Marshal John French (real historical person) - commander he pressures to retreat (ch230, 238).
 - [[Walther Krell]] - captain of airship L29, whose crew kill most of his eight mages (ch220, 227-228).
 
@@ -75,8 +75,8 @@ Known in the story as:
 ## Lore & Key Events
 
 - ch217: war council at Amiens. ch219-220: leads eight mages against two Saxon airships, downs airship L24 but loses most of his group to L29.
-- ch225: apprentices [[Tanner (Highland apprentice)]] and [[Sandgren (Highland apprentice)]] die at the railway bridge. ch226-228: chases [[Gabriel Jagdfeld]] through Amiens until L29 intervenes.
-- ch229: survives the street explosion with Dimension Door, left arm broken, and orders the Highland Mages to withdraw. ch230: tells French "this war was unwinnable" and mentions the Prometheus Project. ch238: sails home to report.
+- ch225: apprentices [[Tanner (Avalonic apprentice)]] and [[Sandgren (Avalonic apprentice)]] die at the railway bridge. ch226-228: chases [[Gabriel Jagdfeld]] through Amiens until L29 intervenes.
+- ch229: survives the street explosion with Dimension Door, left arm broken, and orders the Avalonic Mages to withdraw. ch230: tells French "this war was unwinnable" and mentions the Prometheus Project. ch238: sails home to report.
 
 ---
 
@@ -89,8 +89,8 @@ Known in the story as:
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Holy Britannian Empire (Highland Mage Corps)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Holy Britannian Empire (Avalonic Mage Corps)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian
 - **Gender:** male
 - **First appearance:** ch 217

@@ -5,7 +5,7 @@ aliases:
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -18,7 +18,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Edith Pembridge]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Edith Pembridge]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -30,7 +30,7 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
+        - [[Avalonic Order]]
             - [[Edith Pembridge]]
 
 ---
@@ -39,7 +39,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Archmage of the Highland Mage Order, 9th-circle Conjuration; one of the six archmages on its council, seated second to the Speaker [[Ambrose Wetherell]]'s right (ch469).
+- Archmage of the Avalonic Order, 9th-circle Conjuration; one of the six archmages on its council, seated second to the Speaker [[Ambrose Wetherell]]'s right (ch469).
 - Looks in her early thirties through a "secret art", but is older than the Eternal Queen Victoria.
 
 ---
@@ -66,7 +66,7 @@ Conjuration (9th circle); a crystal ball; life-extending art (ch469).
 
 - [[Ambrose Wetherell]] - Speaker; she addresses him informally by his given name and checks his plan.
 - [[Duncan Muirhead]] - fellow archmage; agrees his concerns about the Papal State are valid.
-- [[Selwyn (Highland archmage)]] - fellow archmage (Enchantment Master).
+- [[Selwyn (Avalonic archmage)]] - fellow archmage (Enchantment Master).
 - Queen Victoria and [[Pope Clement XV]] (historical-style figures) - the Queen approved the Blood of the Griffin restart; the Pope's reaction is her worry.
 
 ---
@@ -86,8 +86,8 @@ Alive; involved in the Heart plot.
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Holy Britannia Empire (Highland Mage Order Council)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Holy Britannia Empire (Avalonic Order Council)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian
 - **Gender:** female
 - **First appearance:** ch 467

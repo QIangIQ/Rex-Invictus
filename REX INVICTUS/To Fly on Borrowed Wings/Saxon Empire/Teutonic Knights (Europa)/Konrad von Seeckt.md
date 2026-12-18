@@ -85,14 +85,14 @@ Known in the story as:
 - [[Eugenia von Seeckt]] - sister; teases about her ties to [[Gabriel Jagdfeld]].
 - [[Leona von Fortis]] - superior as Grand Master.
 - [[Edward (Konrad's adjutant)]] - adjutant; dies at Seville.
-- [[Lachlan (Highland archmage)]] - archmage who crushes him at Amiens.
+- [[Lachlan (Avalonic archmage)]] - archmage who crushes him at Amiens.
 - [[Therese von Falkenstein]] - nervous around her (ch107).
 
 ---
 
 ## Lore & Key Events
 
-- ch36-37 leads 12 Knights against the Order of the Garter; trapped in mud by [[Ainsley (Highland High Mentor)]].
+- ch36-37 leads 12 Knights against the Order of the Garter; trapped in mud by [[Ainsley (Avalonic High Mentor)]].
 - ch53 first shaped-charge kill; ch61-64 his Knight's legs cut off by Mordenkainen's Sword; sole survivor of twelve Siegfried pilots (ch65).
 - ch106-111 visits Dresden, takes [[Gabriel Jagdfeld]] to the Patent Office.
 - ch209 Arras: leads a ten-Knight wedge, kills five Garter knights.

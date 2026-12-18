@@ -1,12 +1,12 @@
 ---
-title: "Lachlan (Highland archmage)"
+title: "Lachlan (Avalonic archmage)"
 aliases:
   - "Lachlan"
   - "Archmage Lachlan"
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -19,7 +19,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Lachlan (Highland archmage)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Lachlan (Avalonic archmage)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -32,8 +32,8 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
-            - [[Lachlan (Highland archmage)]]
+        - [[Avalonic Order]]
+            - [[Lachlan (Avalonic archmage)]]
 
 ---
 
@@ -41,14 +41,14 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Seventh-Circle Transmutation Archmage of the Highland Mage Corps, Britannian side; called "Archmage" and "Master" (ch225-229). Unnamed "other Seventh-Circle Transmutation Mage" in ch220, first named in ch225.
+- Seventh-Circle Transmutation Archmage of the Avalonic Mage Corps, Britannian side; called "Archmage" and "Master" (ch225-229). Unnamed "other Seventh-Circle Transmutation Mage" in ch220, first named in ch225.
 - Works as the partner of [[Ellis Whitcombe]] during the defence of Amiens (South City counterattack unit, ch225).
 
 ---
 
 ## Background
 
-Not stated beyond being an older academic mage: years of study in the Mage Tower left him poor at physical exertion (ch227). Described as a pillar of the Highland Mage Corps and a strategic asset to the Empire (ch229).
+Not stated beyond being an older academic mage: years of study in the Mage Tower left him poor at physical exertion (ch227). Described as a pillar of the Avalonic Mage Corps and a strategic asset to the Empire (ch229).
 
 ---
 
@@ -93,8 +93,8 @@ Dead (ch229).
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Britannia (Highland Mage Corps)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Britannia (Avalonic Mage Corps)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian (Scottish)
 - **Gender:** male
 - **First appearance:** ch 220

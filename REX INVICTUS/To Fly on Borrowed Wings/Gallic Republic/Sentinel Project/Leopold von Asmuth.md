@@ -48,7 +48,7 @@ Known in the story as:
 
 - His account (ch363-366): the Magical Research Association blacklisted him because his report on spreading magical affinity to ordinary people via alchemical potions and magitech circuit implantation threatened mage privilege. Saxon agents then tried to kill him at the border and the "Eye of the Loire" Mage Order captured him in anti-magic shackles. Given the choice of being drained for experiments or serving the Gauls, he served (ch364).
 - Says he gave Chardonnet the idea of turning the Paris Catacombs into a "negative energy battery" and improved the project by combining necromancy with biological modification (ch364).
-- Truth (ch370): Britannian intelligence had recruited him, promising a hereditary noble title and ten times better treatment if he brought the Sentinel core technology to Britannia. His plan was a staged laboratory accident plus Feign Death, then retrieval by Highland Mages.
+- Truth (ch370): Britannian intelligence had recruited him, promising a hereditary noble title and ten times better treatment if he brought the Sentinel core technology to Britannia. His plan was a staged laboratory accident plus Feign Death, then retrieval by Avalonic Mages.
 
 ---
 
@@ -71,7 +71,7 @@ Known in the story as:
 - [[Gabriel Jagdfeld]] - enemy turned captive turned betrayer; offers a deal (protection for research and three potions, ch365), then strikes him with Negative Energy Flood (ch368). Killed by his slap (ch369).
 - Fritz Haber (real historical person) - studied his textbook; later analyses his potions (ch361, 371).
 - Section III operatives - two assigned to "support" him are killed by his Vampiric Touch (ch368).
-- Britannian intelligence / Highland Mages - his secret patrons, whose retrieval force the Sentinels rout (ch370).
+- Britannian intelligence / Avalonic Mages - his secret patrons, whose retrieval force the Sentinels rout (ch370).
 - Gallic Republic / "Eye of the Loire" Mage Order - captors and employers (ch364).
 - [[Laurence Fenwick]] - Britannian Coldstream commander killed in the same testing area (ch365).
 

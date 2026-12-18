@@ -1,11 +1,11 @@
 ---
-title: "Ewan (Highland mage)"
+title: "Ewan (Avalonic mage)"
 aliases:
   - "Ewan"
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -18,7 +18,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Ewan (Highland mage)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Ewan (Avalonic mage)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -30,8 +30,8 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
-            - [[Ewan (Highland mage)]]
+        - [[Avalonic Order]]
+            - [[Ewan (Avalonic mage)]]
 
 ---
 
@@ -39,7 +39,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Younger Highland Mage, partner of [[Malcolm (Highland mage)]], observing the Saxon attack on Paris from high ground (ch289).
+- Younger Avalonic Mage, partner of [[Malcolm (Avalonic mage)]], observing the Saxon attack on Paris from high ground (ch289).
 
 ---
 
@@ -63,7 +63,7 @@ Known in the story as:
 
 ## Relationships
 
-- [[Malcolm (Highland mage)]] - senior colleague and mission leader.
+- [[Malcolm (Avalonic mage)]] - senior colleague and mission leader.
 
 ---
 
@@ -82,8 +82,8 @@ Not stated after ch289.
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Holy Britannia Empire (Highland Mage Order)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Holy Britannia Empire (Avalonic Order)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian
 - **Gender:** male
 - **First appearance:** ch 289

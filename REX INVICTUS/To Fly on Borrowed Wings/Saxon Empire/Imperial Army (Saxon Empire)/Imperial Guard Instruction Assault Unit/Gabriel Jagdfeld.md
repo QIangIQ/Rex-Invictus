@@ -104,7 +104,7 @@ Known in the story as:
 
 ## Abilities
 
-- Abjuration mage with a game-like interface. Progression: Level 0 (ch65), Level 3 / 2nd circle after [[Ainsley (Highland High Mentor)]]'s manual (ch66), Level 4 (ch223), third circle (ch233), Level 7 / Tier 4 (ch335), Level 9 / 5th circle by ch473.
+- Abjuration mage with a game-like interface. Progression: Level 0 (ch65), Level 3 / 2nd circle after [[Ainsley (Avalonic High Mentor)]]'s manual (ch66), Level 4 (ch223), third circle (ch233), Level 7 / Tier 4 (ch335), Level 9 / 5th circle by ch473.
 - Spells: Mage Armor (stops about 20 rifle bullets, ch91), Shield, Misty Step, Invisibility, Greater Invisibility, Haste, Counterspell, Blink, Dispel Magic, Mend (recharges enchanted cuirasses, ch179), Mage Hand, Feather Fall, Bull's Strength, Cat's Grace. Arcane Ward and Projected Ward features.
 - Equipment: Amulet of the Guardian, Bigby's Hand scroll (read ch370), Krieghoff double-barrelled shotgun from [[Therese von Falkenstein]] (ch320), MP14 submachine gun.
 - Skills and inventions: HEAT shaped charge with [[Pavel (International Brigades)]] (ch45-49), urban-warfare system (ch43-44), Tachanka (ch203), assault-group tactics with creeping barrage (ch255-256), spaced and composite armour, two-seat Knights, motorised stress test (ch314-317), tracer rounds (ch319).
@@ -119,7 +119,7 @@ Known in the story as:
 - [[Leona von Fortis]] - Grand Master; ally and admirer; co-pilots the Valkyrie (ch384-385).
 - [[Konrad von Seeckt]] - closest brother-in-arms since Seville (ch38).
 - [[Anton Kessler]] - most trusted NCO, later captain.
-- [[Ainsley (Highland High Mentor)]] - first great enemy; his notebook gives the protagonist magic.
+- [[Ainsley (Avalonic High Mentor)]] - first great enemy; his notebook gives the protagonist magic.
 - [[Voigt (Saxon officer)]] - academy classmate and company commander.
 - [[Emil Reinholt]] - first company commander and mentor; dies saving him (ch62).
 - Helga Schmeisser - designer protege who calls him "Boss".
@@ -130,13 +130,13 @@ Known in the story as:
 ## Lore & Key Events
 
 - ch1-24 Seville captivity, San Isidro, bicycle recon, kills a corrupt Hispanian officer, rescues [[Three Hispanian girls (Seville)]].
-- ch25-64 Battle of Seville: HEAT round, kills two apprentice mages, [[Emil Reinholt]] dies (ch62), airship L30 kills [[Ainsley (Highland High Mentor)]] (ch64).
+- ch25-64 Battle of Seville: HEAT round, kills two apprentice mages, [[Emil Reinholt]] dies (ch62), airship L30 kills [[Ainsley (Avalonic High Mentor)]] (ch64).
 - ch65-66 awakens magic from looted manuals.
 - ch79-96 First Lieutenant; Castle Garcimunoz; guides captured cannons onto the Worcestershire Regiment.
 - ch100 captures Vallecas Heights at night; ch103-111 returns home, 20 million Mark patent.
 - ch112-122 forms the Instruction Assault Battalion; ch114-119 meets [[Eugenia von Seeckt]] and Helga at the ball.
 - ch152-168 Liege airdrop, kills General Leman; ch162-198 Charleroi.
-- ch209-211 Arras; ch217-233 Amiens, kills [[Lachlan (Highland archmage)]]; ch258-262 Creil.
+- ch209-211 Arras; ch217-233 Amiens, kills [[Lachlan (Avalonic archmage)]]; ch258-262 Creil.
 - ch265-288 Paris: Eiffel Tower falls.
 - ch295-300 Lieutenant Colonel, Blue Max, lover of [[Therese von Falkenstein]].
 - ch330-334 Christmas truce and football; arrested, really protective custody.

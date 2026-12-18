@@ -56,7 +56,7 @@ Known in the story as:
 
 ## Personality
 
-- Pragmatic and politically adept. Lowers his posture to the Highland mage [[Duncan Muirhead]] to preserve cooperation and admits flaws in the intelligence work while insisting Her Majesty's will must be carried out (ch345).
+- Pragmatic and politically adept. Lowers his posture to the Avalonic mage [[Duncan Muirhead]] to preserve cooperation and admits flaws in the intelligence work while insisting Her Majesty's will must be carried out (ch345).
 - Cynical about bureaucracy: almost spits out his cigar at the "Queen's Blade Evaluation Committee", and shares a knowing toast with Kitchener about forming committees to decide what is already decided (ch345).
 - Eager and impatient when the divination session begins ("Is it [[Gabriel Jagdfeld]]'s weakness? Or the time of his death?").
 
@@ -70,7 +70,7 @@ Known in the story as:
 
 ## Relationships
 
-- [[Duncan Muirhead]] - Highland Mage Order envoy; [[Montague (Britannian intelligence)]] defers to him and negotiates joint operations (ch345).
+- [[Duncan Muirhead]] - Avalonic Order envoy; [[Montague (Britannian intelligence)]] defers to him and negotiates joint operations (ch345).
 - [[Master Quarrie]] - Tier-6 Diviner whose divination [[Montague (Britannian intelligence)]] attends; it ends in failure (ch345).
 - Field Marshal Kitchener - Secretary of State for War; [[Montague (Britannian intelligence)]] brings him the final operation report and learns Kitchener already knew everything (ch345).
 - [[Gabriel Jagdfeld]] - target of Operation "Queen's Blade"; [[Montague (Britannian intelligence)]] receives a thin report with blurry long-range photos of him (ch345).
@@ -79,7 +79,7 @@ Known in the story as:
 
 ## Lore & Key Events
 
-- ch345 - Breaks the silence in a tense meeting with the Highland Mage Order, pledging full cooperation.
+- ch345 - Breaks the silence in a tense meeting with the Avalonic Order, pledging full cooperation.
 - ch345 - Receives the thin report on [[Gabriel Jagdfeld]]; the Head of Section VI is humiliated, [[Montague (Britannian intelligence)]] signals him to be patient.
 - ch345 - Attends the blindfolded divination by [[Master Quarrie]] in a closed chamber; it yields nothing useful.
 - ch345 - Early December: takes the final report to Kitchener; Operation "Queen's Blade" is approved after several weeks of delay.

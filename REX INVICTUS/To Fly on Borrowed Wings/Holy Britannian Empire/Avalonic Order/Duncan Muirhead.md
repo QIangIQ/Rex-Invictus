@@ -8,7 +8,7 @@ aliases:
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -21,7 +21,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Duncan Muirhead]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Duncan Muirhead]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -36,7 +36,7 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
+        - [[Avalonic Order]]
             - [[Duncan Muirhead]]
 
 ---
@@ -45,7 +45,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- 9th-circle Transmutation archmage, one of six on the High Council of Six, the governing body of the Highland Mage Corps, seated in the Mage Tower across the Thames from the Palace of Westminster (ch102-103).
+- 9th-circle Transmutation archmage, one of six on the High Council of Six, the governing body of the Avalonic Mage Corps, seated in the Mage Tower across the Thames from the Palace of Westminster (ch102-103).
 - Later addressed as "Master" and seen in a purple mage robe; the Council member who represents the Mage Order at high-level imperial meetings, with the sharpest political instincts of the six (ch302, 345, 469).
 - Nationality: Britannian.
 
@@ -75,7 +75,7 @@ Transmutation magic at the 9th circle; no specific spells shown. Wears the purpl
 
 - [[Gabriel Jagdfeld]] - enemy by proxy: he designates him a High-Value Target (ch302) and sits in the councils that hunt him (ch345).
 - [[Ambrose Wetherell]] - council colleague and superior as Speaker; defers to him in ch469.
-- [[Ainsley (Highland High Mentor)]] - the tutor whose requisitioned Fireball scroll he traces (ch138).
+- [[Ainsley (Avalonic High Mentor)]] - the tutor whose requisitioned Fireball scroll he traces (ch138).
 - Queen Victoria - reports to her and takes the blame for mage losses (ch302-303).
 - Chairman (unnamed shadowed figure) - agrees to arrange sending someone to examine Saxon spellcasters (ch103).
 
@@ -84,7 +84,7 @@ Transmutation magic at the 9th circle; no specific spells shown. Wears the purpl
 ## Lore & Key Events
 
 - ch102-103: interviews the traumatized Seville survivor, then argues the Saxons must have gained something new and proposes re-evaluating their spellcasters.
-- ch138: confirms scroll AX-734, a Fireball scroll, was checked out by [[Ainsley (Highland High Mentor)]], last seen in Seville; a fragment turned up in Sarajevo at the Archduke's assassination.
+- ch138: confirms scroll AX-734, a Fireball scroll, was checked out by [[Ainsley (Avalonic High Mentor)]], last seen in Seville; a fragment turned up in Sarajevo at the Archduke's assassination.
 - ch302: takes the blame before Queen Victoria and designates [[Gabriel Jagdfeld]] a High-Value Target.
 - ch303: after the Eiffel Tower data, pushes the long-shelved Antarctica Project, a world-scale Mage Tower.
 - ch345: under pressure from the Queen's ultimatum, takes part in the hunt for [[Gabriel Jagdfeld]].
@@ -101,8 +101,8 @@ Alive and active on the High Council; no later fate stated.
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Britannia (Highland Mage Corps / Order)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Britannia (Avalonic Mage Corps / Order)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian (Scottish)
 - **Gender:** male
 - **First appearance:** ch 102

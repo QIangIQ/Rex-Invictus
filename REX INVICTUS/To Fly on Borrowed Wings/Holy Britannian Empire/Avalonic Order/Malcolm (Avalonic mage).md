@@ -1,11 +1,11 @@
 ---
-title: "Malcolm (Highland mage)"
+title: "Malcolm (Avalonic mage)"
 aliases:
   - "Malcolm"
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -18,7 +18,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Malcolm (Highland mage)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Malcolm (Avalonic mage)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -30,8 +30,8 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
-            - [[Malcolm (Highland mage)]]
+        - [[Avalonic Order]]
+            - [[Malcolm (Avalonic mage)]]
 
 ---
 
@@ -39,7 +39,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Senior Highland Mage, a middle-aged bearded man, on reconnaissance north of Paris with an escort from the Black Watch Highland Infantry Regiment, covered by a feint ordered by Sir John French (ch289).
+- Senior Avalonic Mage, a middle-aged bearded man, on reconnaissance north of Paris with an escort from the Black Watch Highland Infantry Regiment, covered by a feint ordered by Sir John French (ch289).
 
 ---
 
@@ -63,7 +63,7 @@ Known in the story as:
 
 ## Relationships
 
-- [[Ewan (Highland mage)]] - his junior mage partner; [[Malcolm (Highland mage)]] is the senior (ch289).
+- [[Ewan (Avalonic mage)]] - his junior mage partner; [[Malcolm (Avalonic mage)]] is the senior (ch289).
 - Sir John French - sent a feint attack to cover the mission.
 
 ---
@@ -83,8 +83,8 @@ Not stated after ch289.
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Holy Britannia Empire (Highland Mage Order)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Holy Britannia Empire (Avalonic Order)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian
 - **Gender:** male
 - **First appearance:** ch 289

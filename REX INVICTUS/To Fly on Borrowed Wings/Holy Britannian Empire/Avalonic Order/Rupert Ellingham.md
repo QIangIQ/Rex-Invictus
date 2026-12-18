@@ -7,7 +7,7 @@ aliases:
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -20,7 +20,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Rupert Ellingham]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Rupert Ellingham]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -34,7 +34,7 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
+        - [[Avalonic Order]]
             - [[Rupert Ellingham]]
 
 ---
@@ -43,7 +43,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Middle-aged 6th-tier (6th-circle) Enchantment mage of the Highland Mage Order, Holy Britannia; field codename "Baron" (ch409-410), later addressed as "Lord Baron".
+- Middle-aged 6th-tier (6th-circle) Enchantment mage of the Avalonic Order, Holy Britannia; field codename "Baron" (ch409-410), later addressed as "Lord Baron".
 - Ch409-410: field agent in the Vienna operation. Ch410 onward: leader of the new Anti-Jagdfeld Task Force. Ch446: also runs the reorganised "Spell Jäger" unit from a manor in Norfolk. Ch466-468: leads the raid on Rila Monastery in Bulgaria.
 
 ---
@@ -74,7 +74,7 @@ Known in the story as:
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - the "[[Gabriel Jagdfeld]]"; this character came within reach of him in the Hofburg when a grenade was thrown at his pillar, and fled (ch410). Hopes never to meet him again (ch446).
-- Highland Mage Order leadership and the Inquisition - superiors who suspect him, then conscript him into the task force with threats and promised promotion (ch410).
+- Avalonic Order leadership and the Inquisition - superiors who suspect him, then conscript him into the task force with threats and promised promotion (ch410).
 - Spell Jägers - subordinate remnants, including an early-forties scarred sniper ("Old Man", ch467-468) and a younger rifleman.
 - [[Ambrose Wetherell]] - Chief Archmage of the Order, seen only in the later Council scene (ch468).
 
@@ -82,7 +82,7 @@ Known in the story as:
 
 ## Lore & Key Events
 
-- ch409: reports back to London after the Vienna operation; first Highland Mage to survive a close encounter with [[Gabriel Jagdfeld]] unscathed.
+- ch409: reports back to London after the Vienna operation; first Avalonic Mage to survive a close encounter with [[Gabriel Jagdfeld]] unscathed.
 - ch410: interrogated by the Inquisition; he reasons that [[Gabriel Jagdfeld]] cannot see through Invisibility, only guesses. Assigned to lead the Anti-Jagdfeld Task Force.
 - ch446: in Norfolk, takes over the Spell Jägers and delays deployment; a messenger owl ends his idleness and he is sent to Bulgaria.
 - ch466-468: kills the Bulgarian 5th-circle mage [[Stoyan Marinov]] with an enchanted bullet at Rila Monastery, seizes a telegraph codebook and withdraws before two Bulgarian battalions close in.
@@ -98,8 +98,8 @@ Known in the story as:
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Holy Britannian Empire (Highland Mage Order)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Holy Britannian Empire (Avalonic Order)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian
 - **Gender:** male
 - **First appearance:** ch 409

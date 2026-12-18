@@ -6,7 +6,7 @@ aliases:
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -19,7 +19,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Ambrose Wetherell]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Ambrose Wetherell]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -32,7 +32,7 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
+        - [[Avalonic Order]]
             - [[Ambrose Wetherell]]
 
 ---
@@ -41,7 +41,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Chief Archmage of the Highland Mage Order, Speaker of the Council (called "Speaker" or "Primate"), 9th-circle Evocation master, early sixties (ch467).
+- Chief Archmage of the Avalonic Order, Speaker of the Council (called "Speaker" or "Primate"), 9th-circle Evocation master, early sixties (ch467).
 
 ---
 
@@ -67,7 +67,7 @@ Moderate, flat and calm, even when proposing something drastic. Praises a collea
 
 - [[Duncan Muirhead]] - council colleague; acknowledges his Papal State concern (ch469).
 - [[Gabriel Jagdfeld]] - the "[[Gabriel Jagdfeld]]" whose rapid growth he links to what the Saxons took from the Paris underground laboratory (ch469).
-- [[Selwyn (Highland archmage)]] (Enchantment Master) - council member who breaks his usual silence (ch469).
+- [[Selwyn (Avalonic archmage)]] (Enchantment Master) - council member who breaks his usual silence (ch469).
 
 ---
 
@@ -87,8 +87,8 @@ Not stated.
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Britannia (Highland Mage Order)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Britannia (Avalonic Order)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian
 - **Gender:** male
 - **First appearance:** ch 467

@@ -1,11 +1,11 @@
 ---
-title: "Clive (Highland apprentice)"
+title: "Clive (Avalonic apprentice)"
 aliases:
   - "Clive"
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -18,7 +18,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Clive (Highland apprentice)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Clive (Avalonic apprentice)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -30,8 +30,8 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
-            - [[Clive (Highland apprentice)]]
+        - [[Avalonic Order]]
+            - [[Clive (Avalonic apprentice)]]
 
 ---
 
@@ -39,7 +39,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Apprentice Mage of the Britannian High-Level Mage [[Ainsley (Highland High Mentor)]], one of three hand-picked apprentices brought to Hispania (ch55). Killed before ch55; only mentioned posthumously.
+- Apprentice Mage of the Britannian High-Level Mage [[Ainsley (Avalonic High Mentor)]], one of three hand-picked apprentices brought to Hispania (ch55). Killed before ch55; only mentioned posthumously.
 
 ---
 
@@ -63,7 +63,7 @@ Known in the story as:
 
 ## Relationships
 
-- [[Ainsley (Highland High Mentor)]] - tutor; had invested effort in him personally and counted the death a huge loss, using him as a warning to the two surviving apprentices (ch55).
+- [[Ainsley (Avalonic High Mentor)]] - tutor; had invested effort in him personally and counted the death a huge loss, using him as a warning to the two surviving apprentices (ch55).
 
 ---
 
@@ -83,7 +83,7 @@ Known in the story as:
 
 - **Story:** [[To Fly on Borrowed Wings]]
 - **Faction:** Holy Britannian Empire (High-Level Mage apprentice)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian
 - **Gender:** male
 - **First appearance:** ch 55

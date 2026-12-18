@@ -173,14 +173,14 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | [[Rodrigo de Ayala]] | OC | Original. The surname is shared with the Primo de Rivera family, but no link is drawn. |
 | Majors [[Major Íñigo]] and [[Major Navarro]] | OC | Original. |
 | [[Mateo (Hispanian conscript)]] | OC | Original. |
-| [[Ainsley (Highland High Mentor)]] | OC | Original. |
-| [[Clive (Highland apprentice)]] | OC | Original. |
+| [[Ainsley (Avalonic High Mentor)]] | OC | Original. |
+| [[Clive (Avalonic apprentice)]] | OC | Original. |
 | Colonels Godfrey and [[Colonel Bertram]] | OC | Original. |
 | [[Colonel Cyril]] | OC | Original. |
 | [[Duncan Muirhead]] | OC | Original. |
 | [[Ellis Whitcombe]] | OC | Original. |
-| [[Lachlan (Highland archmage)]] | OC | Original. |
-| [[Tanner (Highland apprentice)]], [[Sandgren (Highland apprentice)]], [[Gervais (Highland mage)]], [[Neville (Highland mage)]] | OC | Original. |
+| [[Lachlan (Avalonic archmage)]] | OC | Original. |
+| [[Tanner (Avalonic apprentice)]], [[Sandgren (Avalonic apprentice)]], [[Gervais (Avalonic mage)]], [[Neville (Avalonic mage)]] | OC | Original. |
 | [[Colonel Reginald]] | OC | Original. |
 | [[Edmund Charles Cavendish]] | OC | Original member of the real Cavendish (Devonshire) family. No real officer of this name is known. |
 | [[Master Pennington]] | OC | Original. |
@@ -189,7 +189,7 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | "[[Kestrel (Britannian intelligence)]]" | OC | Original. |
 | [[Rupert Ellingham]] ("Baron") | OC | Original. The name is a joke on the actor; the character is not modelled on him. |
 | [[Ambrose Wetherell]] | OC | Original. |
-| [[Edith Pembridge]], [[Selwyn (Highland archmage)]] | OC | Original. The name joke echoes the actress (or Shakespeare's wife); [[Selwyn (Highland archmage)]] is also original. |
+| [[Edith Pembridge]], [[Selwyn (Avalonic archmage)]] | OC | Original. The name joke echoes the actress (or Shakespeare's wife); [[Selwyn (Avalonic archmage)]] is also original. |
 | [[Colonel Hugh]] | OC | Original. |
 | [[Laurence Fenwick]] | OC | Original. |
 | [[Viscount Aubrey]] | OC | Original. |
@@ -238,7 +238,7 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | [[Teenage necromancer (Paris)]] | OC | Original (unnamed). |
 | [[Sergeant Gustave]] | OC | Original. |
 | [[Fontenaille (Gallic captain)]], [[Lemercier (Gallic captain)]] | OC | Original. |
-| [[Malcolm (Highland mage)]], [[Ewan (Highland mage)]] | OC | Original. |
+| [[Malcolm (Avalonic mage)]], [[Ewan (Avalonic mage)]] | OC | Original. |
 | [[Captain Whitlock]] | OC | Original. |
 | [[Cuthbert (Britannian lieutenant)]] | OC | Original. |
 | [[Montague (Britannian intelligence)]] | OC | Original. The real head of British military intelligence in 1914 was George Macdonogh, and MI6 was led by Mansfield Cumming. |
@@ -313,7 +313,7 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 
 | Chapters | State |
 |---|---|
-| ch58-66 | Magic tab unlocks (ch58). Caster Level 0 (ch65). After 2 Basic manuals plus [[Ainsley (Highland High Mentor)]]'s incomplete High-Level manual: Caster Level 3, 2nd circle, Abjuration school, Arcane Ward (ch66). Cantrips: Blade Ward, Message, Mending. Picks Shield, Mage Armor, Feather Fall, Expeditious Retreat, Disguise Self, Sleep, Detect Life, Find Familiar, Invisibility and Misty Step. Spells have to be truly studied in a "Spell Study" state (ch66, ch72). |
+| ch58-66 | Magic tab unlocks (ch58). Caster Level 0 (ch65). After 2 Basic manuals plus [[Ainsley (Avalonic High Mentor)]]'s incomplete High-Level manual: Caster Level 3, 2nd circle, Abjuration school, Arcane Ward (ch66). Cantrips: Blade Ward, Message, Mending. Picks Shield, Mage Armor, Feather Fall, Expeditious Retreat, Disguise Self, Sleep, Detect Life, Find Familiar, Invisibility and Misty Step. Spells have to be truly studied in a "Spell Study" state (ch66, ch72). |
 | ch75-100 | Mending (ch75). Misty Step mastered (ch87, ch91). Mage Armor stops about 20 rifle bullets (ch91-93). Shield (ch94). Sleep and Invisibility (ch99). |
 | ch122 | "Level 3 heading to Level 4". Seven spells in the spellbook. |
 | ch153-188 | Feather Fall used for the Liège airdrop (ch153). Spell Empowerment metamagic (ch158, ch187). Mend repairs enchanted cuirasses (ch179). |
@@ -330,16 +330,16 @@ Sentinel modification level: 5% just after injection (ch370), 20% after a month 
 
 | Chapters | Arc |
 |---|---|
-| ch1-24: Seville captivity and San Isidro | Wakes in a Britannian cellar and is rescued with Mackensen (ch1-3). Turns in captured MI9 papers (ch4). Takes over the 80-man 3rd Platoon (ch7). At San Isidro he flanks and destroys a Vickers MG nest with zero platoon casualties (ch12-15) and holds the first "post-action review" (ch16). His bicycle reconnaissance infiltrates Seville (ch17-21). He kills Royal Army officers and stabs [[Rodrigo de Ayala]] after interrogating him (ch22), rigs booby traps, frees [[Three Hispanian girls (Seville)]], and flees when [[Ainsley (Highland High Mentor)]] senses him (ch23-24). |
-| ch25-48: Battle for Seville | Briefs up the chain to Brigade and is overruled (ch26-27). Saves his platoon from airbursts by ordering dispersal (ch30). Flanks with the Vickers and leads bayonet counter-charges (ch31-34). Rifle volleys crack [[Ainsley (Highland High Mentor)]]'s Mage Armor (ch37). Meets Konrad (ch38). Defuses a looting standoff with allies (ch41). Designs an urban-warfare system (ch43-44) and the improvised HEAT "can opener" with [[West-Lucia chemistry professor]] (ch45-48). |
-| ch49-72: Siege of Seville and awakening | HEAT test succeeds (ch49). City fighting; kills two Apprentice Mages with [[Matthias Hollerbach]] and loots their manuals (ch58). Reinholt dies saving him (ch62). Fires the guidance flare for airship L30, which kills [[Ainsley (Highland High Mentor)]] (ch63-64). Takes over 3rd Company and gains magic (ch65-66). Madrid falls and the Expeditionary Force is cut off (ch67-68). |
+| ch1-24: Seville captivity and San Isidro | Wakes in a Britannian cellar and is rescued with Mackensen (ch1-3). Turns in captured MI9 papers (ch4). Takes over the 80-man 3rd Platoon (ch7). At San Isidro he flanks and destroys a Vickers MG nest with zero platoon casualties (ch12-15) and holds the first "post-action review" (ch16). His bicycle reconnaissance infiltrates Seville (ch17-21). He kills Royal Army officers and stabs [[Rodrigo de Ayala]] after interrogating him (ch22), rigs booby traps, frees [[Three Hispanian girls (Seville)]], and flees when [[Ainsley (Avalonic High Mentor)]] senses him (ch23-24). |
+| ch25-48: Battle for Seville | Briefs up the chain to Brigade and is overruled (ch26-27). Saves his platoon from airbursts by ordering dispersal (ch30). Flanks with the Vickers and leads bayonet counter-charges (ch31-34). Rifle volleys crack [[Ainsley (Avalonic High Mentor)]]'s Mage Armor (ch37). Meets Konrad (ch38). Defuses a looting standoff with allies (ch41). Designs an urban-warfare system (ch43-44) and the improvised HEAT "can opener" with [[West-Lucia chemistry professor]] (ch45-48). |
+| ch49-72: Siege of Seville and awakening | HEAT test succeeds (ch49). City fighting; kills two Apprentice Mages with [[Matthias Hollerbach]] and loots their manuals (ch58). Reinholt dies saving him (ch62). Fires the guidance flare for airship L30, which kills [[Ainsley (Avalonic High Mentor)]] (ch63-64). Takes over 3rd Company and gains magic (ch65-66). Madrid falls and the Expeditionary Force is cut off (ch67-68). |
 | ch73-96: Promotion and San Lorenzo | Reveals his spellcasting to Konrad (ch74-75). Interviewed by Mackensen and promoted (ch77-79). Trains 1st Company in modern tactics (ch80-82, ch86). Receives the Iron Cross from Crown Prince Georg (ch83-84). Night trench approach (ch87-90), then a Misty Step assault that takes Castle Garcimuñoz and a Kingdom Army regimental HQ (ch91-94). Guides captured Griffin IV cannons onto the Worcestershire Regiment (ch95-96). |
 | ch97-120: Madrid and return home | Wrecks the Worcestershire Regiment (ch97). The Mackensen Offensive, with [[Gabriel Jagdfeld]] as spearhead (ch99). Night capture of Vallecas Heights from the Black Watch (ch100). Returns to Zwickau and Dresden with [[Therese von Falkenstein]] (ch103-106) and gives Reinholt's watches to his widow (ch105-106). State-secret patent (ch109-111). Falkenhayn pins his medals and he is given the new battalion (ch112-113). At the ball he meets [[Eugenia von Seeckt]] and Helga, and [[Therese von Falkenstein]] buys the Schmeisser workshop for him (ch114-119). Visits the Arcane Institute (ch119-120). |
 | ch121-144: Building the battalion and July Crisis | Forms the battalion and its "Five Core Infantry Skills", and invents the 400 m obstacle course (ch123-125). Attends War College (ch125-133). MG14 and MP14 are adopted (ch128-134). Sarajevo (ch134-136). Mobilization (ch144). |
 | ch145-168: Liège | Kept in reserve by Bülow (ch145-148). Night counter-stroke saves the 14th Brigade (ch149-150). Meets Ludendorff (ch150-151). Conceives and leads the airship airdrop into Liège (ch152-153). Impersonates [[Edmund Charles Cavendish]] (ch154-155). Kills General Leman and takes the fortress command post (ch156-157). Destroys the Magic Power Hub (ch158). Motorized dash that takes the Charleroi bridges (ch162-168). |
 | ch169-198: Charleroi | Holds South Charleroi against Gallic cavalry and the 9th Infantry Division (ch169-189). Recharges 46 captured cuirasses with Mend (ch179). [[Matthias Hollerbach]] dies (ch186). Destroys four 75mm cannon crews alone (ch187-188). Links up with the Guards Cavalry (ch190-195). Confronts Bülow and Ludendorff and demands rest and support ("We are the dagger, not the shield"); the pig-knuckle legend begins (ch196-198). |
 | ch199-216: Arras and Amiens approach | Invents the Tachanka (ch203). Letters to [[Therese von Falkenstein]], Helga and [[Eugenia von Seeckt]] (ch204). Arras assault with Konrad's Knights, nearly capturing John French (ch209-211). Bicycle recon of Amiens (ch212-213). Meets dispatch rider "Adolf" and promises him a recommendation letter (ch214, ch216). |
-| ch217-240: Battle of Amiens | Supervises the mass trench digging (ch217). Crosses the railway bridge invisible and kills two Highland apprentices (ch223-224). Lures the Highland Mages into a mined street and kills four, including [[Lachlan (Highland archmage)]] (ch227-229). Wounded; commands from airship L29 by loudspeaker (ch230-232). Loots spell journals (ch233). |
+| ch217-240: Battle of Amiens | Supervises the mass trench digging (ch217). Crosses the railway bridge invisible and kills two Avalonic apprentices (ch223-224). Lures the Avalonic Mages into a mined street and kills four, including [[Lachlan (Avalonic archmage)]] (ch227-229). Wounded; commands from airship L29 by loudspeaker (ch230-232). Loots spell journals (ch233). |
 | ch241-264: Creil | Recovers in field hospital and proposes two-seat Knights (ch243-244). Assault Battle Group concept (ch246). Probing attack (ch252). Spaced and composite armor (ch253-254). "Assault Group Tactics" with a creeping barrage are adopted (ch255-256). Breakthrough on 6 September (ch258). Kills a Gallic Sentinel (ch259-262). |
 | ch265-288: Paris | Escorts Armored Train Odin (ch266-271). Faces the Eiffel Tower mage-tower (ch272-276). Allies with [[Archbishop Anselme]] against the necromancer Chardonnet (ch277-282). Seals the Catacombs (ch280-282). Dawn assault; the tower falls (ch285-288). |
 | ch289-312: Honors and expansion | Promoted to Lieutenant Colonel and given the Blue Max by Albert II at Koblenz (ch295-297). Becomes [[Therese von Falkenstein]]'s lover (ch299-300). New officers join: Guderian, Rommel, Paulus and Model (ch304-305). "Hell Month" training (ch305-306). Teutonic Knights R&D with [[Leona von Fortis]] (ch306-310). |
@@ -755,7 +755,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **Franz von Buchner and Willi Gabriel:** **[REAL]** *Both names match later aces: Franz Büchner (1898-1920; no 'von') and Willi Gabriel (1893-1968), both active only in 1917-1918.* pilots (ch449).
 
 **Other Saxon officers (selection)**
-- **[[Colonel Rohloff]]:** **[OC]** *Original.* 52nd Cavalry Regiment. Destroys the last Magic Crystal Cannon battery and is killed by [[Ainsley (Highland High Mentor)]]'s telekinesis (ch52).
+- **[[Colonel Rohloff]]:** **[OC]** *Original.* 52nd Cavalry Regiment. Destroys the last Magic Crystal Cannon battery and is killed by [[Ainsley (Avalonic High Mentor)]]'s telekinesis (ch52).
 - **Wussow:** **[REAL]** *Generalmajor Friedrich von Wussow, commander of the 14th Brigade, was really killed at Liège on 6 August 1914 (the novel says 4 August).* 14th Brigade commander, killed 4 August (ch150-151).
 - **Captain Marwitz:** **[UNSURE]** *The surname matches the real cavalry general Georg von der Marwitz (II Cavalry Corps, 1914), but a Captain and liaison is a very different role. It may be a homage or a coincidence.* Guards Cavalry liaison who is converted by what he sees at the front (ch190-199).
 - **Captains [[Kuhnert (Saxon captain)]] and [[Wiesner (Saxon captain)]]:** **[OC]** *Original. The names honour footballers Mats Hummels and Sami Khedira.* company commanders in 1st Battalion, 32nd Regiment (ch88).
@@ -826,30 +826,30 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 ### Hispania Royal Army (ch1-96)
 - **General José Sanjurjo** (Real name; spelled "Sanjurho" in ch54) **[REAL]** *José Sanjurjo (1872-1936), Spanish general of the Rif War and leader of the 1932 coup. In 1914 he was a mid-ranking colonial officer, not yet a general. His corruption and command of a royalist division in a civil war are invented.*
   - Commander, 24th Division. Corrupt: sells vacancies and tolerated [[Rodrigo de Ayala]]'s crimes for bribes. Was asleep with his mistress when the attack began (ch23-25).
-  - [[Ainsley (Highland High Mentor)]] strips him of command (ch53).
+  - [[Ainsley (Avalonic High Mentor)]] strips him of command (ch53).
   - **[Conflict in notes]** ch23 says the text presents him as the real Spanish general. ch25 and ch51 say it does not flag this.
 - **[[Rodrigo de Ayala]]:** **[OC]** *Original. The surname is shared with the Primo de Rivera family, but no link is drawn.* 1st Battalion, 126th Regiment. Bought his rank and preyed on civilians. Interrogated and stabbed by [[Gabriel Jagdfeld]] (ch21-22). His death triggers a booby trap (ch24-25).
 - **Majors [[Major Íñigo]] and [[Major Navarro]]:** **[OC]** *Original.* captured at San Lorenzo. [[Major Navarro]] is forced to fire his Magic Crystal cannons for [[Gabriel Jagdfeld]] (ch91-96).
 - **[[Mateo (Hispanian conscript)]]:** **[OC]** *Original.* conscript farmer and one-chapter viewpoint (ch51).
 
 ### Britannian mages and agents
-- **[[Ainsley (Highland High Mentor)]]** **[OC]** *Original.*
-  - Variants: "[[Ainsley (Highland High Mentor)]]"; "High-Level Mage/Tutor"; "[[Ainsley (Highland High Mentor)]]".
-  - Highland (High-Level) Mage Corps Evocation mage, trained at the Scottish Mage Tower (ch37). First appearance ch23.
+- **[[Ainsley (Avalonic High Mentor)]]** **[OC]** *Original.*
+  - Variants: "[[Ainsley (Avalonic High Mentor)]]"; "High-Level Mage/Tutor"; "[[Ainsley (Avalonic High Mentor)]]".
+  - Avalonic (High-Level) Mage Corps Evocation mage, trained at the Scottish Mage Tower (ch37). First appearance ch23.
   - Senses [[Gabriel Jagdfeld]] at 400 m (ch23-24). Casts Transmute Rock on the Teutonic Knights (ch37). Telekinetically smashes [[Colonel Rohloff]]'s cavalry (ch52). Uses Mordenkainen's Sword and Disintegrate scrolls to kill Edward (ch61-63).
   - **Killed** by L30's bombardment (ch64). His notebook becomes [[Gabriel Jagdfeld]]'s "High-Level manual" (ch65).
-  - He requisitioned the Fireball scroll AX-734 later used at Sarajevo (ch138). His apprentice [[Clive (Highland apprentice)]] dies in a trap (ch55). **[OC]** *Original.*
+  - He requisitioned the Fireball scroll AX-734 later used at Sarajevo (ch138). His apprentice [[Clive (Avalonic apprentice)]] dies in a trap (ch55). **[OC]** *Original.*
 - **[[Colonel Godfrey]]** (ch53-54) and **[[Colonel Bertram]]** **[OC]** *Original.*, a Garter St. George pilot killed by Konrad (ch53).
 - **[[Colonel Cyril]]:** **[OC]** *Original.* Worcestershire Regiment. Wrecked twice by [[Gabriel Jagdfeld]]'s guided cannons (ch96-97).
 - **[[Duncan Muirhead]]** **[OC]** *Original.*
   - 9th-circle Transmutation mage on the High Council of Six (ch102-103).
   - Investigates the Fireball scroll (ch138). Designates [[Gabriel Jagdfeld]] a High-Value Target and pushes the "Antarctica Project" (ch302-303).
 - **[[Ellis Whitcombe]] ("[[Ellis Whitcombe]]")** **[OC]** *Original.*
-  - 7th-circle Evocation High Mentor leading 18 Highland Mages at Amiens.
+  - 7th-circle Evocation High Mentor leading 18 Avalonic Mages at Amiens.
   - Brings down L24 with Delayed Blast Fireball (ch220). Survives [[Gabriel Jagdfeld]]'s trap with a broken arm (ch229).
   - Calls [[Gabriel Jagdfeld]] "[[Gabriel Jagdfeld]]" and tells French "This war was unwinnable" (ch229-230).
-- **[[Lachlan (Highland archmage)]]:** **[OC]** *Original.* 7th-circle Transmutation Archmage. Disintegrates L24's shield (ch220) and crushes Konrad with Bigby's Hand (ch226). **Killed** in [[Gabriel Jagdfeld]]'s street explosion (ch229).
-- Minor Highland Mages: **[[Tanner (Highland apprentice)]] and [[Sandgren (Highland apprentice)]]** **[OC]** *Original.* (apprentices killed ch224), and **[[Gervais (Highland mage)]] and [[Neville (Highland mage)]]** (killed ch229).
+- **[[Lachlan (Avalonic archmage)]]:** **[OC]** *Original.* 7th-circle Transmutation Archmage. Disintegrates L24's shield (ch220) and crushes Konrad with Bigby's Hand (ch226). **Killed** in [[Gabriel Jagdfeld]]'s street explosion (ch229).
+- Minor Avalonic Mages: **[[Tanner (Avalonic apprentice)]] and [[Sandgren (Avalonic apprentice)]]** **[OC]** *Original.* (apprentices killed ch224), and **[[Gervais (Avalonic mage)]] and [[Neville (Avalonic mage)]]** (killed ch229).
 - **[[Colonel Reginald]]:** **[OC]** *Original.* Britannian "Ranger" Squadron, "Armored Knight Hunter". Leads stealth Hound Type 4 Knights and captures an intact shaped-charge hammer and lance (ch238-249). **[Conflict]** ch247 also uses "[[Colonel Reginald]]" for a Saxon Teutonic Knights officer, and once calls the Britannian a "Major".
 - **[[Edmund Charles Cavendish]]** **[OC]** *Original member of the real Cavendish (Devonshire) family. No real officer of this name is known.*
   - Of the Duke of Devonshire's family. Britannian liaison and field supervisor of the "Prometheus Project".
@@ -866,8 +866,8 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
   - [[Gabriel Jagdfeld]]'s grenade narrowly misses him (ch401-410).
   - Made head of the "Anti-Jagdfeld Task Force" and director of Spell Jägers (ch410, ch446). Kills Bulgarian mage [[Stoyan Marinov]] at Rila Monastery (ch466-467).
   - Shares a name with a real actor; not presented as historical.
-- **[[Ambrose Wetherell]]:** **[OC]** *Original.* Chief Archmage and Speaker of the Highland Mage Council. 9th-circle Evocation. Plots to steal the sealed **Heart** in Naples for the "Blood of the Griffin" super-soldier project (ch467, ch469).
-- **[[Edith Pembridge]]** (9th-circle Conjuration, "older than Queen Victoria") and **[[Selwyn (Highland archmage)]]** (Enchantment Master): **[OC]** *Original. The name joke echoes the actress (or Shakespeare's wife); [[Selwyn (Highland archmage)]] is also original.* archmages named in ch467.
+- **[[Ambrose Wetherell]]:** **[OC]** *Original.* Chief Archmage and Speaker of the Avalonic Mage Council. 9th-circle Evocation. Plots to steal the sealed **Heart** in Naples for the "Blood of the Griffin" super-soldier project (ch467, ch469).
+- **[[Edith Pembridge]]** (9th-circle Conjuration, "older than Queen Victoria") and **[[Selwyn (Avalonic archmage)]]** (Enchantment Master): **[OC]** *Original. The name joke echoes the actress (or Shakespeare's wife); [[Selwyn (Avalonic archmage)]] is also original.* archmages named in ch467.
 - **[[Colonel Hugh]]:** **[OC]** *Original.* Britannian intelligence advisor to the Balkan coalition (ch419-440).
 - **[[Laurence Fenwick]]:** **[OC]** *Original.* Coldstream Guards task-force company at the Paris institute. Captured and killed by Sentinels (ch357-366).
 - **[[Viscount Aubrey]]:** **[OC]** *Original.* Garter knight leader killed by Konrad (ch341).
@@ -930,7 +930,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **[[Old Brendel]]:** **[OC]** *Original.* postman delivering letters to the Falkenstein manor (ch240).
 - **[[Sergeant Kühn]]:** **[OC]** *Original.* stocky veteran who leads [[Gabriel Jagdfeld]]'s disguised night patrol (ch325-327).
 - **Stahl and [[Knorr (manor guard)]]:** **[OC]** *Original.* disabled instruction-unit veterans (crippled hand; one leg) who guard the Falkenstein manor (ch393, ch443).
-- **Edward / Eduard:** **[OC]** *Original.* Konrad's adjutant and Siegfried pilot. Called Eduard in ch35-40 and Edward in ch60-63 (variants merged). Punches [[Ainsley (Highland High Mentor)]] out of the sky. Killed by Disintegrate (ch62-63).
+- **Edward / Eduard:** **[OC]** *Original.* Konrad's adjutant and Siegfried pilot. Called Eduard in ch35-40 and Edward in ch60-63 (variants merged). Punches [[Ainsley (Avalonic High Mentor)]] out of the sky. Killed by Disintegrate (ch62-63).
 - **[[Magdalena (Falkenstein head maid)]]:** **[OC]** *Original.* [[Therese von Falkenstein]]'s head maid and private secretary (ch111-473). **[Unresolved]** ch118 has a "[[Magdalena (Falkenstein head maid)]]", possibly a naming slip.
 - **[[Valdés (Falkenstein butler)]]:** **[OC]** *Original.* [[Therese von Falkenstein]]'s butler and convoy chief (ch328).
 - **[[Josefine (Falkenstein maid)]]:** **[OC]** *Original.* a maid (ch105).
@@ -955,7 +955,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **Unnamed teenage necromancer:** **[OC]** *Original (unnamed).* comic Tier-1 apprentice who is spared (ch366-367).
 - **[[Sergeant Gustave]]:** **[OC]** *Original.* Gallic NCO who rallies troops back to Paris (ch270).
 - **Captains [[Fontenaille (Gallic captain)]] and [[Lemercier (Gallic captain)]]:** **[OC]** *Original.* Gallic dragoon squadron leaders (ch169-174).
-- **[[Malcolm (Highland mage)]] and [[Ewan (Highland mage)]]:** **[OC]** *Original.* Highland Mages who film the Eiffel collapse (ch289).
+- **[[Malcolm (Avalonic mage)]] and [[Ewan (Avalonic mage)]]:** **[OC]** *Original.* Avalonic Mages who film the Eiffel collapse (ch289).
 - **[[Captain Whitlock]]:** **[OC]** *Original.* Britannian rearguard routed by Tachankas (ch210).
 - **[[Cuthbert (Britannian lieutenant)]]:** **[OC]** *Original.* Northumberland Fusiliers, killed in the trap trench (ch336).
 - **[[Montague (Britannian intelligence)]]:** **[OC]** *Original. The real head of British military intelligence in 1914 was George Macdonogh, and MI6 was led by Mansfield Cumming.* Director of Britannian Military Intelligence (ch345).
@@ -984,7 +984,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **Holy Britannian Empire.** Britain analogue and "old world hegemon", ruled by the Eternal Queen Victoria from London (ch71).
   - Holds North America as a colony, with a "North American Colony Conscript Legion" (ch324). Benedict Arnold took Washington (ch71). **[REAL]** *Benedict Arnold, a real American Revolutionary War figure. In this world his side won.*
   - Leads in Armored Knight and mage technology. Has 642 mages, 83% of them Evocation (ch66).
-  - Organizations: Highland (High-Level) Mage Corps/Order with a High Council of Six and a Chairman; the Order of the Garter (St. George Mk3 Knights); MI6 / Section VI; Military Intelligence Directorate.
+  - Organizations: Avalonic (High-Level) Mage Corps/Order with a High Council of Six and a Chairman; the Order of the Garter (St. George Mk3 Knights); MI6 / Section VI; Military Intelligence Directorate.
 - **Gallic Republic.** France analogue.
   - Rivals Britannia over Africa and holds Gibraltar and North Africa (ch77).
   - Mage order: the Eye of the Loire, with 525 mages (ch264). Holy Sepulchre Knights fly "Charlemagne II" Knights (ch252); Templar Knights are also mentioned.
@@ -1003,7 +1003,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **Origin of mana.** Magic crystal ore is an extraterrestrial meteorite deposit that leaks free mana (ch5, ch119, ch376, ch411).
   - **[Conflict / naming drift]** Early chapters split Britannian "Aetherium Crystals", which power magitech, from Saxon "Luminite Ore", which fuels diesel-type engines (ch5-6). Later chapters use "Magic Crystal", "brilliant crystal" and "Radiant/Glory Crystal" (ch70, ch85, ch112, ch246).
 - **Spell Plague.** 243 years ago a plague from the Magic Crystal Mines punished multi-school mages, so only specialists rise above the 3rd circle (ch65-66).
-- **Mana Capacity Ratio.** Saxon mages manage about 6x, Britannian 12x and Highland core mages 15-20x. Free mana is rising (ch411).
+- **Mana Capacity Ratio.** Saxon mages manage about 6x, Britannian 12x and Avalonic core mages 15-20x. Free mana is rising (ch411).
 - **Arcane devices** need a mage or someone with "Magic/Mana Affinity" modification, as Armored Knight pilots and the [[The General's Guard]] have. Without a mage, Magic Crystal Cannons work at about a tenth of their power (ch117, ch119, ch235, ch414).
 - **Scale.** 9th-circle spells such as Meteor Swarm act as strategic deterrents (ch351). Tier-8 Weather Control appears (ch350).
 - **Necromancy and the divine.** Necromancy is despised. Holy oil, fire and blessed weapons work against undead, and Papal "divine arts" exist (ch275-283). Priests can cast Silence (ch139).

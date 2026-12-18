@@ -60,7 +60,7 @@ updated: 2026-11-26
 
 ## Relationships
 
-- Field Marshal Radomir Putnik - coalition commander; Hugh publicly reassures him, privately resents his trying to "order the Highland Mages around," yet admits his analysis is right (ch440).
+- Field Marshal Radomir Putnik - coalition commander; Hugh publicly reassures him, privately resents his trying to "order the Avalonic Mages around," yet admits his analysis is right (ch440).
 - His adjutant - confidant for his candid remarks (ch440).
 - [[Gabriel Jagdfeld]] - never met on page; Hugh wants "true experts" sent to deal with the Saxon "[[Gabriel Jagdfeld]]" (ch440).
 
@@ -70,7 +70,7 @@ updated: 2026-11-26
 
 - ch419 - Briefs the coalition conference that Bulgaria must be eliminated before the Saxons and Austrians reorganize; gratified by the hostility toward Bulgaria.
 - ch420 - Promises a convoy of munitions, medicine and canned food and the possible dispatch of an expeditionary force.
-- ch439-440 - Asked by Putnik to send Highland Mages to Bulgaria; after a critical remark about the coalition armies he decides to use the dedicated line to contact home and request experts against [[Gabriel Jagdfeld]].
+- ch439-440 - Asked by Putnik to send Avalonic Mages to Bulgaria; after a critical remark about the coalition armies he decides to use the dedicated line to contact home and request experts against [[Gabriel Jagdfeld]].
 - No later appearance found after ch440.
 
 ---

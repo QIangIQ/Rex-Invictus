@@ -1,12 +1,12 @@
 ---
-title: "Selwyn (Highland archmage)"
+title: "Selwyn (Avalonic archmage)"
 aliases:
   - "Selwyn"
   - "Master Selwyn"
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -19,7 +19,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Selwyn (Highland archmage)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Selwyn (Avalonic archmage)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -32,8 +32,8 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
-            - [[Selwyn (Highland archmage)]]
+        - [[Avalonic Order]]
+            - [[Selwyn (Avalonic archmage)]]
 
 ---
 
@@ -41,7 +41,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Enchantment Master and member of the Highland Mage Order's ruling Council of Archmages (ch469 text; the roster notes a first mention at ch467). Nationality: Britannian (Holy Britannia Empire). Rank/position does not change in the text.
+- Enchantment Master and member of the Avalonic Order's ruling Council of Archmages (ch469 text; the roster notes a first mention at ch467). Nationality: Britannian (Holy Britannia Empire). Rank/position does not change in the text.
 - Seated first on [[Ambrose Wetherell]]'s left at the Council table.
 
 ---
@@ -68,7 +68,7 @@ Not stated.
 
 - [[Ambrose Wetherell]] - presides over the Council he sits on (ch469).
 - [[Edith Pembridge]] - fellow Council member, seated across the table (ch469).
-- [[Duncan Muirhead]] - fellow member of the Highland Mage Order (ch345, ch469 context).
+- [[Duncan Muirhead]] - fellow member of the Avalonic Order (ch345, ch469 context).
 
 ---
 
@@ -87,8 +87,8 @@ Alive and a Council member; no further appearance after ch469.
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Holy Britannia Empire, Highland Mage Order
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Holy Britannia Empire, Avalonic Order
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian
 - **Gender:** male
 - **First appearance:** ch 469

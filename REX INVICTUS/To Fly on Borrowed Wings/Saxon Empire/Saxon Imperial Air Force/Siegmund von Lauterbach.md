@@ -65,15 +65,15 @@ Known in the story as:
 
 ## Relationships
 
-- [[Walther Krell]] - captain of the L29 airship; L24 requests his fire support, which destroys four Highland Mages (ch220).
-- [[Ellis Whitcombe]] - leader of the Highland Mages whose Disintegrate and Delayed Blast Fireball cripple L24 (ch220).
+- [[Walther Krell]] - captain of the L29 airship; L24 requests his fire support, which destroys four Avalonic Mages (ch220).
+- [[Ellis Whitcombe]] - leader of the Avalonic Mages whose Disintegrate and Delayed Blast Fireball cripple L24 (ch220).
 - [[Gabriel Jagdfeld]] - watches the L24 crash through binoculars and hears the captain's last cry; moved and further motivated (ch221).
 
 ---
 
 ## Lore & Key Events
 
-- ch219-220: L24 detects eight Highland Mages; shield disintegrated and gas envelope torn open.
+- ch219-220: L24 detects eight Avalonic Mages; shield disintegrated and gas envelope torn open.
 - ch221: orders crew to bail out, steers the burning ship into the Britannian Magic Crystal Cannon positions in South Amiens, shouting "Long live the Saxon Empire!" over the speakers. The crash destroys many cannons and soldiers and the Saxons charge.
 
 ---

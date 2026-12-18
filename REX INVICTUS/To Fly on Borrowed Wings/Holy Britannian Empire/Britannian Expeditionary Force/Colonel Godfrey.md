@@ -58,7 +58,7 @@ updated: 2026-11-26
 
 ## Relationships
 
-- [[Ainsley (Highland High Mentor)]] - fellow expeditionary leader; mildly rebukes his insult to the Hispanian (ch53) and confers with him when the attack collapses (ch54).
+- [[Ainsley (Avalonic High Mentor)]] - fellow expeditionary leader; mildly rebukes his insult to the Hispanian (ch53) and confers with him when the attack collapses (ch54).
 - General José Sanjurjo (real historical name) - Hispanian ally he humiliates; the Britannians take over the assault (ch53).
 - [[Colonel Bertram]] - fellow Britannian colonel, killed in the first duel; the news stuns him (ch54).
 

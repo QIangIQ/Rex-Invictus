@@ -5,7 +5,7 @@ aliases:
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -18,7 +18,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Master Quarrie]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Master Quarrie]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -30,7 +30,7 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
+        - [[Avalonic Order]]
             - [[Master Quarrie]]
 
 ---
@@ -39,7 +39,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Elderly blindfolded Tier-6 Diviner, one of only two Divination mages in the Highland Mage Order (the other is his apprentice) (ch345). Treated with deference: all the mages stand when he enters.
+- Elderly blindfolded Tier-6 Diviner, one of only two Divination mages in the Avalonic Order (the other is his apprentice) (ch345). Treated with deference: all the mages stand when he enters.
 
 ---
 
@@ -66,7 +66,7 @@ Known in the story as:
 
 - [[Gabriel Jagdfeld]] - target of the divinations; the result is an incomprehensible, angry phrase (Chinese, rendered as "This son of a bitch definitely used cheats!") and Scrying is blocked by fog (ch345).
 - [[Montague (Britannian intelligence)]] - Director of Military Intelligence, who requests the work (ch345).
-- [[Duncan Muirhead]] - a master of the Highland Mage Order, who stood in the conference (ch345).
+- [[Duncan Muirhead]] - a master of the Avalonic Order, who stood in the conference (ch345).
 
 ---
 
@@ -85,8 +85,8 @@ Known in the story as:
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Holy Britannian Empire (Highland Mage Order)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Holy Britannian Empire (Avalonic Order)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian (Scottish)
 - **Gender:** male
 - **First appearance:** ch 345

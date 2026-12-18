@@ -24,6 +24,6 @@ Britain analogue and old-world hegemon, ruled from London by the ageless Eternal
 
 - [[Britannian Expeditionary Force]]
 - [[Britannian Military Intelligence]]
-- [[Highland Mage Order]]
+- [[Avalonic Order]]
 
 > Source: character roster section 7 and profiles, thread "Build new story section in vault", 2026-11-26.

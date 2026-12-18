@@ -62,7 +62,7 @@ Known in the story as:
 
 ## Abilities
 
-- Intelligence tradecraft and agent handling; commands a "Special Operations Team" including Armored Knights ("Hound Mark 4 Modified") and a Highland mage embedded in the palace (ch394, ch400-401).
+- Intelligence tradecraft and agent handling; commands a "Special Operations Team" including Armored Knights ("Hound Mark 4 Modified") and an Avalonic mage embedded in the palace (ch394, ch400-401).
 
 ---
 

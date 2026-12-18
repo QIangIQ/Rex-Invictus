@@ -69,7 +69,7 @@ None of note; carries a fine revolver (a Britannian-made sidearm) and officer ID
 - [[Gabriel Jagdfeld]] - captor and killer (ch22-23).
 - [[Matthias Hollerbach]] - helped capture and interrogate him.
 - General Sanjurjo - superior who profited from his bribes and sent soldiers to fetch him (ch24).
-- [[Ainsley (Highland High Mentor)]] - overhears the scandal with contempt (ch24).
+- [[Ainsley (Avalonic High Mentor)]] - overhears the scandal with contempt (ch24).
 
 ---
 

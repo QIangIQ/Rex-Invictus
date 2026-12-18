@@ -1,11 +1,11 @@
 ---
-title: "Sandgren (Highland apprentice)"
+title: "Tanner (Avalonic apprentice)"
 aliases:
-  - "Sandgren"
+  - "Tanner"
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -13,16 +13,16 @@ story: "[[To Fly on Borrowed Wings]]"
 nationality: "Britannian"
 gender: male
 first_appearance: "ch 225"
-draft_tag: "Male Side Character 91"
+draft_tag: "Male Side Character 90"
 name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Sandgren (Highland apprentice)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Tanner (Avalonic apprentice)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
-- Sandgren
+- Tanner
 
 ---
 
@@ -30,8 +30,8 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
-            - [[Sandgren (Highland apprentice)]]
+        - [[Avalonic Order]]
+            - [[Tanner (Avalonic apprentice)]]
 
 ---
 
@@ -39,7 +39,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Mage Apprentice of the Highland Mage Corps, one of two apprentices guarding the Somme railway bridge detonator at Amiens. Named only in ch225 (killed in ch224).
+- Mage Apprentice of the Avalonic Mage Corps, one of two apprentices guarding the Somme railway bridge detonator at Amiens. Named only in ch225 (killed in ch224).
 
 ---
 
@@ -65,7 +65,7 @@ Known in the story as:
 
 - [[Ellis Whitcombe]] - master; senses their wristband lights go out and reports the bridge lost (ch225).
 - [[Gabriel Jagdfeld]] - killed the pair with an enchanted-bullet MG14 and a bayonet, took the detonator, scrolls and journals (ch224-225).
-- [[Tanner (Highland apprentice)]] - fellow apprentice guarding the bridge; they die within moments of each other (ch224).
+- [[Sandgren (Avalonic apprentice)]] - fellow apprentice guarding the bridge; they die within moments of each other (ch224).
 
 ---
 
@@ -85,12 +85,12 @@ Known in the story as:
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Holy Britannian Empire (Highland Mage Corps, apprentice)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Holy Britannian Empire (Avalonic Mage Corps, apprentice)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian
 - **Gender:** male
 - **First appearance:** ch 225
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 91")
+- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 90")
 
-> Source: author-supplied profile "Male Side Character 91.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.
+> Source: author-supplied profile "Male Side Character 90.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

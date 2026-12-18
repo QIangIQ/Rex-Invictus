@@ -64,13 +64,13 @@ Cavalry lance charge; binoculars; bugle signals (ch52).
 
 ## Relationships
 
-- [[Ainsley (Highland High Mentor)]] - the Britannian mage who kills him and his cavalry with a telekinetic slam (ch52).
+- [[Ainsley (Avalonic High Mentor)]] - the Britannian mage who kills him and his cavalry with a telekinetic slam (ch52).
 
 ---
 
 ## Lore & Key Events
 
-- ch52: his cavalry destroys the last Magic Crystal Cannon battery; [[Ainsley (Highland High Mentor)]] arrives and lifts the leading charge into the air; [[Colonel Rohloff]] and hundreds of men and horses are smashed into the ground.
+- ch52: his cavalry destroys the last Magic Crystal Cannon battery; [[Ainsley (Avalonic High Mentor)]] arrives and lifts the leading charge into the air; [[Colonel Rohloff]] and hundreds of men and horses are smashed into the ground.
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Ainsley (Highland High Mentor)"
+title: "Ainsley (Avalonic High Mentor)"
 aliases:
   - "Ainsley"
   - "High Mentor Ainsley"
@@ -7,7 +7,7 @@ aliases:
 tags:
   - character
   - source/tfbw
-  - tfbw/bri_hmo
+  - tfbw/bri_ao
   - tfbw/renamed
 type: character
 status: reference
@@ -20,7 +20,7 @@ name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
-**[[Ainsley (Highland High Mentor)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Highland Mage Order]] of the [[Holy Britannian Empire]].
+**[[Ainsley (Avalonic High Mentor)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].
 
 Known in the story as:
 
@@ -34,8 +34,8 @@ Known in the story as:
 
 - [[To Fly on Borrowed Wings]]
     - [[Holy Britannian Empire]]
-        - [[Highland Mage Order]]
-            - [[Ainsley (Highland High Mentor)]]
+        - [[Avalonic Order]]
+            - [[Ainsley (Avalonic High Mentor)]]
 
 ---
 
@@ -43,13 +43,13 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- High Mentor (also "High-Level Mage / Tutor", "Sir") of the Highland (High-Level) Mage Corps, Evocation mage trained at the Scottish Mage Tower two decades earlier (ch37). First major antagonist, at the siege of Seville. Killed in ch64.
+- High Mentor (also "High-Level Mage / Tutor", "Sir") of the Avalonic (High-Level) Mage Corps, Evocation mage trained at the Scottish Mage Tower two decades earlier (ch37). First major antagonist, at the siege of Seville. Killed in ch64.
 
 ---
 
 ## Background
 
-- Britannian; apprenticeship twenty years before the story; three apprentices accompany him (ch23): one, [[Clive (Highland apprentice)]], dies in a building trap (ch55), two are killed by [[Gabriel Jagdfeld]] (ch58). Family: not stated.
+- Britannian; apprenticeship twenty years before the story; three apprentices accompany him (ch23): one, [[Clive (Avalonic apprentice)]], dies in a building trap (ch55), two are killed by [[Gabriel Jagdfeld]] (ch58). Family: not stated.
 
 ---
 
@@ -93,8 +93,8 @@ Dead since ch64; his notebook still underlies [[Gabriel Jagdfeld]]'s spellbook.
 ## Classification
 
 - **Story:** [[To Fly on Borrowed Wings]]
-- **Faction:** Holy Britannian Empire (Highland Mage Corps)
-- **Placement:** [[Holy Britannian Empire]] > [[Highland Mage Order]]
+- **Faction:** Holy Britannian Empire (Avalonic Mage Corps)
+- **Placement:** [[Holy Britannian Empire]] > [[Avalonic Order]]
 - **Nationality:** Britannian (Scottish-trained)
 - **Gender:** male
 - **First appearance:** ch 23
