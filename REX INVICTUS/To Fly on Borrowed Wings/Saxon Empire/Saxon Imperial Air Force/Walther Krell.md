@@ -43,7 +43,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Captain of Armored Airship L29, Saxon Imperial Air Force (ch220-236); Colonel by ch263. Later a retired air hero who works on theory (ch450). Saxon.
+- Captain of Armored Airship PLS-29, Saxon Imperial Air Force (ch220-236); Colonel by ch263. Later a retired air hero who works on theory (ch450). Saxon.
 
 ---
 
@@ -55,13 +55,13 @@ Known in the story as:
 
 ## Personality
 
-- Bold, calm and a fan of air-ground integration: orders L29 to descend to minimum safe altitude to rescue [[Gabriel Jagdfeld]] (ch227-228). Warm and humorous ("You're awake, Mr. Lunatic", ch230). Fiery in crisis (ch274, 288). Warns that [[Gabriel Jagdfeld]] is radical "but not a madman, at least not yet" (ch450).
+- Bold, calm and a fan of air-ground integration: orders PLS-29 to descend to minimum safe altitude to rescue [[Gabriel Jagdfeld]] (ch227-228). Warm and humorous ("You're awake, Mr. Lunatic", ch230). Fiery in crisis (ch274, 288). Warns that [[Gabriel Jagdfeld]] is radical "but not a madman, at least not yet" (ch450).
 
 ---
 
 ## Abilities
 
-- Commands L29 with eight engines, 203 mm guns and magic shield (ch220, 227, 263).
+- Commands PLS-29 with eight engines, 203 mm guns and magic shield (ch220, 227, 263).
 
 ---
 
@@ -75,7 +75,7 @@ Known in the story as:
 
 ## Lore & Key Events
 
-- ch220: orders anti-air fire on Mages. ch227-228: rope-ladder rescue at Amiens. ch236: aerial fire support. ch263-264: green-signal attack on Gallic lines. ch274-288: Paris, rams L29 toward the Eiffel Tower to buy time for "Gungnir" (ch288).
+- ch220: orders anti-air fire on Mages. ch227-228: rope-ladder rescue at Amiens. ch236: aerial fire support. ch263-264: green-signal attack on Gallic lines. ch274-288: Paris, rams PLS-29 toward the Eiffel Tower to buy time for "Gungnir" (ch288).
 
 ---
 

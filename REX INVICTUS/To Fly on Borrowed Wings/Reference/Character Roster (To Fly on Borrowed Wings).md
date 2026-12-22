@@ -332,14 +332,14 @@ Sentinel modification level: 5% just after injection (ch370), 20% after a month 
 |---|---|
 | ch1-24: Seville captivity and San Isidro | Wakes in a Britannian cellar and is rescued with Mackensen (ch1-3). Turns in captured MI9 papers (ch4). Takes over the 80-man 3rd Platoon (ch7). At San Isidro he flanks and destroys a Vickers MG nest with zero platoon casualties (ch12-15) and holds the first "post-action review" (ch16). His bicycle reconnaissance infiltrates Seville (ch17-21). He kills Royal Army officers and stabs [[Rodrigo de Ayala]] after interrogating him (ch22), rigs booby traps, frees [[Three Hispanian girls (Seville)]], and flees when [[Ainsley (Avalonic High Mentor)]] senses him (ch23-24). |
 | ch25-48: Battle for Seville | Briefs up the chain to Brigade and is overruled (ch26-27). Saves his platoon from airbursts by ordering dispersal (ch30). Flanks with the Vickers and leads bayonet counter-charges (ch31-34). Rifle volleys crack [[Ainsley (Avalonic High Mentor)]]'s Mage Armor (ch37). Meets Konrad (ch38). Defuses a looting standoff with allies (ch41). Designs an urban-warfare system (ch43-44) and the improvised HEAT "can opener" with [[West-Lucia chemistry professor]] (ch45-48). |
-| ch49-72: Siege of Seville and awakening | HEAT test succeeds (ch49). City fighting; kills two Apprentice Mages with [[Matthias Hollerbach]] and loots their manuals (ch58). Reinholt dies saving him (ch62). Fires the guidance flare for airship L30, which kills [[Ainsley (Avalonic High Mentor)]] (ch63-64). Takes over 3rd Company and gains magic (ch65-66). Madrid falls and the Expeditionary Force is cut off (ch67-68). |
+| ch49-72: Siege of Seville and awakening | HEAT test succeeds (ch49). City fighting; kills two Apprentice Mages with [[Matthias Hollerbach]] and loots their manuals (ch58). Reinholt dies saving him (ch62). Fires the guidance flare for airship PLS-30, which kills [[Ainsley (Avalonic High Mentor)]] (ch63-64). Takes over 3rd Company and gains magic (ch65-66). Madrid falls and the Expeditionary Force is cut off (ch67-68). |
 | ch73-96: Promotion and San Lorenzo | Reveals his spellcasting to Konrad (ch74-75). Interviewed by Mackensen and promoted (ch77-79). Trains 1st Company in modern tactics (ch80-82, ch86). Receives the Iron Cross from Crown Prince Georg (ch83-84). Night trench approach (ch87-90), then a Misty Step assault that takes Castle Garcimuñoz and a Kingdom Army regimental HQ (ch91-94). Guides captured Griffin IV cannons onto the Worcestershire Regiment (ch95-96). |
 | ch97-120: Madrid and return home | Wrecks the Worcestershire Regiment (ch97). The Mackensen Offensive, with [[Gabriel Jagdfeld]] as spearhead (ch99). Night capture of Vallecas Heights from the Black Watch (ch100). Returns to Zwickau and Dresden with [[Therese von Falkenstein]] (ch103-106) and gives Reinholt's watches to his widow (ch105-106). State-secret patent (ch109-111). Falkenhayn pins his medals and he is given the new battalion (ch112-113). At the ball he meets [[Eugenia von Seeckt]] and Helga, and [[Therese von Falkenstein]] buys the Schmeisser workshop for him (ch114-119). Visits the Arcane Institute (ch119-120). |
 | ch121-144: Building the battalion and July Crisis | Forms the battalion and its "Five Core Infantry Skills", and invents the 400 m obstacle course (ch123-125). Attends War College (ch125-133). MG14 and MP14 are adopted (ch128-134). Sarajevo (ch134-136). Mobilization (ch144). |
 | ch145-168: Liège | Kept in reserve by Bülow (ch145-148). Night counter-stroke saves the 14th Brigade (ch149-150). Meets Ludendorff (ch150-151). Conceives and leads the airship airdrop into Liège (ch152-153). Impersonates [[Edmund Charles Cavendish]] (ch154-155). Kills General Leman and takes the fortress command post (ch156-157). Destroys the Magic Power Hub (ch158). Motorized dash that takes the Charleroi bridges (ch162-168). |
 | ch169-198: Charleroi | Holds South Charleroi against Gallic cavalry and the 9th Infantry Division (ch169-189). Recharges 46 captured cuirasses with Mend (ch179). [[Matthias Hollerbach]] dies (ch186). Destroys four 75mm cannon crews alone (ch187-188). Links up with the Guards Cavalry (ch190-195). Confronts Bülow and Ludendorff and demands rest and support ("We are the dagger, not the shield"); the pig-knuckle legend begins (ch196-198). |
 | ch199-216: Arras and Amiens approach | Invents the Tachanka (ch203). Letters to [[Therese von Falkenstein]], Helga and [[Eugenia von Seeckt]] (ch204). Arras assault with Konrad's Knights, nearly capturing John French (ch209-211). Bicycle recon of Amiens (ch212-213). Meets dispatch rider "Adolf" and promises him a recommendation letter (ch214, ch216). |
-| ch217-240: Battle of Amiens | Supervises the mass trench digging (ch217). Crosses the railway bridge invisible and kills two Avalonic apprentices (ch223-224). Lures the Avalonic Mages into a mined street and kills four, including [[Lachlan (Avalonic archmage)]] (ch227-229). Wounded; commands from airship L29 by loudspeaker (ch230-232). Loots spell journals (ch233). |
+| ch217-240: Battle of Amiens | Supervises the mass trench digging (ch217). Crosses the railway bridge invisible and kills two Avalonic apprentices (ch223-224). Lures the Avalonic Mages into a mined street and kills four, including [[Lachlan (Avalonic archmage)]] (ch227-229). Wounded; commands from airship PLS-29 by loudspeaker (ch230-232). Loots spell journals (ch233). |
 | ch241-264: Creil | Recovers in field hospital and proposes two-seat Knights (ch243-244). Assault Battle Group concept (ch246). Probing attack (ch252). Spaced and composite armor (ch253-254). "Assault Group Tactics" with a creeping barrage are adopted (ch255-256). Breakthrough on 6 September (ch258). Kills a Gallic Sentinel (ch259-262). |
 | ch265-288: Paris | Escorts Armored Train Odin (ch266-271). Faces the Eiffel Tower mage-tower (ch272-276). Allies with [[Archbishop Anselme]] against the necromancer Chardonnet (ch277-282). Seals the Catacombs (ch280-282). Dawn assault; the tower falls (ch285-288). |
 | ch289-312: Honors and expansion | Promoted to Lieutenant Colonel and given the Blue Max by Albert II at Koblenz (ch295-297). Becomes [[Therese von Falkenstein]]'s lover (ch299-300). New officers join: Guderian, Rommel, Paulus and Model (ch304-305). "Hell Month" training (ch305-306). Teutonic Knights R&D with [[Leona von Fortis]] (ch306-310). |
@@ -508,7 +508,7 @@ Sentinel modification level: 5% just after injection (ch370), 20% after a month 
 - **Variants:** [[Pavel (International Brigades)]]; [[Pavel (International Brigades)]] (ch49, ch77).
 - **Faction:** International Brigades, "Eastern Europa Brigade, 2nd Regiment, 1st Battalion". Comes from the West-Lucia Provisional National Government, the Russian analogue (ch33-35, ch46-48).
 - **Role:** a bearded commander with communist, anti-monopoly ideals.
-- **Key actions:** makes Molotovs and the HEAT round with his chemistry professor (ch45-49). Defends a building at Seville (ch53-55). Explains the Russian civil war (ch47-48). Hugs [[Gabriel Jagdfeld]] goodbye: "I hope we don't meet on the battlefield in the future" (ch77). His brigade's combat report corroborates [[Gabriel Jagdfeld]]'s (ch78).
+- **Key actions:** makes petrol bombs and the HEAT round with his chemistry professor (ch45-49). Defends a building at Seville (ch53-55). Explains the Russian civil war (ch47-48). Hugs [[Gabriel Jagdfeld]] goodbye: "I hope we don't meet on the battlefield in the future" (ch77). His brigade's combat report corroborates [[Gabriel Jagdfeld]]'s (ch78).
 - **[Conflict]** ch77 notes say his nationality is not stated and a French name is implied. ch33-48 present him as a Slav from West-Lucia.
 - **First appearance:** ch33.
 
@@ -539,7 +539,7 @@ Sentinel modification level: 5% just after injection (ch370), 20% after a month 
 - **Key actions:**
   - Fails the obstacle-course trench (ch125). Speaks Netherlandic and plays the Flanders escort officer (ch152-155).
   - Jumps into Liège (ch153). Gives the strategic analysis at Charleroi (ch177).
-  - Gets airship L29 to rescue [[Gabriel Jagdfeld]] at Amiens (ch227).
+  - Gets airship PLS-29 to rescue [[Gabriel Jagdfeld]] at Amiens (ch227).
   - Blasts the bedchamber door at the Hofburg (ch402-403). Proposes the airship as an artillery-spotting platform (ch450).
   - Keeps a diary (ch144).
 - **Relationship to [[Gabriel Jagdfeld]]:** [[Gabriel Jagdfeld]] calls him "Manstein the Great" and a "future Field Marshal" (ch123, ch145, ch421).
@@ -651,7 +651,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **Relationship to [[Gabriel Jagdfeld]]:** friend of [[Gabriel Jagdfeld]]'s late grandfather from the Brunswick Death Hussars (ch4, ch104, ch381). **[Conflict]** ch27 calls [[Gabriel Jagdfeld]] his "deceased friend's son". He coerced the original [[Gabriel Jagdfeld]] into the army (ch75, ch294).
 - **Key actions:**
   - Orders [[Gabriel Jagdfeld]] to the front (ch4-5). Cross-checks his combat record (ch78).
-  - Runs the Mackensen Offensive to Madrid (ch99-101). Lends airship L29 (ch152).
+  - Runs the Mackensen Offensive to Madrid (ch99-101). Lends airship PLS-29 (ch152).
   - Commands at Amiens, Creil and Paris (ch214-285).
   - Arrests [[Gabriel Jagdfeld]] after the truce as protective custody against the Army Review Department (ch333-334), then releases him (ch338).
 - First appearance ch1.
@@ -745,11 +745,11 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **[[Director Stolle]]:** **[OC]** *Original.* Knight R&D (ch307-309, ch445).
 
 **Saxon air and rail commanders**
-- **[[Walther Krell]]:** **[OC]** *Original.* Captain, later Colonel, of armored airship L29. A fan of air-ground integration who calls [[Gabriel Jagdfeld]] "the lunatic who parachuted into Liège Fortress" (ch227). Rescues him at Amiens (ch227-228), lends him a radio and loudspeaker (ch231-232), and bombards Paris on his own authority (ch274). Rams toward the Eiffel Tower and is brought down by Chain Lightning, buying time for Gungnir (ch286-288). Later retired to theory (ch450). First appearance ch220.
-- **[[Siegmund von Lauterbach]]:** **[OC]** *Original.* Captain of L24. Steers his burning ship into Britannian cannons: "Long live the Saxon Empire!" (ch220-221, ch229). **Dies.**
-- **[[Colonel Morell]]:** **[OC]** *Original.* captain of L28. Drops Reaction Shells on the Eiffel Tower (ch286-287). Gender not stated.
+- **[[Walther Krell]]:** **[OC]** *Original.* Captain, later Colonel, of armored airship PLS-29. A fan of air-ground integration who calls [[Gabriel Jagdfeld]] "the lunatic who parachuted into Liège Fortress" (ch227). Rescues him at Amiens (ch227-228), lends him a radio and loudspeaker (ch231-232), and bombards Paris on his own authority (ch274). Rams toward the Eiffel Tower and is brought down by Chain Lightning, buying time for Gungnir (ch286-288). Later retired to theory (ch450). First appearance ch220.
+- **[[Siegmund von Lauterbach]]:** **[OC]** *Original.* Captain of PLS-24. Steers his burning ship into Britannian cannons: "Long live the Saxon Empire!" (ch220-221, ch229). **Dies.**
+- **[[Colonel Morell]]:** **[OC]** *Original.* captain of PLS-28. Drops Reaction Shells on the Eiffel Tower (ch286-287). Gender not stated.
 - **[[Gustav Lemke]]:** **[OC]** *Original.* commander of Armored Train "Odin", which he calls his "baby". Fires the Gungnir railgun that topples the Eiffel Tower (ch267-288). Old friend of [[Gabriel Jagdfeld]] (ch355).
-- **[[Clemens (airship captain)]]:** **[OC]** *Original.* captain of the L15 "Lilienthal"-class assault airship, and [[Walther Krell]]'s junior (ch450-471).
+- **[[Clemens (airship captain)]]:** **[OC]** *Original.* captain of the PLS-15 "Lilienthal"-class assault airship, and [[Walther Krell]]'s junior (ch450-471).
 - **Manfred von Richthofen** (Real; the "Red Baron"): **[REAL]** *Manfred von Richthofen (1892-1918). In spring 1915 he was really an aerial observer on the Eastern Front and only became a pilot late in 1915. The novel makes him a Taube pilot flying close air support in Romania in May 1915.* Taube recon pilot (ch435-436, ch449). Flies the first Close Air Support runs and improvises cluster grenades (ch458-459, ch465). Hit over Bucharest (ch473).
 - **Max Immelmann** (Real): **[REAL]** *Max Immelmann (1890-1916), a Fokker ace on the Western Front from August 1915. The novel puts him in Romania in May 1915.* his wingman (ch465).
 - **Franz von Buchner and Willi Gabriel:** **[REAL]** *Both names match later aces: Franz Büchner (1898-1920; no 'von') and Willi Gabriel (1893-1968), both active only in 1917-1918.* pilots (ch449).
@@ -837,7 +837,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
   - Variants: "[[Ainsley (Avalonic High Mentor)]]"; "High-Level Mage/Tutor"; "[[Ainsley (Avalonic High Mentor)]]".
   - Avalonic (High-Level) Mage Corps Evocation mage, trained at the Scottish Mage Tower (ch37). First appearance ch23.
   - Senses [[Gabriel Jagdfeld]] at 400 m (ch23-24). Casts Transmute Rock on the Teutonic Knights (ch37). Telekinetically smashes [[Colonel Rohloff]]'s cavalry (ch52). Uses Mordenkainen's Sword and Disintegrate scrolls to kill Edward (ch61-63).
-  - **Killed** by L30's bombardment (ch64). His notebook becomes [[Gabriel Jagdfeld]]'s "High-Level manual" (ch65).
+  - **Killed** by PLS-30's bombardment (ch64). His notebook becomes [[Gabriel Jagdfeld]]'s "High-Level manual" (ch65).
   - He requisitioned the Fireball scroll AX-734 later used at Sarajevo (ch138). His apprentice [[Clive (Avalonic apprentice)]] dies in a trap (ch55). **[OC]** *Original.*
 - **[[Colonel Godfrey]]** (ch53-54) and **[[Colonel Bertram]]** **[OC]** *Original.*, a Garter St. George pilot killed by Konrad (ch53).
 - **[[Colonel Cyril]]:** **[OC]** *Original.* Worcestershire Regiment. Wrecked twice by [[Gabriel Jagdfeld]]'s guided cannons (ch96-97).
@@ -846,9 +846,9 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
   - Investigates the Fireball scroll (ch138). Designates [[Gabriel Jagdfeld]] a High-Value Target and pushes the "Antarctica Project" (ch302-303).
 - **[[Ellis Whitcombe]] ("[[Ellis Whitcombe]]")** **[OC]** *Original.*
   - 7th-circle Evocation High Mentor leading 18 Avalonic Mages at Amiens.
-  - Brings down L24 with Delayed Blast Fireball (ch220). Survives [[Gabriel Jagdfeld]]'s trap with a broken arm (ch229).
+  - Brings down PLS-24 with Delayed Blast Fireball (ch220). Survives [[Gabriel Jagdfeld]]'s trap with a broken arm (ch229).
   - Calls [[Gabriel Jagdfeld]] "[[Gabriel Jagdfeld]]" and tells French "This war was unwinnable" (ch229-230).
-- **[[Lachlan (Avalonic archmage)]]:** **[OC]** *Original.* 7th-circle Transmutation Archmage. Disintegrates L24's shield (ch220) and crushes Konrad with Bigby's Hand (ch226). **Killed** in [[Gabriel Jagdfeld]]'s street explosion (ch229).
+- **[[Lachlan (Avalonic archmage)]]:** **[OC]** *Original.* 7th-circle Transmutation Archmage. Disintegrates PLS-24's shield (ch220) and crushes Konrad with Bigby's Hand (ch226). **Killed** in [[Gabriel Jagdfeld]]'s street explosion (ch229).
 - Minor Avalonic Mages: **[[Tanner (Avalonic apprentice)]] and [[Sandgren (Avalonic apprentice)]]** **[OC]** *Original.* (apprentices killed ch224), and **[[Gervais (Avalonic mage)]] and [[Neville (Avalonic mage)]]** (killed ch229).
 - **[[Colonel Reginald]]:** **[OC]** *Original.* Britannian "Ranger" Squadron, "Armored Knight Hunter". Leads stealth Hound Type 4 Knights and captures an intact shaped-charge hammer and lance (ch238-249). **[Conflict]** ch247 also uses "[[Colonel Reginald]]" for a Saxon Teutonic Knights officer, and once calls the Britannian a "Major".
 - **[[Edmund Charles Cavendish]]** **[OC]** *Original member of the real Cavendish (Devonshire) family. No real officer of this name is known.*
@@ -1017,7 +1017,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
   - Chapters: ch35-36, ch53, ch248, ch376, ch383-385, ch398-399, ch423.
 - **Knight Squires and [[The General's Guard]]:** soldiers in magitech power armor and enchanted plate.
 - **Shaped charge.** Invented by [[Gabriel Jagdfeld]] in Seville (ch45-49). Later the Arcane Spark fuse, the "Jagdfeld Effect", and armor-piercing lances and hammers. Copied by Britannia (ch249, ch341, ch399). Countered by spaced and composite armor (ch254, ch307).
-- **Airships and trains.** Zeppelin armored airships (L24, L28, L29, L30; L15 "Lilienthal" transport) carry 203mm turrets and spell shields (ch63-64, ch147, ch450). "Leviathan"-class ships need a "Ship Spirit" derived from the Eiffel "Tower Spirit" (ch445). Armored trains Odin and Jormungandr carry the Gungnir 305mm twelve-stage magic railgun (ch267-292).
+- **Airships and trains.** Zeppelin armored airships (PLS-24, PLS-28, PLS-29, PLS-30; PLS-15 "Lilienthal" transport) carry 203mm turrets and spell shields (ch63-64, ch147, ch450). "Leviathan"-class ships need a "Ship Spirit" derived from the Eiffel "Tower Spirit" (ch445). Armored trains Odin and Jormungandr carry the Gungnir 305mm twelve-stage magic railgun (ch267-292).
 - **Magic Crystal Cannons.** Britannian "Comet" Type I (ch20) and "Griffin Type IV" siege cannon, 42 t, firing arcane shrapnel airbursts (ch95-98). Gallic 75mm Magic Guided Cannons (ch182).
 - **Fortress tech.** Liège Magic Power Hub, Shimmer Ray anti-air devices and protection arrays (ch148, ch155, ch158).
 - **Infantry weapons.** Gew.98, P08 and Artillery P08, MG08, MG14, MP14, M1915 semi-automatic rifle, Mauser "Red Nine", RAK 15, mortars, Fmw14 flamethrower, tracer rounds, Radiant Crystal trucks, and Demag/Daimler half-tracks.

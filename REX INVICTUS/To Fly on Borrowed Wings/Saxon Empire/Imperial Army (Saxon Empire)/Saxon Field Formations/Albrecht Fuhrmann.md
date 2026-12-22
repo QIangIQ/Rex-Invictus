@@ -77,7 +77,7 @@ Known in the story as:
 
 ## Lore & Key Events
 
-- ch27: keeps the attack plan after an Imperial General Staff telegram demands Seville "at any cost" and sends Armored Airship L30.
+- ch27: keeps the attack plan after an Imperial General Staff telegram demands Seville "at any cost" and sends Armored Airship PLS-30.
 - ch42: after taking Seville, refuses to retreat and orders a hold until the airship arrives.
 - ch424-425: his division completes a secondary penetration, seals the "dumpling wrapper" around the Serbian First Army, and detaches the 12th Guard Reserve Infantry Regiment and the 5th Guard Reserve Cavalry Regiment. ch430: seals the retreat of two Serbian divisions.
 

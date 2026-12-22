@@ -76,7 +76,7 @@ Known in the story as:
 - ch252 - Retreats under cover of the assault soldiers.
 - ch256-257 - Selected among the regiment's elite for the first wave and the 48-hour training.
 - ch258-259 - Charges behind [[Gabriel Jagdfeld]] with the [[The General's Guard]] nearby.
-- ch264 - Watches Armored Airship L29's strafing break the Gallic defense.
+- ch264 - Watches Armored Airship PLS-29's strafing break the Gallic defense.
 
 ---
 

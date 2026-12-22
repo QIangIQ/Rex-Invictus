@@ -59,7 +59,7 @@ Known in the story as:
 
 ## Abilities
 
-- Mordenkainen's Magnificent Mansion scroll (ch217), Chain Lightning, Delayed Blast Fireball that downs airship L24 (ch220), Fly scrolls, Shield Spell, Dimension Door scroll, Bigby's Hand that slams [[Konrad von Seeckt]] into a wall (ch235), tracker bracelet linking his apprentices. Tracks [[Gabriel Jagdfeld]] through a mark on a stolen detonator crystal (ch225-226).
+- Mordenkainen's Magnificent Mansion scroll (ch217), Chain Lightning, Delayed Blast Fireball that downs airship PLS-24 (ch220), Fly scrolls, Shield Spell, Dimension Door scroll, Bigby's Hand that slams [[Konrad von Seeckt]] into a wall (ch235), tracker bracelet linking his apprentices. Tracks [[Gabriel Jagdfeld]] through a mark on a stolen detonator crystal (ch225-226).
 
 ---
 
@@ -68,14 +68,14 @@ Known in the story as:
 - [[Gabriel Jagdfeld]] - hunts him for killing his apprentices and recognises him as the "[[Gabriel Jagdfeld]]"; nearly kills him but is wounded by his street bomb (ch225-229).
 - [[Lachlan (Avalonic archmage)]] - fellow Seventh-Circle mage and ally; dies in the explosion.
 - Field Marshal John French (real historical person) - commander he pressures to retreat (ch230, 238).
-- [[Walther Krell]] - captain of airship L29, whose crew kill most of his eight mages (ch220, 227-228).
+- [[Walther Krell]] - captain of airship PLS-29, whose crew kill most of his eight mages (ch220, 227-228).
 
 ---
 
 ## Lore & Key Events
 
-- ch217: war council at Amiens. ch219-220: leads eight mages against two Saxon airships, downs airship L24 but loses most of his group to L29.
-- ch225: apprentices [[Tanner (Avalonic apprentice)]] and [[Sandgren (Avalonic apprentice)]] die at the railway bridge. ch226-228: chases [[Gabriel Jagdfeld]] through Amiens until L29 intervenes.
+- ch217: war council at Amiens. ch219-220: leads eight mages against two Saxon airships, downs airship PLS-24 but loses most of his group to PLS-29.
+- ch225: apprentices [[Tanner (Avalonic apprentice)]] and [[Sandgren (Avalonic apprentice)]] die at the railway bridge. ch226-228: chases [[Gabriel Jagdfeld]] through Amiens until PLS-29 intervenes.
 - ch229: survives the street explosion with Dimension Door, left arm broken, and orders the Avalonic Mages to withdraw. ch230: tells French "this war was unwinnable" and mentions the Prometheus Project. ch238: sails home to report.
 
 ---

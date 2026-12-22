@@ -130,7 +130,7 @@ Known in the story as:
 ## Lore & Key Events
 
 - ch1-24 Seville captivity, San Isidro, bicycle recon, kills a corrupt Hispanian officer, rescues [[Three Hispanian girls (Seville)]].
-- ch25-64 Battle of Seville: HEAT round, kills two apprentice mages, [[Emil Reinholt]] dies (ch62), airship L30 kills [[Ainsley (Avalonic High Mentor)]] (ch64).
+- ch25-64 Battle of Seville: HEAT round, kills two apprentice mages, [[Emil Reinholt]] dies (ch62), airship PLS-30 kills [[Ainsley (Avalonic High Mentor)]] (ch64).
 - ch65-66 awakens magic from looted manuals.
 - ch79-96 First Lieutenant; Castle Garcimunoz; guides captured cannons onto the Worcestershire Regiment.
 - ch100 captures Vallecas Heights at night; ch103-111 returns home, 20 million Mark patent.

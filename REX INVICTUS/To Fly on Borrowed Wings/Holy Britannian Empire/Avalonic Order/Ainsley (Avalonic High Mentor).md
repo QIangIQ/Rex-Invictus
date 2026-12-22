@@ -80,7 +80,7 @@ Known in the story as:
 ## Lore & Key Events
 
 - ch23-24 recon scare; ch37 first clash; ch52-53 takes command; ch55 destroys the bell tower and leads the mages into the city.
-- ch60-63 kills Siegfrieds and [[Edward (Konrad's adjutant)]]; ch64 airship L30 bombardment leaves scraps of robe and half a staff; ch65 notebook looted as an incomplete High-Level manual.
+- ch60-63 kills Siegfrieds and [[Edward (Konrad's adjutant)]]; ch64 airship PLS-30 bombardment leaves scraps of robe and half a staff; ch65 notebook looted as an incomplete High-Level manual.
 
 ---
 

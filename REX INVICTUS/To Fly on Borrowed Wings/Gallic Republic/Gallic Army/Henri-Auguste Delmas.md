@@ -82,7 +82,7 @@ Not stated. A committed believer in the Gallic "Offensive Doctrine" (ch 181, 189
 - ch 182: the first four battalions (4,000 men, over 80 percent of officers lost) vanish into the city; he sends a second wave of eight battalions.
 - ch 185: sends 12 guns into the urban fight.
 - ch 189: second wave returns under 5,000 of 8,000+; about 3,900 casualties; field hospital collapses; he orders all offensives halted.
-- ch 190: troops sickened by the stench of unburied dead; he suspends attacks and awaits reinforcements from Corps. ch 199 records the Ninth Division routed by the L29 airship.
+- ch 190: troops sickened by the stench of unburied dead; he suspends attacks and awaits reinforcements from Corps. ch 199 records the Ninth Division routed by the PLS-29 airship.
 
 ---
 

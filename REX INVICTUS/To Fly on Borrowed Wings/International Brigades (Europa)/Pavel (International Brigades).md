@@ -60,7 +60,7 @@ Known in the story as:
 
 ## Abilities
 
-- Improvised weapons: makes Molotov cocktails (ch46); builds the HEAT / shaped-charge anti-armor warhead with [[Gabriel Jagdfeld]] and the volunteer group (ch49).
+- Improvised weapons: makes petrol bombs (ch46); builds the HEAT / shaped-charge anti-armor warhead with [[Gabriel Jagdfeld]] and the volunteer group (ch49).
 
 ---
 
@@ -73,7 +73,7 @@ Known in the story as:
 
 ## Lore & Key Events
 
-- ch33-35: meets [[Gabriel Jagdfeld]]. ch46-48: Molotovs, ideological talk. ch49: successful HEAT test on Armored Knight armor. ch77: farewell at Seville rail station.
+- ch33-35: meets [[Gabriel Jagdfeld]]. ch46-48: petrol bombs, ideological talk. ch49: successful HEAT test on Armored Knight armor. ch77: farewell at Seville rail station.
 
 ---
 

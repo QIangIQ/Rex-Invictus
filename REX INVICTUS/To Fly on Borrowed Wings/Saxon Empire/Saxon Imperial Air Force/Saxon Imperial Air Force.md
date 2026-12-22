@@ -11,7 +11,7 @@ updated: 2026-11-26
 
 **[[Saxon Imperial Air Force]]** is a faction hub of [[To Fly on Borrowed Wings]].
 
-Armored airships (L15, L24, L28, L29, L30) and Dove monoplanes of the Saxon Empire.
+Armored airships (PLS-15, PLS-24, PLS-28, PLS-29, PLS-30) and Dove monoplanes of the Saxon Empire.
 
 ---
 
