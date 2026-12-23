@@ -15,7 +15,7 @@ gender: male
 first_appearance: "ch 91"
 draft_tag: "Male Side Character 50"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Major Navarro]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Hispania]] of the [[Kingdom of Hispania]].
@@ -65,7 +65,7 @@ Not stated beyond his post. His battalion was deployed at San Lorenzo only days 
 
 ## Relationships
 
-- [[Major Íñigo]] - fellow major (infantry battalion commander); he tells him the cannons cannot hit the Saxon trenches without Mage guidance (ch 91); both are bracketed by the first Saxon salvo and he tries to drag him to cover.
+- [[Major Diego]] - fellow major (infantry battalion commander); he tells him the cannons cannot hit the Saxon trenches without Mage guidance (ch 91); both are bracketed by the first Saxon salvo and he tries to drag him to cover.
 - [[Gabriel Jagdfeld]] - captor and new commander; he answers his questions on guidance and then relays gun-laying status over the field telephone ("30 seconds, sir!") (ch 96).
 
 ---

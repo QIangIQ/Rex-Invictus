@@ -15,7 +15,7 @@ gender: male
 first_appearance: "ch 332"
 draft_tag: "Male Side Character 134"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Haworth (footballer)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].
@@ -67,7 +67,7 @@ Football only.
 
 - [[Scottish Captain (Christmas truce)]] - [[Scottish Captain (Christmas truce)]] who shouts his instructions from the touchline/pitch (ch332).
 - [[Gabriel Jagdfeld]] - opposing captain whose side wins 6-5 (ch332).
-- [[Voigt (Saxon officer)]] - Saxon goalkeeper (commander of the 1st Company, 1st Battalion, instruction unit) whom he beats despite several saves (ch332).
+- [[Vollmer (Saxon officer)]] - Saxon goalkeeper (commander of the 1st Company, 1st Battalion, instruction unit) whom he beats despite several saves (ch332).
 
 ---
 

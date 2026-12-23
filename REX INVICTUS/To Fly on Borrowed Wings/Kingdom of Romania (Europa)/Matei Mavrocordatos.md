@@ -16,7 +16,7 @@ gender: male
 first_appearance: "ch 452"
 draft_tag: "Male Side Character 64"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Matei Mavrocordatos]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Romania (Europa)]] of the [[Kingdom of Romania (Europa)]].
@@ -72,7 +72,7 @@ Not stated.
 
 - Ferdinand I of Romania - his king; the General Staff reports the front situation to him (ch452-454).
 - [[Gabriel Jagdfeld]] - the Saxon commander whose forces break the Predeal Pass; [[Matei Mavrocordatos]] never meets him.
-- [[Radu Vlădescu]] - Lieutenant Colonel commanding the border regiment at Predeal (killed ch453).
+- [[Radu Albescu]] - Lieutenant Colonel commanding the border regiment at Predeal (killed ch453).
 
 ---
 

@@ -6,7 +6,7 @@ tags:
 type: moc
 status: living
 story: "[[To Fly on Borrowed Wings]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Britannian Military Intelligence]]** is a faction hub of [[To Fly on Borrowed Wings]].
@@ -24,7 +24,7 @@ Britannia's Military Intelligence Directorate (MI6), Military Intelligence Burea
 ## Characters
 
 - [[Colonel Hugh]]: Britannian
-- [[Johann Pfister]]: Saxon (Britannian agent)
+- [[Johann Baumann]]: Saxon (Britannian agent)
 - [[Kestrel (Britannian intelligence)]]: Britannian
 - [[Montague (Britannian intelligence)]]: Britannian
 

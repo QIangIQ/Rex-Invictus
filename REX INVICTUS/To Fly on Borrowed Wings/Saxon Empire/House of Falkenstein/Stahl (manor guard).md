@@ -14,7 +14,7 @@ gender: male
 first_appearance: "ch 443"
 draft_tag: "Male Side Character 126"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Stahl (manor guard)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[House of Falkenstein]] of the [[Saxon Empire]].
@@ -67,7 +67,7 @@ updated: 2026-11-26
 ## Lore & Key Events
 
 - ch443: after [[Gabriel Jagdfeld]] leaves, he and [[Knorr (manor guard)]] train the manor guards hard; he chats about founding a professional security firm postwar.
-- The in-book name matches that of a corporal in ch31 ([[Corporal Rinke]]); the text does not state they are the same man.
+- The in-book name matches that of a corporal in ch31 ([[Corporal Richter]]); the text does not state they are the same man.
 
 ---
 

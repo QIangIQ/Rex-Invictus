@@ -6,7 +6,7 @@ tags:
 type: moc
 status: living
 story: "[[To Fly on Borrowed Wings]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Teutonic Knights (Europa)]]** is a faction hub of [[To Fly on Borrowed Wings]].
@@ -24,7 +24,7 @@ The Saxon order of Armored Knight pilots under Grand Master Leona von Fortis, wi
 ## Characters
 
 - [[Captain Till]]: Saxon
-- [[Director Stolle]]: Saxon
+- [[Director Steinmann]]: Saxon
 - [[Edward (Konrad's adjutant)]]: Saxon
 - [[Konrad von Seeckt]]: Saxon
 - [[Leona von Fortis]]: Saxon

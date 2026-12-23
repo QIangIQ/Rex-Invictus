@@ -14,7 +14,7 @@ gender: male
 first_appearance: "ch 430"
 draft_tag: "Male Side Character 58"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Major Danneberg]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Field Formations]] of the [[Saxon Empire]].
@@ -64,7 +64,7 @@ Ordinary infantry officer: M1915 Mauser pistol, later a submachine gun, MG08 hea
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - his superior. He is stunned by his counter-charge and kill rate against the Vukodlak, and understands the feared nicknames for him (ch434). In ch439 [[Gabriel Jagdfeld]] teaches him and his adjutant about logistics and decentralized "resolve locally" command, which he recognizes from the military academy.
-- [[Josef Hirschl]] - Austro-Hungarian lieutenant colonel whose remnants join his line; they fight side by side in the third trench (ch431-433).
+- [[Josef Hofer]] - Austro-Hungarian lieutenant colonel whose remnants join his line; they fight side by side in the third trench (ch431-433).
 - [[Kunze (Saxon officer)]] - fellow battalion commander in the same defence (ch433).
 
 ---

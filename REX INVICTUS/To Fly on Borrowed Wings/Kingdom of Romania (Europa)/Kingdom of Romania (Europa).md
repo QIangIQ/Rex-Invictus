@@ -6,7 +6,7 @@ tags:
 type: moc
 status: living
 story: "[[To Fly on Borrowed Wings]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Kingdom of Romania (Europa)]]** is a faction hub of [[To Fly on Borrowed Wings]].
@@ -25,6 +25,6 @@ Part of the Balkan coalition in 1915. Its Predeal Pass, Ploiești and Bucharest 
 - [[Black-robed old man (Bucharest)]]: Romanian
 - [[Major General Stoica]]: Romanian
 - [[Matei Mavrocordatos]]: Romanian
-- [[Radu Vlădescu]]: Romanian
+- [[Radu Albescu]]: Romanian
 
 > Source: character roster section 7 and profiles, thread "Build new story section in vault", 2026-11-26.

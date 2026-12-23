@@ -17,7 +17,7 @@ gender: male
 first_appearance: "ch 357"
 draft_tag: "Male Side Character 46"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Laurence Fenwick]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].
@@ -70,7 +70,7 @@ Known in the story as:
 
 - [[Gabriel Jagdfeld]] and the Saxon Imperial Guard Assault Instruction Unit - the enemy that wipes out his company (ch358); in ch362 he shouts "We are not the enemies! Those things are!" in broken Saxon when the Sentinels appear.
 - Captain Jensen (2nd Platoon leader, unnamed in the tag list) - reports the collapse of the platoons (ch358).
-- [[Voigt (Saxon officer)]] - held captive in the same trench in the testing area (ch364).
+- [[Vollmer (Saxon officer)]] - held captive in the same trench in the testing area (ch364).
 
 ---
 

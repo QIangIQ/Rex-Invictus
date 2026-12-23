@@ -19,7 +19,7 @@ gender: female
 first_appearance: "ch 115 (unnamed as Grand Master); named ch 249/253"
 draft_tag: "Female Side Character 3"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Leona von Fortis]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Teutonic Knights (Europa)]] of the [[Saxon Empire]].
@@ -83,7 +83,7 @@ Known in the story as:
 
 - [[Gabriel Jagdfeld]] - ally and admirer, listed among his women by Falkenhayn (ch417); lends Knights, grants patents.
 - [[Konrad von Seeckt]] - subordinate Knight.
-- Directors [[Director Stolle]] and Staudinger - R&D staff (ch445-446).
+- Directors [[Director Steinmann]] and Staudinger - R&D staff (ch445-446).
 - Mackensen - superior at the front (ch253).
 
 ---

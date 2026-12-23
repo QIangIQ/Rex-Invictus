@@ -14,7 +14,7 @@ gender: male
 first_appearance: "ch 351"
 draft_tag: "Male Side Character 76"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Colonel Wendt]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon General Staff and War College]] of the [[Saxon Empire]].
@@ -60,7 +60,7 @@ Operations staff officer; authority to relay fire requests to artillery.
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - caller of ch351; initially resisted, then complies after being pressed.
-- [[Colonel Thiele]] - artillery commander who executes the fire mission (ch352).
+- [[Colonel Engel]] - artillery commander who executes the fire mission (ch352).
 
 ---
 

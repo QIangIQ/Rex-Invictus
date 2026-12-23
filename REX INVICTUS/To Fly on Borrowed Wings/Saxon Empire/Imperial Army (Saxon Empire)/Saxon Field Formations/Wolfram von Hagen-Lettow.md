@@ -15,7 +15,7 @@ gender: male
 first_appearance: "ch 444"
 draft_tag: "Male Side Character 104"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Wolfram von Hagen-Lettow]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Field Formations]] of the [[Saxon Empire]].
@@ -65,7 +65,7 @@ Known in the story as:
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - not met on page; [[Gabriel Jagdfeld]] reflects wryly that these nobles helped "test the poison" (ch444).
-- [[Detlef von Raschke]] - fellow subject in the same trial; both died.
+- [[Detlef von Harden]] - fellow subject in the same trial; both died.
 - Master Haber (Fritz Haber) - the chemist who reports the trial result to [[Gabriel Jagdfeld]] (ch443-444).
 
 ---

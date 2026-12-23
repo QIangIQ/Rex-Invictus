@@ -15,7 +15,7 @@ gender: male
 first_appearance: "ch 80"
 draft_tag: "Male Side Character 18"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Kranz (Saxon officer)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].
@@ -46,7 +46,7 @@ Known in the story as:
 
 ## Background
 
-- Same academy cohort and reserve-battalion posting as [[Hellwig (Saxon officer)]] and [[Voigt (Saxon officer)]] (ch80).
+- Same academy cohort and reserve-battalion posting as [[Hellwig (Saxon officer)]] and [[Vollmer (Saxon officer)]] (ch80).
 
 ---
 
@@ -66,7 +66,7 @@ Known in the story as:
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - former classmate who becomes his superior and role model.
-- [[Voigt (Saxon officer)]] and [[Hellwig (Saxon officer)]] - fellow platoon leaders and later company commanders.
+- [[Vollmer (Saxon officer)]] and [[Hellwig (Saxon officer)]] - fellow platoon leaders and later company commanders.
 - [[Anton Kessler]] - veteran company sergeant major who lectures him and the others (ch86).
 
 ---

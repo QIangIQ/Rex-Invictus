@@ -18,7 +18,7 @@ gender: male
 first_appearance: "ch 165"
 draft_tag: "Male Side Character 6"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Kunze (Saxon officer)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].
@@ -73,7 +73,7 @@ Known in the story as:
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - commander and trainer; he is eager to impress him (ch165) and is corrected by him (ch231-235).
-- [[Voigt (Saxon officer)]] - fellow officer ordered about in the same river-bank operation (ch166).
+- [[Vollmer (Saxon officer)]] - fellow officer ordered about in the same river-bank operation (ch166).
 
 ---
 

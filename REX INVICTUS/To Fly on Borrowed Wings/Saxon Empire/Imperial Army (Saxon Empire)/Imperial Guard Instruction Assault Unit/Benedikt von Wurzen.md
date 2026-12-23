@@ -14,7 +14,7 @@ gender: male
 first_appearance: "ch 123"
 draft_tag: "Male Side Character 138"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Benedikt von Wurzen]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].
@@ -37,7 +37,7 @@ updated: 2026-11-26
 
 - Walk-on officer on the command staff of the new assault battalion commanded by [[Gabriel Jagdfeld]] (ch123).
 - Junker noble ("von" family), transferred from an original Guard unit into the newly formed unit; his previous post is not stated (his introduction is cut off at "Previously served as...").
-- Introduced alongside [[Ulrich von Elsterau]], [[Valentin von Hohenfels]], Erich von Manstein (formerly Junior Staff Officer, Operations Department, Army General Staff) and the Executive Officer Ewald von Kleist. Exact rank and role in the battalion: not stated.
+- Introduced alongside [[Ulrich von Elster]], [[Valentin von Hohenfels]], Erich von Manstein (formerly Junior Staff Officer, Operations Department, Army General Staff) and the Executive Officer Ewald von Kleist. Exact rank and role in the battalion: not stated.
 
 ---
 
@@ -62,7 +62,7 @@ Not stated.
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - his new battalion commander. Like the other transferees, he was reluctant to leave his Guard unit for an uncertain new formation, but admiration replaced doubt once he saw the First Class Iron Cross on the commander's chest (ch123).
-- [[Ulrich von Elsterau]] and [[Valentin von Hohenfels]] - fellow transferred Junker officers introduced in the same scene (ch123).
+- [[Ulrich von Elster]] and [[Valentin von Hohenfels]] - fellow transferred Junker officers introduced in the same scene (ch123).
 - Erich von Manstein - fellow staff officer in the same unit (ch123).
 - Ewald von Kleist - Executive Officer of the unit (ch123).
 

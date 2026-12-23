@@ -6,7 +6,7 @@ tags:
 type: moc
 status: living
 story: "[[To Fly on Borrowed Wings]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Eye of the Loire Mage Order]]** is a faction hub of [[To Fly on Borrowed Wings]].
@@ -23,6 +23,6 @@ The Gallic mage order (525 mages).
 
 ## Characters
 
-- [[Gaston de Lusignac]]: Gallic
+- [[Gaston de Lorme]]: Gallic
 
 > Source: character roster section 7 and profiles, thread "Build new story section in vault", 2026-11-26.

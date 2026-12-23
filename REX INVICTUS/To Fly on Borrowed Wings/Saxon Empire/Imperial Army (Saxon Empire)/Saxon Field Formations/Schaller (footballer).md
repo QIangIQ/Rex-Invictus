@@ -15,7 +15,7 @@ gender: male
 first_appearance: "ch 332"
 draft_tag: "Male Side Character 130"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Schaller (footballer)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Field Formations]] of the [[Saxon Empire]].
@@ -66,7 +66,7 @@ Not stated.
 
 - [[Gabriel Jagdfeld]] - captain who calls him out by name in the team talk and orders him to press forward (ch332).
 - [[Wiegand (footballer)]] - fellow 93rd Regiment player.
-- [[Voigt (Saxon officer)]], [[Hellwig (Saxon officer)]], [[Kranz (Saxon officer)]] - instruction-unit teammates.
+- [[Vollmer (Saxon officer)]], [[Hellwig (Saxon officer)]], [[Kranz (Saxon officer)]] - instruction-unit teammates.
 
 ---
 

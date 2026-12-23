@@ -22,7 +22,7 @@ gender: male
 first_appearance: "ch 1"
 draft_tag: "Protagonist"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Gabriel Jagdfeld]]** is the viewpoint protagonist of [[To Fly on Borrowed Wings]]: a [[Demigod]] cadet of [[The Citadel]] in the far-future [[Undying Olympian Empire]] ([[UOE]]) whose soul wakes in the body of a junior officer of the [[Saxon Empire]] in 1914, and who rises to command the [[Imperial Guard Instruction Assault Unit]] and the Jagdfeld Kampfgruppe.
@@ -95,7 +95,7 @@ Known in the story as:
 
 - Analytical and teaching-minded: holds the first "post-action review" (ch16), builds the Five Core Infantry Skills and a 400 m obstacle course (ch123-125), writes honest reports listing every failure (ch317).
 - Leads from the front and trusts small, well-briefed teams: Misty Step assaults (ch91-94), night raids, airdrop into Liege (ch152-153).
-- Cares for subordinates: reduces casualties by dispersal (ch30), shares his stew with [[Sergeant Kühn]] (ch327), refuses to regret the Christmas ceasefire ("I do not regret it", ch334).
+- Cares for subordinates: reduces casualties by dispersal (ch30), shares his stew with [[Sergeant Weber]] (ch327), refuses to regret the Christmas ceasefire ("I do not regret it", ch334).
 - Blunt with superiors: "We are the dagger, not the shield" (ch196-198).
 - Humour and appetite: "?" (ch28, nickname erased by the draft placeholder pass), calls himself a "pay-to-win whale" when buying patents (ch313), makes pop-culture jokes (ch317).
 - Pragmatic businessman who hides behind a silent-majority shareholding to protect Junker propriety (ch128).
@@ -120,7 +120,7 @@ Known in the story as:
 - [[Konrad von Seeckt]] - closest brother-in-arms since Seville (ch38).
 - [[Anton Kessler]] - most trusted NCO, later captain.
 - [[Ainsley (Avalonic High Mentor)]] - first great enemy; his notebook gives the protagonist magic.
-- [[Voigt (Saxon officer)]] - academy classmate and company commander.
+- [[Vollmer (Saxon officer)]] - academy classmate and company commander.
 - [[Emil Reinholt]] - first company commander and mentor; dies saving him (ch62).
 - Helga Schmeisser - designer protege who calls him "Boss".
 - Mackensen, Crown Prince Georg, Falkenhayn - patrons; Kleist, Manstein, Paulus, Rommel, Guderian, Model - staff and subordinates.

@@ -16,7 +16,7 @@ gender: male
 first_appearance: "ch 277"
 draft_tag: "Male Side Character 15"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Archbishop Anselme]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Archdiocese of Paris (Europa)]] of the [[Holy See (Europa)]].
@@ -75,7 +75,7 @@ Known in the story as:
 - Mackensen (real historical figure) - allies at ch279: he asks for help and in turn is asked to get the Holy See to condemn the Gallic Republic publicly (ch279). Advises him in the night command tent (ch285).
 - [[Gabriel Jagdfeld]] - fights beside him and seals the catacomb entrance (ch281-282); they later break into Paris together (ch356).
 - [[Father Ignacio]] - a Father of the Holy Sword order, fellow churchman who shares his alarm over necromancy (ch366-367).
-- [[Sézanne (auxiliary bishop)]] - subordinate, with him in ch277 and ch282.
+- [[Martel (auxiliary bishop)]] - subordinate, with him in ch277 and ch282.
 
 ---
 

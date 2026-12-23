@@ -6,7 +6,7 @@ tags:
 type: moc
 status: living
 story: "[[To Fly on Borrowed Wings]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Kingdom of Hispania]]** is a faction hub of [[To Fly on Borrowed Wings]].
@@ -23,7 +23,7 @@ Spain analogue in civil war: the Britannian-backed Royal Army against the Saxon-
 ## Characters
 
 - [[Major Navarro]]: Hispanian
-- [[Major Íñigo]]: Hispanian
+- [[Major Diego]]: Hispanian
 - [[Mateo (Hispanian conscript)]]: Hispanian
 - [[Rodrigo de Ayala]]: Hispanian
 - [[Three Hispanian girls (Seville)]]: Hispanian

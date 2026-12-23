@@ -15,7 +15,7 @@ gender: male
 first_appearance: "ch 170"
 draft_tag: "Male Side Character 54"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Colonel Duvernay]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Gallic Army]] of the [[Gallic Republic]].
@@ -52,7 +52,7 @@ Not stated. His ornate cuirass bears his family crest (ch 170-174).
 ## Personality
 
 - Arrogant and scornful: laughs off civilian reports of a Saxon division with ten-plus heavy machine guns as "cowards scared senseless by gunfire" (ch 170).
-- Dismissive of caution: rebukes [[Émile Castagnet]] with "Are you scared by those farmers' stories?" and "we are Gallic cavalry... not timid rabbits" (ch 170).
+- Dismissive of caution: rebukes [[Émile Bonnard]] with "Are you scared by those farmers' stories?" and "we are Gallic cavalry... not timid rabbits" (ch 170).
 - Stocky with a thick upturned mustache, black warhorse; theatrical, drawing his saber to shout "Let the Saxons taste the might of our Cuirasses!" (ch 170).
 - Personally brave to the end, charging on foot (ch 173-174).
 
@@ -66,9 +66,9 @@ Not stated. His ornate cuirass bears his family crest (ch 170-174).
 
 ## Relationships
 
-- [[Émile Castagnet]] - subordinate Dragoon captain whose warnings he overrides.
+- [[Émile Bonnard]] - subordinate Dragoon captain whose warnings he overrides.
 - [[Gabriel Jagdfeld]] - opponent (via the Charleroi defense) who destroys his regiment.
-- [[Fontenaille (Gallic captain)]] and [[Lemercier (Gallic captain)]] - Dragoon squadron commanders in the same operation.
+- [[Beaumont (Gallic captain)]] and [[Lemercier (Gallic captain)]] - Dragoon squadron commanders in the same operation.
 
 ---
 

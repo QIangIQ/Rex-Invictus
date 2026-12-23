@@ -6,7 +6,7 @@ tags:
 type: moc
 status: living
 story: "[[To Fly on Borrowed Wings]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Saxon Civilians and Officials]]** is a faction hub of [[To Fly on Borrowed Wings]].
@@ -24,7 +24,7 @@ Saxon civilians and civil officials who touch Gabriel's story.
 ## Characters
 
 - [[Benno Reinholt]]: Saxon
-- [[Gottfried Dahlke]]: Saxon
+- [[Gottfried Dahl]]: Saxon
 - [[Madam Reinholt]]: Saxon
 - [[Old Brendel]]: Saxon
 

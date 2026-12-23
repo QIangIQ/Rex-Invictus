@@ -17,7 +17,7 @@ gender: male
 first_appearance: "ch 13"
 draft_tag: "Male Side Character 8"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Matthias Hollerbach]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[32nd Zwickau Infantry Regiment]] of the [[Saxon Empire]].
@@ -57,7 +57,7 @@ Known in the story as:
 ## Personality
 
 - Loyal, dependable and brave: volunteers for the raid (ch56), leads the short-side ambush (ch57). Practical; procures hot water for [[Gabriel Jagdfeld]] (ch77).
-- Honest about limits: says 400 m is too far for a shot (ch24). Told [[Voigt (Saxon officer)]] that [[Gabriel Jagdfeld]] has led every charge since the first battle (ch89).
+- Honest about limits: says 400 m is too far for a shot (ch24). Told [[Vollmer (Saxon officer)]] that [[Gabriel Jagdfeld]] has led every charge since the first battle (ch89).
 
 ---
 
@@ -71,7 +71,7 @@ Known in the story as:
 
 - [[Gabriel Jagdfeld]] - trusted NCO and recon partner; [[Gabriel Jagdfeld]] is grieved at his death (ch187).
 - [[Anton Kessler]] - fellow veteran NCO; door guard together (ch76); brings news of his death (ch187).
-- [[Voigt (Saxon officer)]] - fellow veteran, introduced to Kleist and Manstein as most trusted NCOs (ch125).
+- [[Vollmer (Saxon officer)]] - fellow veteran, introduced to Kleist and Manstein as most trusted NCOs (ch125).
 
 ---
 

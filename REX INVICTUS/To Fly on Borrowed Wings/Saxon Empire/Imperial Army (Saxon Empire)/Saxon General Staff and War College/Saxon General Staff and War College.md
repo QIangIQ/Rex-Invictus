@@ -6,7 +6,7 @@ tags:
 type: moc
 status: living
 story: "[[To Fly on Borrowed Wings]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Saxon General Staff and War College]]** is a faction hub of [[To Fly on Borrowed Wings]].
@@ -25,10 +25,10 @@ Army General Staff, army group headquarters staffs and the Saxon War College.
 ## Characters
 
 - [[Captain Lehnert]]: Saxon
-- [[Colonel Thiele]]: Saxon
+- [[Colonel Engel]]: Saxon
 - [[Colonel Wendt]]: Saxon
 - [[General Wernsdorff]]: Saxon
-- [[Kaspar von Ritzow]]: Saxon
+- [[Kaspar von Halden]]: Saxon
 - [[Lieutenant Matthäus]]: Saxon
 
 > Source: character roster section 7 and profiles, thread "Build new story section in vault", 2026-11-26.

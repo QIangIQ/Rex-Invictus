@@ -15,7 +15,7 @@ gender: male
 first_appearance: "ch 175"
 draft_tag: "Male Side Character 56"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[General de Saint-Aubin]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Gallic Army]] of the [[Gallic Republic]].
@@ -72,7 +72,7 @@ Not stated. Holds the "Offensive Doctrine" and the belief that Gallic cavalry be
 
 - General Ernst von Hoeppner - Saxon opponent, who baits him with a feigned retreat (ch 193-194).
 - [[Gabriel Jagdfeld]] - his Charleroi defeat motivates the engagement; [[Gabriel Jagdfeld]]'s warning reaches Hoeppner (ch 190-191).
-- [[Émile Castagnet]] - surviving squadron commander from the earlier disaster.
+- [[Émile Bonnard]] - surviving squadron commander from the earlier disaster.
 
 ---
 

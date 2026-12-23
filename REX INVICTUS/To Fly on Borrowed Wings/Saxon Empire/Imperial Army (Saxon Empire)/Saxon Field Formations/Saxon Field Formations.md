@@ -6,7 +6,7 @@ tags:
 type: moc
 status: living
 story: "[[To Fly on Borrowed Wings]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Saxon Field Formations]]** is a faction hub of [[To Fly on Borrowed Wings]].
@@ -28,14 +28,14 @@ Other Saxon brigades, divisions, regiments, armored trains and cavalry that figh
 - [[Captain Konstantin]]: Saxon
 - [[Colonel Hagemann]]: Saxon
 - [[Colonel Rohloff]]: Saxon
-- [[Detlef von Raschke]]: Saxon
-- [[Gustav Lemke]]: Saxon
+- [[Detlef von Harden]]: Saxon
+- [[Gustav Walden]]: Saxon
 - [[Kurt (Saxon private)]]: Saxon
 - [[Major Arnulf]]: Saxon
 - [[Major Danneberg]]: Saxon
 - [[Major Dietrich]]: Saxon
 - [[Schaller (footballer)]]: Saxon
-- [[Sergeant Kühn]]: Saxon
+- [[Sergeant Weber]]: Saxon
 - [[Wiegand (footballer)]]: Saxon
 - [[Wolfram von Hagen-Lettow]]: Saxon
 

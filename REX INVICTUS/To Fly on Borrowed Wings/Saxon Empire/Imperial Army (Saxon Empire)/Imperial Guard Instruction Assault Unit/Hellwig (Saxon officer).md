@@ -18,7 +18,7 @@ gender: male
 first_appearance: "ch 80"
 draft_tag: "Male Side Character 17"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Hellwig (Saxon officer)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].
@@ -72,14 +72,14 @@ Known in the story as:
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - former classmate turned subordinate who grows awed by him (ch80-89).
-- [[Voigt (Saxon officer)]] and [[Kranz (Saxon officer)]] - fellow platoon leaders, later fellow company commanders.
+- [[Vollmer (Saxon officer)]] and [[Kranz (Saxon officer)]] - fellow platoon leaders, later fellow company commanders.
 - [[Anton Kessler]] and [[Matthias Hollerbach]] - veteran NCOs who set the company's tone (ch79-87).
 
 ---
 
 ## Lore & Key Events
 
-- ch80: reports for duty with the others. ch90: leads 2nd Platoon in night trench digging. ch92-93: attacks beside [[Voigt (Saxon officer)]] and fights in town streets.
+- ch80: reports for duty with the others. ch90: leads 2nd Platoon in night trench digging. ch92-93: attacks beside [[Vollmer (Saxon officer)]] and fights in town streets.
 - ch98: 5 killed and 8 wounded in his platoon; [[Gabriel Jagdfeld]] tells him to flank and infiltrate. ch150: fires a flare in a night fight.
 - ch306: veteran trio in the 1st Battalion. ch321: company commander at Koblenz station. ch332: plays the assist in the Christmas match against a Britannian team.
 

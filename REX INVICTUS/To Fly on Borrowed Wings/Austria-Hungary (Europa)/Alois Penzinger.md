@@ -17,7 +17,7 @@ gender: male
 first_appearance: "ch 448"
 draft_tag: "Male Side Character 72"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Alois Penzinger]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Austria-Hungary (Europa)]] of the [[Austria-Hungary (Europa)]].
@@ -70,7 +70,7 @@ Expert mountain infantry commander; knows Romanian terrain and tactics; explains
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - superior; respect grows from his non-punitive questioning (ch448-449) to awe at the pass assault (ch454).
-- [[Kovách (Austro-Hungarian officer)]] - explains Austro-Hungarian customs to [[Gabriel Jagdfeld]] (ch448).
+- [[Barta (Austro-Hungarian officer)]] - explains Austro-Hungarian customs to [[Gabriel Jagdfeld]] (ch448).
 - Commander of the 27th Mountain Infantry Regiment - peer; shares the view that the Saxon is clearer-minded (ch449).
 
 ---

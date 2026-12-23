@@ -15,7 +15,7 @@ gender: male
 first_appearance: "ch 346"
 draft_tag: "Male Side Character 37"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Gaffer (Spell Jaeger captain)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].
@@ -79,7 +79,7 @@ Known in the story as:
 - ch346: team in position near the gap; spots [[Gabriel Jagdfeld]]; leads an assault and snipes from a crater.
 - ch347-348: charges in with Blade Ward, enters a trench, and works out his opponent's spell slots.
 - ch349: [[Gabriel Jagdfeld]] repeatedly vanishes and reappears, killing two of his people; he cannot get a shot off.
-- ch350: pinned down, with only one other [[Förster (master sergeant)]] left; two Heavy Armor Sergeants charge to cover them; he and the survivor flee invisibly.
+- ch350: pinned down, with only one other [[Forster (master sergeant)]] left; two Heavy Armor Sergeants charge to cover them; he and the survivor flee invisibly.
 
 ---
 

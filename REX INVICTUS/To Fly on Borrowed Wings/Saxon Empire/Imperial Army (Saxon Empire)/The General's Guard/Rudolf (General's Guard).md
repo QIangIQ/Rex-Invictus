@@ -15,7 +15,7 @@ gender: male
 first_appearance: "ch 338"
 draft_tag: "Male Side Character 23"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Rudolf (General's Guard)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[The General's Guard]] of the [[Saxon Empire]].
@@ -77,7 +77,7 @@ Not stated.
 - ch343: laying down suppressing fire as the guards cross No Man's Land.
 - ch346: slips on a conjured grease patch during a fight.
 - ch347: weapon destroyed, rearmed with mace and pistol.
-- ch349: pinned by enchanted [[Förster (master sergeant)]] fire less than 20 m from the enemy.
+- ch349: pinned by enchanted [[Forster (master sergeant)]] fire less than 20 m from the enemy.
 - ch350: several guards are carried off wounded; his own fate is not stated.
 
 ---

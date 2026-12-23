@@ -16,7 +16,7 @@ gender: male
 first_appearance: "ch 169"
 draft_tag: "Male Side Character 112"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Lemercier (Gallic captain)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Gallic Army]] of the [[Gallic Republic]].
@@ -41,7 +41,7 @@ Known in the story as:
 
 ### Europa Aspect (To Fly on Borrowed Wings, 1914-1915)
 
-- Captain commanding the Third Squadron of Gallic Dragoons, under [[Émile Castagnet]] at Charleroi (ch169-175).
+- Captain commanding the Third Squadron of Gallic Dragoons, under [[Émile Bonnard]] at Charleroi (ch169-175).
 
 ---
 
@@ -53,7 +53,7 @@ Known in the story as:
 
 ## Personality
 
-- More optimistic and credulous than [[Fontenaille (Gallic captain)]]: guesses the Saxons have withdrawn after a feint (ch169), is astonished and skeptical at a civilian's report of a division (ch170). Defers to [[Émile Castagnet]]'s plan (ch170). Despairs after the rout (ch175).
+- More optimistic and credulous than [[Beaumont (Gallic captain)]]: guesses the Saxons have withdrawn after a feint (ch169), is astonished and skeptical at a civilian's report of a division (ch170). Defers to [[Émile Bonnard]]'s plan (ch170). Despairs after the rout (ch175).
 
 ---
 
@@ -65,8 +65,8 @@ Known in the story as:
 
 ## Relationships
 
-- [[Émile Castagnet]] - commanding officer.
-- [[Fontenaille (Gallic captain)]] - fellow squadron captain, with whom he links up (ch174-175).
+- [[Émile Bonnard]] - commanding officer.
+- [[Beaumont (Gallic captain)]] - fellow squadron captain, with whom he links up (ch174-175).
 
 ---
 

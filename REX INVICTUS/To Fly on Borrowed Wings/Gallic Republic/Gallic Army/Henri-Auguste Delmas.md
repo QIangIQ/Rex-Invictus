@@ -16,7 +16,7 @@ gender: male
 first_appearance: "ch 181"
 draft_tag: "Male Side Character 53"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Henri-Auguste Delmas]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Gallic Army]] of the [[Gallic Republic]].
@@ -72,7 +72,7 @@ Not stated. A committed believer in the Gallic "Offensive Doctrine" (ch 181, 189
 
 - [[Gabriel Jagdfeld]] - unseen opponent whose defense destroys his division.
 - Chief of Staff and staff officers (unnamed) - feed his optimism, then report the losses (ch 182, 189).
-- [[Colonel Duvernay]] and [[Émile Castagnet]] - Gallic cavalry whose earlier defeat at Charleroi he dismisses (ch 181).
+- [[Colonel Duvernay]] and [[Émile Bonnard]] - Gallic cavalry whose earlier defeat at Charleroi he dismisses (ch 181).
 
 ---
 

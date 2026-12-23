@@ -6,7 +6,7 @@ tags:
 type: moc
 status: living
 story: "[[To Fly on Borrowed Wings]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Austria-Hungary (Europa)]]** is a faction hub of [[To Fly on Borrowed Wings]].
@@ -23,10 +23,10 @@ The Saxon Empire's weak ally. The Vienna coup of 17 March 1915 is followed by Co
 ## Characters
 
 - [[Alois Penzinger]]: Austrian (Tyrolean)
-- [[Captain Dvořáček]]: Czech
-- [[Josef Hirschl]]: Austrian
-- [[Kovách (Austro-Hungarian officer)]]: Hungarian
-- [[Pichler (Austro-Hungarian lieutenant)]]: Austrian
-- [[Vojtěch (Bohemian conscript)]]: Czech
+- [[Captain Novak]]: Czech
+- [[Josef Hofer]]: Austrian
+- [[Barta (Austro-Hungarian officer)]]: Hungarian
+- [[Lindemann (Austro-Hungarian lieutenant)]]: Austrian
+- [[Marek (Bohemian conscript)]]: Czech
 
 > Source: character roster section 7 and profiles, thread "Build new story section in vault", 2026-11-26.

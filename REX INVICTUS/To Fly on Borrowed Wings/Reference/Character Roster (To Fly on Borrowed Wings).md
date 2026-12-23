@@ -5,7 +5,7 @@ tags:
   - source/tfbw
 type: reference
 status: reference
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 # Character Roster (To Fly on Borrowed Wings)
 
@@ -137,41 +137,41 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | [[Ernst (first orderly)]] | OC | Original. |
 | [[Pavel (International Brigades)]] | OC | Original International Brigades commander. |
 | [[West-Lucia chemistry professor]] | OC | Unnamed original character. |
-| [[Voigt (Saxon officer)]] | OC | Original. The name honours a footballer (Oliver Kahn / Harry Kane), part of the football-name joke. |
+| [[Vollmer (Saxon officer)]] | OC | Original. The name honours a footballer (Oliver Kahn / Harry Kane), part of the football-name joke. |
 | [[Hellwig (Saxon officer)]] | OC | Original. The name honours footballer Michael Ballack. |
 | [[Kranz (Saxon officer)]] | OC | Original. The name honours footballer Philipp Lahm. |
 | [[Kunze (Saxon officer)]] / Kuntze | OC | Original. |
 | [[Lorenz (Saxon officer)]] / [[Jakob (Saxon officer)]] | OC | Both are original characters. |
 | [[Brenner (Saxon officer)]] | OC | Original. The notes give no link to any real Steiner. |
-| [[Captain Rösler]] | OC | Original. |
+| [[Captain Zimmer]] | OC | Original. |
 | [[Rudolf (General's Guard)]] | OC | Original. The named member, [[Rudolf (General's Guard)]], is also original. |
 | [[Albrecht Fuhrmann]] | OC | Original; no real match was found. |
 | [[General Wernsdorff]] | OC | Original; no real War College head of that name was found. |
-| [[Gottfried Dahlke]] | OC | Original. |
-| [[Wolfram von Hagen-Lettow]], [[Detlef von Raschke]] | OC | Both appear original. Kleist is a real noble family name, but no link is given. |
-| [[Director Stolle]] | OC | Original. |
+| [[Gottfried Dahl]] | OC | Original. |
+| [[Wolfram von Hagen-Lettow]], [[Detlef von Harden]] | OC | Both appear original. Kleist is a real noble family name, but no link is given. |
+| [[Director Steinmann]] | OC | Original. |
 | [[Walther Krell]] | OC | Original. |
 | [[Siegmund von Lauterbach]] | OC | Original. |
 | [[Colonel Morell]] | OC | Original. |
-| [[Gustav Lemke]] | OC | Original. |
+| [[Gustav Walden]] | OC | Original. |
 | [[Clemens (airship captain)]] | OC | Original. |
 | [[Colonel Rohloff]] | OC | Original. |
-| [[Kuhnert (Saxon captain)]], [[Wiesner (Saxon captain)]] | OC | Original. The names honour footballers Mats Hummels and Sami Khedira. |
+| [[Adler (Saxon captain)]], [[Werner (Saxon captain)]] | OC | Original. The names honour footballers Mats Hummels and Sami Khedira. |
 | [[Lt. Col. Mertens]] | OC | Original. |
 | Majors Arnulf and Dietrich | OC | Original. |
 | [[Colonel Hagemann]] | OC | Original. |
 | [[Colonel Wendt]] | OC | Original. |
-| [[Colonel Thiele]] | OC | Original. |
+| [[Colonel Engel]] | OC | Original. |
 | [[Captain Lehnert]] | OC | Original. |
 | [[Major Danneberg]] | OC | Original. |
 | [[Lieutenant Matthäus]] | OC | Original. |
-| [[Bernhard Rothe]] | OC | Original. |
-| [[Kovách (Austro-Hungarian officer)]] | OC | Original. The name looks like a joke on Nicolas Sarkozy, but the character is not modelled on him. |
-| [[Josef Hirschl]] | OC | Original. |
+| [[Bernhard Roth]] | OC | Original. |
+| [[Barta (Austro-Hungarian officer)]] | OC | Original. The name looks like a joke on Nicolas Sarkozy, but the character is not modelled on him. |
+| [[Josef Hofer]] | OC | Original. |
 | [[Alois Penzinger]] | OC | Original. |
 | [[Pope Clement XV]] | OC | Invented. The real pope from September 1914 was Benedict XV. |
 | [[Rodrigo de Ayala]] | OC | Original. The surname is shared with the Primo de Rivera family, but no link is drawn. |
-| Majors [[Major Íñigo]] and [[Major Navarro]] | OC | Original. |
+| Majors [[Major Diego]] and [[Major Navarro]] | OC | Original. |
 | [[Mateo (Hispanian conscript)]] | OC | Original. |
 | [[Ainsley (Avalonic High Mentor)]] | OC | Original. |
 | [[Clive (Avalonic apprentice)]] | OC | Original. |
@@ -193,27 +193,27 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | [[Colonel Hugh]] | OC | Original. |
 | [[Laurence Fenwick]] | OC | Original. |
 | [[Viscount Aubrey]] | OC | Original. |
-| [[Kaspar von Ritzow]] | OC | Original. |
-| [[Johann Pfister]] | OC | Original. He shares a name with the real inventor of the EEG, but there is no link. |
+| [[Kaspar von Halden]] | OC | Original. |
+| [[Johann Baumann]] | OC | Original. He shares a name with the real inventor of the EEG, but there is no link. |
 | [[Prescott (North American Legion)]], [[Scottish Captain (Christmas truce)]], [[Uncle Lem]] | OC | Original. |
 | [[Major Verhaegen]] | OC | Original. |
 | [[Colonel Duvernay]] | OC | Original. The playwright's name is borrowed. |
-| [[Émile Castagnet]] | OC | Original. |
+| [[Émile Bonnard]] | OC | Original. |
 | [[General de Saint-Aubin]] | OC | Original. The real French 3rd Cavalry Division was commanded by Dor de Lastours in 1914. |
 | [[Henri-Auguste Delmas]] | OC | Original. No real 1914 divisional commander of this name was found. |
 | [[Lucien (Gallic Sentinel)]] | OC | Original. |
-| [[Gaston de Lusignac]] | OC | Original. The surname echoes the naturalist Georges Cuvier. |
+| [[Gaston de Lorme]] | OC | Original. The surname echoes the naturalist Georges Cuvier. |
 | [[Leopold von Asmuth]] | OC | Original (the notes call him fictional). |
 | [[Black-robed old man (Bucharest)]] | OC | Original (unnamed). |
-| [[Radu Vlădescu]] | OC | Original. |
+| [[Radu Albescu]] | OC | Original. |
 | [[Matei Mavrocordatos]] | OC | Original. Mavrocordatos is a real boyar family, but the 1915 Romanian Chief of Staff was really Vasile Zottu. |
 | [[Major General Stoica]] | OC | Original. |
-| [[Seidel (messenger)]] | OC | Original. |
+| [[Sander (messenger)]] | OC | Original. |
 | [[Corporal Jost]] | OC | Original. |
-| Rinke, [[Corporal Haack]] | OC | Original. |
-| [[Möller (messenger)]] | OC | Original. |
+| Richter, [[Corporal Haack]] | OC | Original. |
+| [[Moller (messenger)]] | OC | Original. |
 | [[Old Brendel]] | OC | Original. |
-| [[Sergeant Kühn]] | OC | Original. |
+| [[Sergeant Weber]] | OC | Original. |
 | Stahl, [[Knorr (manor guard)]] | OC | Original. |
 | Edward / Eduard | OC | Original. |
 | [[Magdalena (Falkenstein head maid)]] (and Lena) | OC | Original. |
@@ -228,27 +228,27 @@ Rows: 82 REAL, 6 REAL-BASED, 9 UNSURE, 124 OC.
 | [[Oskar (later orderly)]] | OC | Original. |
 | [[Captain Till]] | OC | Original. |
 | [[Ruhland (Teutonic squadron commander)]] | OC | Original. |
-| [[Förster (master sergeant)]] | OC | Original. |
+| [[Forster (master sergeant)]] | OC | Original. |
 | [[Sergeant Veit]] | OC | Original. |
-| [[Lieutenant Pfeil]] | OC | Original. |
+| [[Lieutenant Lutz]] | OC | Original. |
 | [[Schaller (footballer)]], [[Wiegand (footballer)]]; [[Ellwood (footballer)]], [[Pritchard (footballer)]], [[Haworth (footballer)]], [[Dakin (footballer)]] | OC | Original. The names honour German and English footballers. |
 | [[Archbishop Anselme]] | OC | Original. The real Archbishop of Paris in 1914 was Cardinal Léon-Adolphe Amette. |
-| [[Sézanne (auxiliary bishop)]], [[Thibault (deacon)]], [[Barrère (priest)]] | OC | Original. |
+| [[Martel (auxiliary bishop)]], [[Julien (deacon)]], [[Renard (priest)]] | OC | Original. |
 | [[Father Ignacio]] | OC | Original. |
 | [[Teenage necromancer (Paris)]] | OC | Original (unnamed). |
 | [[Sergeant Gustave]] | OC | Original. |
-| [[Fontenaille (Gallic captain)]], [[Lemercier (Gallic captain)]] | OC | Original. |
+| [[Beaumont (Gallic captain)]], [[Lemercier (Gallic captain)]] | OC | Original. |
 | [[Malcolm (Avalonic mage)]], [[Ewan (Avalonic mage)]] | OC | Original. |
 | [[Captain Whitlock]] | OC | Original. |
 | [[Cuthbert (Britannian lieutenant)]] | OC | Original. |
 | [[Montague (Britannian intelligence)]] | OC | Original. The real head of British military intelligence in 1914 was George Macdonogh, and MI6 was led by Mansfield Cumming. |
 | [[Holroyd (Britannian private)]] | OC | Original. |
-| [[Captain Dvořáček]] | OC | Original. |
-| [[Vojtěch (Bohemian conscript)]] | OC | Original. |
+| [[Captain Novak]] | OC | Original. |
+| [[Marek (Bohemian conscript)]] | OC | Original. |
 | [[Stoyan Marinov]] | OC | Original. |
 | [[Salvatore (Neapolitan priest)]], [[Matteo (Neapolitan priest)]] | OC | Original. |
 | [[Three Hispanian girls (Seville)]] | OC | Original (unnamed). |
-| [[Ulrich von Elsterau]], Hohenfels, Wurzen | OC | Original walk-ons with noble-sounding names. |
+| [[Ulrich von Elster]], Hohenfels, Wurzen | OC | Original walk-ons with noble-sounding names. |
 
 ---
 
@@ -346,9 +346,9 @@ Sentinel modification level: 5% just after injection (ch370), 20% after a month 
 | ch313-336: Motorization and Christmas Truce | Buys patents (ch313). 120 km motorized stress test (ch314-317). Shoulder MGs on Knights and tracer rounds (ch319). Moves to the Buchy front (ch320-322). Night patrol in disguise (ch325-327). Christmas truce and football match (ch330-332). Arrested on Mackensen's order; this is really protective custody (ch333-334). Britannian barrage on 28 December (ch335). |
 | ch337-360: Winter offensive and Paris raid | Released and sprints across No Man's Land (ch338-339). Directs Konrad's Knights (ch340-342). Duels the Spell Jägers (ch346-350). Calls in artillery on the Weather Control archmage (ch351). Takes the Paris underground mission (ch352-355) into the Bois de Boulogne institute (ch355-360). |
 | ch361-384: Asmuth and recovery | [[Leopold von Asmuth]] betrays the team, and [[Gabriel Jagdfeld]] takes a Negative Energy Flood (ch368). Haber injects him with the potion (ch369). Kills Sentinels (ch370). Recovers in Dresden (ch371-377). Gives a strategic analysis to Georg (ch372-373). Made a Baron (ch375). Predicts the Balkans and "Catapult" (ch378-383). Pilots the Valkyrie with [[Leona von Fortis]] (ch384). |
-| ch385-408: Assassins and the Vienna coup | Valkyrie test (ch385). Stops a Free Saxon Alliance attack at the opera (ch388-389). Helps purge [[Kaspar von Ritzow]] (ch390-391). Promoted Colonel (ch393). His mis-routed train lands him in the Vienna coup (ch393-395). Frees Conrad (ch397), retakes the Telegraph Office (ch400), and saves Franz Joseph I with 20 headshots (ch402-403). Decorated by Austria-Hungary (ch406-407). |
+| ch385-408: Assassins and the Vienna coup | Valkyrie test (ch385). Stops a Free Saxon Alliance attack at the opera (ch388-389). Helps purge [[Kaspar von Halden]] (ch390-391). Promoted Colonel (ch393). His mis-routed train lands him in the Vienna coup (ch393-395). Frees Conrad (ch397), retakes the Telegraph Office (ch400), and saves Franz Joseph I with 20 headshots (ch402-403). Decorated by Austria-Hungary (ch406-407). |
 | ch409-432: Operation Ghost and Serbia | Röntgen scans him: "you aren't human at all" (ch410-411). Kidnaps Count Tisza (ch413-416). Leads the Balkan penetration operation (ch421-428). Forms the Jagdfeld Kampfgruppe (ch425). Destroys the Serbian Second Army HQ and plants false radio messages (ch426-428). Fights Vukodlak (ch429-434). |
-| ch433-456: Romania | Repels the Vukodlak raid (ch433-434). Directs the defense (ch435-439). Proposes the Carpathian strike on Romania (ch440-441). Recons the Predeal Pass (ch446-447). Airdrops with Knights, kills Lt. Col. [[Radu Vlădescu]], and clears the demolition tunnel (ch450-453). |
+| ch433-456: Romania | Repels the Vukodlak raid (ch433-434). Directs the defense (ch435-439). Proposes the Carpathian strike on Romania (ch440-441). Recons the Predeal Pass (ch446-447). Airdrops with Knights, kills Lt. Col. [[Radu Albescu]], and clears the demolition tunnel (ch450-453). |
 | ch457-473: Ploiești and Bucharest | His blood is the source of the "Donnerkrieger" serum (ch457). Prahova Valley race and [[Brenner (Saxon officer)]]'s stand (ch459-466). Takes Ploiești (ch471). Besieges Bucharest (ch472-473). Meets a "Blood Thrall" unit card (ch473). |
 
 **Other notes on [[Gabriel Jagdfeld]]**
@@ -450,7 +450,7 @@ Sentinel modification level: 5% just after injection (ch370), 20% after a month 
 
 ### [[Anton Kessler]]
 - **Real vs original:** **[OC]** Original NCO.
-- **Variants:** [[Anton Kessler]]; "[[Anton Kessler]]" (ch80); "[[Anton Kessler]]" (ch457 on). **[Note]** A separate "[[Lieutenant Pfeil]]", Rommel's XO, appears in ch459-460.
+- **Variants:** [[Anton Kessler]]; "[[Anton Kessler]]" (ch80); "[[Anton Kessler]]" (ch457 on). **[Note]** A separate "[[Lieutenant Lutz]]", Rommel's XO, appears in ch459-460.
 - **Faction:** Saxon. A 16-year veteran NCO, "a family heirloom" (ch7).
 - **Rank progression:**
   - Platoon Sergeant, 3rd Platoon (ch7) and acting Company Sergeant Major (ch66).
@@ -572,9 +572,9 @@ Sentinel modification level: 5% just after injection (ch370), 20% after a month 
 - Roles: company commander in 2nd Battalion (ch422-423); commander of 2nd Company, 2nd Battalion. Storms a Romanian command post (ch460-461).
 - A real-name counterpart. First appearance ch305.
 
-### [[Voigt (Saxon officer)]]
+### [[Vollmer (Saxon officer)]]
 - **Real vs original:** **[OC]** Original. The name honours a footballer (Oliver Kahn / Harry Kane), part of the football-name joke.
-- **Variants:** [[Voigt (Saxon officer)]], [[Voigt (Saxon officer)]] (ch306, ch321, ch422). **[Conflict / spelling]** Both spellings are used. ch80 gives "[[Voigt (Saxon officer)]] ([[Hellwig (Saxon officer)]], [[Kranz (Saxon officer)]])".
+- **Variants:** [[Vollmer (Saxon officer)]], [[Vollmer (Saxon officer)]] (ch306, ch321, ch422). **[Conflict / spelling]** Both spellings are used. ch80 gives "[[Vollmer (Saxon officer)]] ([[Hellwig (Saxon officer)]], [[Kranz (Saxon officer)]])".
 - **Faction:** Saxon. One of three of [[Gabriel Jagdfeld]]'s military-academy classmates.
 - **Role progression:** 1st Platoon Leader of 1st Company and spearhead at San Lorenzo, where he copies [[Gabriel Jagdfeld]]'s leading from the front (ch80-93). 1st Platoon Leader in the Instruction Assault Battalion (ch161-264). Company commander, 1st Company, 1st Battalion (ch321, ch354-370), leading the Paris raid. A company commander again (ch422). Goalkeeper in the Christmas football match (ch332).
 - **First appearance:** ch80.
@@ -602,7 +602,7 @@ Sentinel modification level: 5% just after injection (ch370), 20% after a month 
 - **Real vs original:** **[OC]** Original. The notes give no link to any real Steiner.
 - Saxon. Commander, 4th Company (ch217-234). His company holds the South Bank at Amiens with zero fatalities (ch231). Later Major and commander of 3rd Battalion, which has a mountain-trained backbone (ch422, ch446). At the Prahova Valley he abandons his vehicles, force-marches 12 km and holds the valley exit against three waves (ch462-466). First appearance ch217.
 
-### [[Captain Rösler]]
+### [[Captain Zimmer]]
 - **Real vs original:** **[OC]** Original.
 - Saxon. Commander of the Regimental Supply Company. Designs the spare-parts and maintenance-team system and personally fixes the first breakdown (ch314-315). First appearance ch314.
 
@@ -726,29 +726,29 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - Vice-President or Vice Dean of the Saxon War College. Traditionalist, pipe smoker. Backs [[Gabriel Jagdfeld]]'s wargame (ch127) and makes the decisive speech for his Lieutenant Colonel promotion (ch295). "Truth is a demanding mistress" (ch128).
 - Not marked as real. First appearance ch126.
 
-**[[Gottfried Dahlke]]**
+**[[Gottfried Dahl]]**
 - **Real vs original:** **[OC]** Original.
-- White-haired head of state-secret patent review at the Imperial Patent Office. Offers [[Gabriel Jagdfeld]] 20 million Marks (ch110, ch122, ch133). Not to be confused with [[Kaspar von Ritzow]] (section 5).
+- White-haired head of state-secret patent review at the Imperial Patent Office. Offers [[Gabriel Jagdfeld]] 20 million Marks (ch110, ch122, ch133). Not to be confused with [[Kaspar von Halden]] (section 5).
 
 **Saxon mage-scientists**
 - **Fritz Haber** (Real; "Master Haber"): **[REAL]** *Fritz Haber (1868-1934), chemist behind ammonia synthesis (Nobel Prize 1918) and gas warfare (Ypres, April 1915). The novel turns him into a Tier-4 Conjuration mage running super-soldier serum projects.*
   - Tier-4 Conjuration mage, the Empire's youngest "Master", credited with synthetic ammonia (ch355).
   - On the Paris raid he finds the Asmuth file (ch360) and injects [[Gabriel Jagdfeld]] with the Sentinel potion (ch369).
   - Leads the serum research (ch371) and runs the "Donnerkrieger" project from [[Gabriel Jagdfeld]]'s "source blood". That project has about a 30% survival rate in prior trials (ch443-444, ch457).
-  - The first trial of the improved serum had six subjects and only two survived (ch443-444; "4 of 6 died", ch457). Three of the dead are named: Prince Joachim, **[REAL]** *Prince Joachim of Prussia (1890-1920), Wilhelm II's youngest son, really survived the war and took his own life in 1920. Here he is presumably Albert II's son and dies in the serum trial.* [[Wolfram von Hagen-Lettow]] and [[Detlef von Raschke]]. **[OC]** *Both appear original. Kleist is a real noble family name, but no link is given.*
+  - The first trial of the improved serum had six subjects and only two survived (ch443-444; "4 of 6 died", ch457). Three of the dead are named: Prince Joachim, **[REAL]** *Prince Joachim of Prussia (1890-1920), Wilhelm II's youngest son, really survived the war and took his own life in 1920. Here he is presumably Albert II's son and dies in the serum trial.* [[Wolfram von Hagen-Lettow]] and [[Detlef von Harden]]. **[OC]** *Both appear original. Kleist is a real noble family name, but no link is given.*
 - **Max Planck** (Real): **[REAL]** *Max Planck (1858-1947), physicist. The novel makes him director of a magitech institute who casts spells.* Dean/Director of the Royal Magitech Research Institute / Imperial Academy. Casts Eagle Eye and Mage Hand and commands the Jormungandr test (ch290-292). Recommends Röntgen (ch409, ch412). Part-13 notes say the text did not yet confirm him as the physicist; ch412 does.
 - **Wilhelm Conrad Röntgen** (Real): **[REAL]** *Wilhelm Röntgen (1845-1923), discoverer of X-rays. His age of about 70 fits. The novel makes him a 5th-tier Transmutation mage on a commando mission.* 5th-tier Transmutation mage, about 70. Diagnoses Modify Memory in Franz Joseph I (ch409). Scans [[Gabriel Jagdfeld]] (ch410-411). Teaches him mana theory (ch411). Joins Operation Ghost (ch414-415).
 - **Albert Einstein** (Real): **[REAL]** *Albert Einstein (1879-1955) moved to Berlin in 1914 and became director of the Kaiser Wilhelm Institute for Physics in 1917. He is only mentioned.* Deputy Director, mentioned (ch408).
 - **Master Alzheimer** (Real, presumably): **[REAL]** *Alois Alzheimer (1864-1915), psychiatrist. He really died on 19 December 1915, but the novel calls him deceased by about April 1915.* deceased brain researcher, mentioned (ch409).
 - **Haeckel:** **[UNSURE]** *The surname matches the biologist Ernst Haeckel (1834-1919), who was still alive in 1915, but the notes give no first name or other confirming detail.* older researcher (ch371, ch374).
 - **Hermann Staudinger** (Real name): **[REAL]** *Hermann Staudinger (1881-1965), the organic chemist behind polymer science (Nobel Prize 1953). In 1912-1926 he was a professor at ETH Zurich. The novel makes him the Teutonic Knights' chief magitech technician.* Teutonic Knights' Magitech Technician Chief and a Transmutation mage. Composite armor work (ch306-307), Valkyrie (ch383-385).
-- **[[Director Stolle]]:** **[OC]** *Original.* Knight R&D (ch307-309, ch445).
+- **[[Director Steinmann]]:** **[OC]** *Original.* Knight R&D (ch307-309, ch445).
 
 **Saxon air and rail commanders**
 - **[[Walther Krell]]:** **[OC]** *Original.* Captain, later Colonel, of armored airship PLS-29. A fan of air-ground integration who calls [[Gabriel Jagdfeld]] "the lunatic who parachuted into Liège Fortress" (ch227). Rescues him at Amiens (ch227-228), lends him a radio and loudspeaker (ch231-232), and bombards Paris on his own authority (ch274). Rams toward the Eiffel Tower and is brought down by Chain Lightning, buying time for Gungnir (ch286-288). Later retired to theory (ch450). First appearance ch220.
 - **[[Siegmund von Lauterbach]]:** **[OC]** *Original.* Captain of PLS-24. Steers his burning ship into Britannian cannons: "Long live the Saxon Empire!" (ch220-221, ch229). **Dies.**
 - **[[Colonel Morell]]:** **[OC]** *Original.* captain of PLS-28. Drops Reaction Shells on the Eiffel Tower (ch286-287). Gender not stated.
-- **[[Gustav Lemke]]:** **[OC]** *Original.* commander of Armored Train "Odin", which he calls his "baby". Fires the Gungnir railgun that topples the Eiffel Tower (ch267-288). Old friend of [[Gabriel Jagdfeld]] (ch355).
+- **[[Gustav Walden]]:** **[OC]** *Original.* commander of Armored Train "Odin", which he calls his "baby". Fires the Gungnir railgun that topples the Eiffel Tower (ch267-288). Old friend of [[Gabriel Jagdfeld]] (ch355).
 - **[[Clemens (airship captain)]]:** **[OC]** *Original.* captain of the PLS-15 "Lilienthal"-class assault airship, and [[Walther Krell]]'s junior (ch450-471).
 - **Manfred von Richthofen** (Real; the "Red Baron"): **[REAL]** *Manfred von Richthofen (1892-1918). In spring 1915 he was really an aerial observer on the Eastern Front and only became a pilot late in 1915. The novel makes him a Taube pilot flying close air support in Romania in May 1915.* Taube recon pilot (ch435-436, ch449). Flies the first Close Air Support runs and improvises cluster grenades (ch458-459, ch465). Hit over Bucharest (ch473).
 - **Max Immelmann** (Real): **[REAL]** *Max Immelmann (1890-1916), a Fokker ace on the Western Front from August 1915. The novel puts him in Romania in May 1915.* his wingman (ch465).
@@ -758,17 +758,17 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **[[Colonel Rohloff]]:** **[OC]** *Original.* 52nd Cavalry Regiment. Destroys the last Magic Crystal Cannon battery and is killed by [[Ainsley (Avalonic High Mentor)]]'s telekinesis (ch52).
 - **Wussow:** **[REAL]** *Generalmajor Friedrich von Wussow, commander of the 14th Brigade, was really killed at Liège on 6 August 1914 (the novel says 4 August).* 14th Brigade commander, killed 4 August (ch150-151).
 - **Captain Marwitz:** **[UNSURE]** *The surname matches the real cavalry general Georg von der Marwitz (II Cavalry Corps, 1914), but a Captain and liaison is a very different role. It may be a homage or a coincidence.* Guards Cavalry liaison who is converted by what he sees at the front (ch190-199).
-- **Captains [[Kuhnert (Saxon captain)]] and [[Wiesner (Saxon captain)]]:** **[OC]** *Original. The names honour footballers Mats Hummels and Sami Khedira.* company commanders in 1st Battalion, 32nd Regiment (ch88).
+- **Captains [[Adler (Saxon captain)]] and [[Werner (Saxon captain)]]:** **[OC]** *Original. The names honour footballers Mats Hummels and Sami Khedira.* company commanders in 1st Battalion, 32nd Regiment (ch88).
 - **[[Lt. Col. Mertens]]:** **[OC]** *Original.* 2nd Battalion, 32nd Regiment (ch100).
 - **Majors Arnulf and Dietrich:** **[OC]** *Original.* reinforcement battalions at Charleroi (ch196).
 - **[[Colonel Hagemann]]:** **[OC]** *Original.* 93rd Infantry Regiment (ch339).
 - **[[Colonel Wendt]]:** **[OC]** *Original.* Army Group Operations; fires on [[Gabriel Jagdfeld]]'s coordinates (ch351).
-- **[[Colonel Thiele]]:** **[OC]** *Original.* Army Group artillery (ch352).
+- **[[Colonel Engel]]:** **[OC]** *Original.* Army Group artillery (ch352).
 - **[[Captain Lehnert]]:** **[OC]** *Original.* Army Group liaison who arrests [[Gabriel Jagdfeld]] (ch321, ch333).
 - **[[Major Danneberg]]:** **[OC]** *Original.* 4th Battalion, 12th Guard Reserve Infantry; nearly overrun by Vukodlak (ch430-439). A different person from [[Captain Lehnert]].
 - **Maximilian von Weichs** (Real name): **[REAL]** *Maximilian von Weichs (1881-1954), a Bavarian cavalry officer in WWI who became a WWII field marshal. The novel puts him in a Saxon Guard Reserve cavalry unit.* Major, 5th Guard Reserve Cavalry. Promised "Armored Cavalry" (ch473).
 - **[[Lieutenant Matthäus]]:** **[OC]** *Original.* General Staff liaison (ch374-377).
-- **[[Bernhard Rothe]]:** **[OC]** *Original.* Sergeant Major, Flame Platoon (ch246).
+- **[[Bernhard Roth]]:** **[OC]** *Original.* Sergeant Major, Flame Platoon (ch246).
 
 ### Austria-Hungary
 - **Franz Joseph I** (Real): **[REAL]** *Franz Joseph I (1830-1916), Emperor until his death in November 1916. The collapse, the mind-control spells and being declared unfit are invented.* Emperor. Collapses at Sarajevo (ch136). The Baron's spells leave him paranoid (ch401-408). Saved by [[Gabriel Jagdfeld]] (ch403). Declared unfit (ch418).
@@ -780,8 +780,8 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **Leopold von Berchtold** (Real): **[REAL]** *Leopold Berchtold (1863-1942), Foreign Minister until January 1915.* Foreign Minister (ch140).
 - **Oskar Potiorek** (Real): **[REAL]** *Oskar Potiorek (1853-1933), Governor of Bosnia. He was in the car at Sarajevo.* Governor of Bosnia (ch135-136).
 - **István Tisza** (Real): **[REAL]** *István Tisza (1861-1918), Hungarian Prime Minister 1913-1917, assassinated in 1918. The kidnapping is invented.* Hungarian Prime Minister. Kidnapped by [[Gabriel Jagdfeld]] in Operation Ghost (ch412-418).
-- **[[Kovách (Austro-Hungarian officer)]]** **[OC]** *Original. The name looks like a joke on Nicolas Sarkozy, but the character is not modelled on him. His adjutant, [[Pichler (Austro-Hungarian lieutenant)]], is also original.* (spelling variants, merged per the notes): rail liaison whose routing "error" sends [[Gabriel Jagdfeld]] to Vienna. Spins it as genius, is promoted, and becomes liaison to the mountain regiments (ch393-394, ch405, ch447-449). His adjutant is [[Pichler (Austro-Hungarian lieutenant)]].
-- **[[Josef Hirschl]]:** **[OC]** *Original.* Lieutenant Colonel, 79th Infantry Regiment. Leads routed men into the Saxon lines, then fights (ch431-437).
+- **[[Barta (Austro-Hungarian officer)]]** **[OC]** *Original. The name looks like a joke on Nicolas Sarkozy, but the character is not modelled on him. His adjutant, [[Lindemann (Austro-Hungarian lieutenant)]], is also original.* (spelling variants, merged per the notes): rail liaison whose routing "error" sends [[Gabriel Jagdfeld]] to Vienna. Spins it as genius, is promoted, and becomes liaison to the mountain regiments (ch393-394, ch405, ch447-449). His adjutant is [[Lindemann (Austro-Hungarian lieutenant)]].
+- **[[Josef Hofer]]:** **[OC]** *Original.* Lieutenant Colonel, 79th Infantry Regiment. Leads routed men into the Saxon lines, then fights (ch431-437).
 - **[[Alois Penzinger]]:** **[OC]** *Original.* 2nd Kaiserjäger (ch448, ch452).
 
 ### Holy Britannian Empire (rulers and commanders)
@@ -829,7 +829,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
   - [[Ainsley (Avalonic High Mentor)]] strips him of command (ch53).
   - **[Conflict in notes]** ch23 says the text presents him as the real Spanish general. ch25 and ch51 say it does not flag this.
 - **[[Rodrigo de Ayala]]:** **[OC]** *Original. The surname is shared with the Primo de Rivera family, but no link is drawn.* 1st Battalion, 126th Regiment. Bought his rank and preyed on civilians. Interrogated and stabbed by [[Gabriel Jagdfeld]] (ch21-22). His death triggers a booby trap (ch24-25).
-- **Majors [[Major Íñigo]] and [[Major Navarro]]:** **[OC]** *Original.* captured at San Lorenzo. [[Major Navarro]] is forced to fire his Magic Crystal cannons for [[Gabriel Jagdfeld]] (ch91-96).
+- **Majors [[Major Diego]] and [[Major Navarro]]:** **[OC]** *Original.* captured at San Lorenzo. [[Major Navarro]] is forced to fire his Magic Crystal cannons for [[Gabriel Jagdfeld]] (ch91-96).
 - **[[Mateo (Hispanian conscript)]]:** **[OC]** *Original.* conscript farmer and one-chapter viewpoint (ch51).
 
 ### Britannian mages and agents
@@ -871,9 +871,9 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **[[Colonel Hugh]]:** **[OC]** *Original.* Britannian intelligence advisor to the Balkan coalition (ch419-440).
 - **[[Laurence Fenwick]]:** **[OC]** *Original.* Coldstream Guards task-force company at the Paris institute. Captured and killed by Sentinels (ch357-366).
 - **[[Viscount Aubrey]]:** **[OC]** *Original.* Garter knight leader killed by Konrad (ch341).
-- **[[Kaspar von Ritzow]] ("[[Kaspar von Ritzow]]")** **[OC]** *Original.*
+- **[[Kaspar von Halden]] ("[[Kaspar von Halden]]")** **[OC]** *Original.*
   - A Saxon traitor: Deputy Director of Logistics who sold weapons to Britannian agents. Arrested, triggering a purge (ch390-391).
-  - **[[Johann Pfister]]** of the Britannian-recruited **[OC]** *Original. He shares a name with the real inventor of the EEG, but there is no link.* "Free Saxon Alliance" is tagged by the system (ch388).
+  - **[[Johann Baumann]]** of the Britannian-recruited **[OC]** *Original. He shares a name with the real inventor of the EEG, but there is no link.* "Free Saxon Alliance" is tagged by the system (ch388).
 - Christmas truce figures (ch329-332): **[OC]** *Original.* **[[Prescott (North American Legion)]]** (North American Legion), the red-bearded **[[Scottish Captain (Christmas truce)]]**, and **[[Uncle Lem]]**. Opponents more than enemies; [[Prescott (North American Legion)]] and the Scot are court-martialed.
 
 ### Flanders
@@ -882,7 +882,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 
 ### Gallic Republic
 - **[[Colonel Duvernay]]:** **[OC]** *Original. The playwright's name is borrowed.* 4th Cuirassiers. Arrogant; charges and dies ("For... Gaul", ch170-174).
-- **[[Émile Castagnet]]:** **[OC]** *Original.* a cautious dragoon squadron leader: "we ran into an iron wall" (ch169-175).
+- **[[Émile Bonnard]]:** **[OC]** *Original.* a cautious dragoon squadron leader: "we ran into an iron wall" (ch169-175).
 - **[[General de Saint-Aubin]]:** **[OC]** *Original. The real French 3rd Cavalry Division was commanded by Dor de Lastours in 1914.* 3rd Cavalry Division. Walks into Hoeppner's trap (ch192-195).
 - **General [[Henri-Auguste Delmas]]:** **[OC]** *Original. No real 1914 divisional commander of this name was found.* 9th Infantry Division. Bleeds it white at Charleroi (ch180-190).
 - **Charles de Gaulle** (Real name): **[REAL]** *Charles de Gaulle (1890-1970). In 1914 he was a lieutenant in the 33rd Infantry Regiment and was wounded in the leg at Dinant on 15 August. The novel makes him a company commander bayoneted through the arm at Charleroi.* an "ordinary young Company Commander" who is bayoneted through the arm and suspects the deliberate funnel (ch183-186).
@@ -895,7 +895,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
   - Fuses Sentinels into the tower and becomes its will. Lightning kills a Saxon company (ch270-274).
   - Corrupted by Chardonnet (ch284-288). The tower falls (ch288).
 - **Chardonnet:** **[REAL-BASED]** *Modelled on Hilaire de Chardonnet (1839-1924), inventor of artificial silk, who really worked with Louis Pasteur. The novel turns him into a necromancer archmage.* 7th-circle Necromancy Archmage of the Eye of the Loire and pupil of Louis Pasteur (Real, mentioned) **[REAL]** *Louis Pasteur (1822-1895).*. Raises the Catacombs' dead and causes the Paris Undead Scourge (ch273-285). The main antagonist of the Paris arc. Asmuth later claims to have given him the "negative energy battery" idea (ch364).
-- **[[Gaston de Lusignac]]:** **[OC]** *Original. The surname echoes the naturalist Georges Cuvier.* Tier-9 Evocation leader of the Eye of the Loire. Meteor Swarm stalls Saxon divisions for a week. Vanished, but the system says "Alive" (ch372-373).
+- **[[Gaston de Lorme]]:** **[OC]** *Original. The surname echoes the naturalist Georges Cuvier.* Tier-9 Evocation leader of the Eye of the Loire. Meteor Swarm stalls Saxon divisions for a week. Vanished, but the system says "Alive" (ch372-373).
 - **[[Leopold von Asmuth]]** **[OC]** *Original (the notes call him fictional).*
   - A 92-year-old Tier-5 Necromancer born in Saxony. Former tutor of Albert II and author of Haber's textbook. Defected and became General Director of the Sentinel Project (ch360-366).
   - Actually recruited by Britannian intelligence (ch370). Betrays [[Gabriel Jagdfeld]]'s team with Vampiric Touch and Negative Energy Flood (ch368).
@@ -915,7 +915,7 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
   - Is pressed to feed on Bucharest's civilians and appears to be mentally influenced (ch472-473).
 - **Queen Marie** (Real): **[REAL]** *Marie of Romania (1875-1938), granddaughter of Victoria.* his wife (ch454, ch471).
 - **[[Black-robed old man (Bucharest)]]:** **[OC]** *Original (unnamed).* unnamed red-eyed secret-society leader (ch472).
-- **[[Radu Vlădescu]]:** **[OC]** *Original.* 3rd Border Guard Regiment at Predeal. **Killed** by [[Gabriel Jagdfeld]] (ch453).
+- **[[Radu Albescu]]:** **[OC]** *Original.* 3rd Border Guard Regiment at Predeal. **Killed** by [[Gabriel Jagdfeld]] (ch453).
 - **General [[Matei Mavrocordatos]]:** **[OC]** *Original. Mavrocordatos is a real boyar family, but the 1915 Romanian Chief of Staff was really Vasile Zottu.* Chief of Army General Staff (ch454).
 - **[[Major General Stoica]]:** **[OC]** *Original.* Bucharest defense commander (ch473).
 
@@ -925,10 +925,10 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 
 - **Schmidt:** talkative **[OC]** *Original.* messenger who escorts [[Gabriel Jagdfeld]] to 1st Battalion (ch5, ch7).
 - **[[Corporal Jost]]:** **[OC]** *Original.* 3rd Platoon NCO. Killed in the Seville melee (ch13-39).
-- **Corporals Rinke and [[Corporal Haack]]:** **[OC]** *Original.* 3rd Platoon (ch31).
-- **Möller:** 1st Company **[OC]** *Original.* messenger who runs a phone line (ch96). **[Unresolved]** It is not stated whether he is the same as later Fischers or Fishers.
+- **Corporals Richter and [[Corporal Haack]]:** **[OC]** *Original.* 3rd Platoon (ch31).
+- **Moller:** 1st Company **[OC]** *Original.* messenger who runs a phone line (ch96). **[Unresolved]** It is not stated whether he is the same as later Fischers or Fishers.
 - **[[Old Brendel]]:** **[OC]** *Original.* postman delivering letters to the Falkenstein manor (ch240).
-- **[[Sergeant Kühn]]:** **[OC]** *Original.* stocky veteran who leads [[Gabriel Jagdfeld]]'s disguised night patrol (ch325-327).
+- **[[Sergeant Weber]]:** **[OC]** *Original.* stocky veteran who leads [[Gabriel Jagdfeld]]'s disguised night patrol (ch325-327).
 - **Stahl and [[Knorr (manor guard)]]:** **[OC]** *Original.* disabled instruction-unit veterans (crippled hand; one leg) who guard the Falkenstein manor (ch393, ch443).
 - **Edward / Eduard:** **[OC]** *Original.* Konrad's adjutant and Siegfried pilot. Called Eduard in ch35-40 and Edward in ch60-63 (variants merged). Punches [[Ainsley (Avalonic High Mentor)]] out of the sky. Killed by Disintegrate (ch62-63).
 - **[[Magdalena (Falkenstein head maid)]]:** **[OC]** *Original.* [[Therese von Falkenstein]]'s head maid and private secretary (ch111-473). **[Unresolved]** ch118 has a "[[Magdalena (Falkenstein head maid)]]", possibly a naming slip.
@@ -945,29 +945,29 @@ Real historical figures are marked **(Real)**. In nearly every case the novel tr
 - **[[Oskar (later orderly)]]:** **[OC]** *Original.* on duty in ch473. Other Hanses appear in ch236, ch318 and ch325.
 - **[[Captain Till]]:** **[OC]** *Original.* Siegfried pilot killed in Reginald's ambush (ch248-249).
 - **[[Ruhland (Teutonic squadron commander)]]:** **[OC]** *Original.* Teutonic squadron commander who deduces the weapon capture (ch249).
-- **[[Förster (master sergeant)]]:** **[OC]** *Original.* veteran master sergeant who reads Richthofen's alarm pass (ch436).
+- **[[Forster (master sergeant)]]:** **[OC]** *Original.* veteran master sergeant who reads Richthofen's alarm pass (ch436).
 - **[[Sergeant Veit]]:** **[OC]** *Original.* 3rd Battalion recon leader (ch461).
-- **[[Lieutenant Pfeil]]:** **[OC]** *Original.* Rommel's carsick XO (ch459-460).
-- **[[Voigt (Saxon officer)]], [[Hellwig (Saxon officer)]], [[Kranz (Saxon officer)]], [[Schaller (footballer)]], [[Wiegand (footballer)]]:** **[OC]** *Original. The names honour German and English footballers.* football-joke names in the Christmas match (ch332). Opponents include [[Ellwood (footballer)]], [[Pritchard (footballer)]], [[Haworth (footballer)]] and [[Dakin (footballer)]].
+- **[[Lieutenant Lutz]]:** **[OC]** *Original.* Rommel's carsick XO (ch459-460).
+- **[[Vollmer (Saxon officer)]], [[Hellwig (Saxon officer)]], [[Kranz (Saxon officer)]], [[Schaller (footballer)]], [[Wiegand (footballer)]]:** **[OC]** *Original. The names honour German and English footballers.* football-joke names in the Christmas match (ch332). Opponents include [[Ellwood (footballer)]], [[Pritchard (footballer)]], [[Haworth (footballer)]] and [[Dakin (footballer)]].
 - **[[Archbishop Anselme]]:** **[OC]** *Original. The real Archbishop of Paris in 1914 was Cardinal Léon-Adolphe Amette.* armored, crozier-wielding prelate trained by the Holy See's Department of Mysteries. Allies with Mackensen against the undead (ch277-289, ch356, ch366-367).
-- **[[Sézanne (auxiliary bishop)]]; [[Thibault (deacon)]]; [[Barrère (priest)]]:** **[OC]** *Original.* Paris clergy fighting the undead (ch277-288).
+- **[[Martel (auxiliary bishop)]]; [[Julien (deacon)]]; [[Renard (priest)]]:** **[OC]** *Original.* Paris clergy fighting the undead (ch277-288).
 - **[[Father Ignacio]]:** **[OC]** *Original.* Order of the Holy Sword, leader of the Papal neutral Purification Unit in Paris (ch355-371).
 - **Unnamed teenage necromancer:** **[OC]** *Original (unnamed).* comic Tier-1 apprentice who is spared (ch366-367).
 - **[[Sergeant Gustave]]:** **[OC]** *Original.* Gallic NCO who rallies troops back to Paris (ch270).
-- **Captains [[Fontenaille (Gallic captain)]] and [[Lemercier (Gallic captain)]]:** **[OC]** *Original.* Gallic dragoon squadron leaders (ch169-174).
+- **Captains [[Beaumont (Gallic captain)]] and [[Lemercier (Gallic captain)]]:** **[OC]** *Original.* Gallic dragoon squadron leaders (ch169-174).
 - **[[Malcolm (Avalonic mage)]] and [[Ewan (Avalonic mage)]]:** **[OC]** *Original.* Avalonic Mages who film the Eiffel collapse (ch289).
 - **[[Captain Whitlock]]:** **[OC]** *Original.* Britannian rearguard routed by Tachankas (ch210).
 - **[[Cuthbert (Britannian lieutenant)]]:** **[OC]** *Original.* Northumberland Fusiliers, killed in the trap trench (ch336).
 - **[[Montague (Britannian intelligence)]]:** **[OC]** *Original. The real head of British military intelligence in 1914 was George Macdonogh, and MI6 was led by Mansfield Cumming.* Director of Britannian Military Intelligence (ch345).
 - **[[Holroyd (Britannian private)]]:** **[OC]** *Original.* Yorkshire private (ch337-338).
-- **[[Captain Dvořáček]]:** **[OC]** *Original.* 35th Bohemian Regiment, interrogated with Russian roulette (ch395-396).
-- **[[Vojtěch (Bohemian conscript)]]:** **[OC]** *Original.* Czech conscript killed at the Hofburg (ch402).
+- **[[Captain Novak]]:** **[OC]** *Original.* 35th Bohemian Regiment, interrogated with Russian roulette (ch395-396).
+- **[[Marek (Bohemian conscript)]]:** **[OC]** *Original.* Czech conscript killed at the Hofburg (ch402).
 - **Tomáš Masaryk** (Real): **[REAL]** *Tomáš Masaryk (1850-1937), later the first president of Czechoslovakia. He went into exile in December 1914 and campaigned abroad in 1915, so leading an armed coup in Vienna is invented.* Czech coup leader in Vienna (ch394-404).
 - **[[Stoyan Marinov]]:** **[OC]** *Original.* Bulgarian 5th-circle mage killed at Rila (ch466-467).
 - **[[Salvatore (Neapolitan priest)]] and [[Matteo (Neapolitan priest)]]:** **[OC]** *Original.* Naples priests guarding the Heart (ch454).
 - **Unnamed three Hispanian girls:** **[OC]** *Original (unnamed).* rescued in Seville; one calls [[Gabriel Jagdfeld]] a "bad man" (ch23).
 - **Ernst August, Duke of Brunswick:** **[UNSURE]** *The real Ernest Augustus (1887-1953), who married Wilhelm II's daughter in 1913, was too young to have led a past colonial campaign. Whether this is the same man as the 'Ernest Augustus III' in Albert II's entry is unclear. The Brunswick Hussars really wore the death's head.* led the Death Hussars in North Africa. Past figure (ch8).
-- **[[Ulrich von Elsterau]], [[Valentin von Hohenfels]], [[Benedikt von Wurzen]]:** **[OC]** *Original walk-ons with noble-sounding names.* battalion staff walk-ons (ch123).
+- **[[Ulrich von Elster]], [[Valentin von Hohenfels]], [[Benedikt von Wurzen]]:** **[OC]** *Original walk-ons with noble-sounding names.* battalion staff walk-ons (ch123).
 - **Gavrilo Princip, Dragutin Dimitrijević** (Real): **[REAL]** *Princip (the assassin) and Dimitrijević ('Apis', head of the Black Hand) are both real.* Black Hand, from Intelligence entries (ch131).
 - **Louis Pasteur, Colonel Denfert-Rochereau, Bismarck, Hiram Maxim** (Real): **[REAL]** *All real figures from before the war; mentioned only.* mentioned only.
 

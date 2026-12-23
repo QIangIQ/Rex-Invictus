@@ -15,7 +15,7 @@ gender: male
 first_appearance: "ch 31"
 draft_tag: "Male Side Character 125"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Corporal Haack]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[32nd Zwickau Infantry Regiment]] of the [[Saxon Empire]].
@@ -65,14 +65,14 @@ Not stated.
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - platoon leader who gives him the order to hold the front (ch31).
-- [[Corporal Rinke]] and [[Matthias Hollerbach]] - fellow corporals left behind.
+- [[Corporal Richter]] and [[Matthias Hollerbach]] - fellow corporals left behind.
 - [[Emil Reinholt]] - captain he is told to help (ch31).
 
 ---
 
 ## Lore & Key Events
 
-- ch31: ordered by [[Gabriel Jagdfeld]] with [[Matthias Hollerbach]] and [[Corporal Rinke]] to stay and help [[Emil Reinholt]] hold the front while the flanking force moves out. Later fate not stated.
+- ch31: ordered by [[Gabriel Jagdfeld]] with [[Matthias Hollerbach]] and [[Corporal Richter]] to stay and help [[Emil Reinholt]] hold the front while the flanking force moves out. Later fate not stated.
 
 ---
 

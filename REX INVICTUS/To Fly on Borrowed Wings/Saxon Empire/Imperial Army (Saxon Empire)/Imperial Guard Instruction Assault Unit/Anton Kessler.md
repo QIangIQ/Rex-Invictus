@@ -21,7 +21,7 @@ gender: male
 first_appearance: "ch 7"
 draft_tag: "Male Side Character 2"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 **[[Anton Kessler]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].
@@ -58,7 +58,7 @@ Known in the story as:
   - Acting commander of 1st Company, Instruction Assault Battalion (ch149), later called Company Commander (ch178, ch217-232). One slip calls him "4th Company Commander" (ch152).
   - Sent to Potsdam Military Academy for a three-month course (ch296); Second Lieutenant (ch320); adjutant of 1st Battalion (ch355).
   - Commander of 1st Company, 1st Battalion, after refusing a deputy battalion post (ch422); Captain (ch457).
-- Saxon. A different officer, [[Lieutenant Pfeil]] ([[Lieutenant Pfeil]]), appears as an executive officer in ch459-460.
+- Saxon. A different officer, [[Lieutenant Lutz]] ([[Lieutenant Lutz]]), appears as an executive officer in ch459-460.
 
 ---
 
@@ -87,7 +87,7 @@ Known in the story as:
 
 - [[Gabriel Jagdfeld]] - most trusted NCO and company commander ("closest to the protagonist among company commanders", ch444).
 - [[Matthias Hollerbach]] - fellow veteran of the 3rd Platoon; reports at Charleroi (ch180).
-- [[Voigt (Saxon officer)]] - 1st Platoon leader under him; the notes both give 1st Company command to [[Voigt (Saxon officer)]] in ch354-370 and to this character from ch422.
+- [[Vollmer (Saxon officer)]] - 1st Platoon leader under him; the notes both give 1st Company command to [[Vollmer (Saxon officer)]] in ch354-370 and to this character from ch422.
 - [[Kunze (Saxon officer)]] - battalion commander at the Paris raid (ch355, refuses this character's request to join).
 
 ---
