@@ -79,6 +79,7 @@ A chain of short folds carries the caster from target to target faster than the 
 | Reported circle | 5th Circle |
 | Chapters | 29 |
 | Use | Used by the Sentinels of the [[Gallic Republic]] against the General's Guard, one cast by each of two men. |
+| Rules reference | D&D 5e, Xanathar's Guide to Everything: 5th-level conjuration, 30 feet, S M, 6d10 force on up to five targets. |
 
 ---
 

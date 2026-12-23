@@ -46,7 +46,7 @@ updated: 2026-12-23
 
 | Working | School | Draw (Pz) | Grade |
 |---|---|---|---|
-| [[Negative Energy Flood (5-N-L-NEF)\|Negative Energy Flood]] | [[Necromancy (School)\|Necromancy]] | 198 | L |
+| [[Negative Energy Flood (5-N-L-NEF)\|Negative Energy Flood]] | [[Necromancy (School)\|Necromancy]] | 378 | L |
 
 ## 6th Tier
 

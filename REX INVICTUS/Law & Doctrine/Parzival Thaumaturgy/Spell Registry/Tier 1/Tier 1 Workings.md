@@ -9,7 +9,7 @@ updated: 2026-12-23
 ---
 
 
-**[[Tier 1 Workings]]** lists the 98 registered workings of the 1st Tier in [[Parzival Thaumaturgy]]. A 1st Tier working is supplied by a slot quantum of **350 Pz** (0.53 MJ), per [[Mana-Parzival Conversion]].
+**[[Tier 1 Workings]]** lists the 99 registered workings of the 1st Tier in [[Parzival Thaumaturgy]]. A 1st Tier working is supplied by a slot quantum of **350 Pz** (0.53 MJ), per [[Mana-Parzival Conversion]].
 
 ---
 
@@ -23,6 +23,7 @@ updated: 2026-12-23
 
 | Working | Tag | School | Draw (Pz) | T_E | Grade | Incantation | Source |
 |---|---|---|---|---|---|---|---|
+| [[Absorb Elements (1-A-L-AES)\|Absorb Elements]] | `1-A-L-AES` | [[Abjuration]] | 7.4 | -2.86 | L | *Sapori* | To Fly on Borrowed Wings |
 | [[Acidic Aqua Shot (1-V-L-AAS)\|Acidic Aqua Shot]] | `1-V-L-AAS` | [[Evocation]] | 8.5 | -2.72 | L | *Sucid-’bas* | Warlock of the Magus World |
 | [[Alarm (1-A-L-ALR)\|Alarm]] | `1-A-L-ALR` | [[Abjuration]] | 32.6 | -1.37 | L | *Sa’-Bousiniy* | SRD |
 | [[Alter Difraction Pattern (1-I-L-ADP)\|Alter Difraction Pattern]] | `1-I-L-ADP` | [[Illusion]] | 9.9 | -2.57 | L | *Sailixsi* | Science Spellbook |

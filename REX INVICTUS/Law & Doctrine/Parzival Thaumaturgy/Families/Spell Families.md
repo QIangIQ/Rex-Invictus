@@ -48,7 +48,7 @@ updated: 2026-12-23
 | [[Transformation]] | 15 |
 | [[Utility Workings]] | 25 |
 | [[Walls and Barriers]] | 15 |
-| [[Wards and Shields]] | 32 |
+| [[Wards and Shields]] | 35 |
 
 ## By element
 

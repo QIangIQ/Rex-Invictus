@@ -16,13 +16,13 @@ tier: 5
 school: Necromancy
 affinity: N
 grade: L
-pz_total: 197.6
+pz_total: 377.6
 pz_quantum: 19109.4
-t_e: 0.43
+t_e: 1.08
 updated: 2026-12-23
 ---
 
-**Negative Energy Flood** (`5-N-L-NEF`) is a 5th Tier working of the [[Necromancy (School)|Necromancy]] school in [[Parzival Thaumaturgy]]. Working reported in [[To Fly on Borrowed Wings]]. Its modelled draw is **198 Pz** against a slot quantum of 19,109 Pz, which puts its energy-equivalent tier at T_E 0.43 and its handling grade at **Low**.
+**Negative Energy Flood** (`5-N-L-NEF`) is a 5th Tier working of the [[Necromancy (School)|Necromancy]] school in [[Parzival Thaumaturgy]]. Working reported in [[To Fly on Borrowed Wings]]. Its modelled draw is **378 Pz** against a slot quantum of 19,109 Pz, which puts its energy-equivalent tier at T_E 1.08 and its handling grade at **Low**.
 
 ---
 
@@ -79,6 +79,7 @@ The flood runs against the life aspect of the body and cancels it organ by organ
 | Reported circle | 5th Circle |
 | Chapters | 39 |
 | Use | [[Leopold von Asmuth]] aims it at Fritz Haber in Paris; [[Gabriel Jagdfeld]] steps into it. |
+| Rules reference | D&D 5e, Xanathar's Guide to Everything: 5th-level necromancy, 60 feet, V M, 5d12 necrotic. |
 
 ---
 
@@ -89,22 +90,23 @@ Computed under [[Parzival Energy Budget]] at ideal efficiency (η = 1). Constant
 | Term | Formula | Pz |
 |---|---|---|
 | necrotic flood, 32.5 injury, one target | `32.5*0.20*1.0` | 6.5 |
+| reanimation bond (if the target dies) | `0.05 Pz/s*3600 s (1 h reference)` | 180 |
 | Pattern cost | `0.01 × Q5 × (1 + 0.00)` | 191 |
 
 | Quantity | Value |
 |---|---|
-| Effect energy | 6.5 Pz |
+| Effect energy | 186 Pz |
 | Upkeep energy | 0 Pz (0 Pz/s) |
-| **Total draw** | **198 Pz** (296.4 kJ) |
+| **Total draw** | **378 Pz** (566.4 kJ) |
 | Slot quantum Q5 | 19,109 Pz |
-| Field gain (draw / quantum) | 0.0103 |
-| Energy-equivalent tier T_E | 0.43 |
+| Field gain (draw / quantum) | 0.0198 |
+| Energy-equivalent tier T_E | 1.08 |
 | Handling points | 0.00 |
 | Grade score | -1.00 → L |
 
 **Handling flags:** none.
 
-**Assumptions:** Average 5d12 = 32.5; whole-body delivery to one target. Standard range is kept; in the text it is delivered by touch.
+**Assumptions:** Average 5d12 = 32.5; whole-body delivery to one target. Reanimation is booked as in [[Finger of Death (7-N-L-FDN)|Finger of Death]], assuming the target dies. Standard range is kept; in the text it is delivered by touch.
 
 ---
 
@@ -158,7 +160,7 @@ Line positions follow the rule recovered from the published plates in [[Arcane S
 | Duration | Instantaneous | 0.000 | 0.882 | `#ff0028` (700 nm eq.) | source grid |
 | Range | 60 feet | 0.588 | 0.996 | `#00fbff` (524 nm eq.) | source grid |
 
-Relative luminosity scales with initial energy: log10(E) = 2.30. Stationary castings show only the rest lines; a travelling working shifts them by v/c and brightens with speed.
+Relative luminosity scales with initial energy: log10(E) = 2.58. Stationary castings show only the rest lines; a travelling working shifts them by v/c and brightens with speed.
 
 ### MINT and MCM profile
 
@@ -167,7 +169,7 @@ Under [[Magical Countermeasures and Magical Intelligence (MCM-MINT)]] a field [[
 | Quantity | Value |
 |---|---|
 | Threat trigram (k1·k2·k3) | `5·N·Necrotic` |
-| Standard spectrometer detection range | 1.41 km (r = 1 km × √(E/100 Pz)) |
+| Standard spectrometer detection range | 1.94 km (r = 1 km × √(E/100 Pz)) |
 | Counter with pre-loaded trigram | 955 Pz (0.05 × Q5) |
 | Counter drawn cold (all six layers) | 1,911 Pz (0.10 × Q5) |
 | Unravel after completion | 1,911 Pz (cold counter + 20% of remaining upkeep) |
@@ -184,8 +186,8 @@ Assessed against the [[Universal Legum of Metaphysic-Thaumological Utilization]]
 
 | Lex | Name | Application |
 |---|---|---|
-| [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-I]] | Lex Fontis | Mean draw over one 6 s cast is 32.9 Pz/s, far above the 1 μPz/s divine floor, so the working is classed as divine. |
-| [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-III]] | Lex Limitationis | Draw sits inside the 5th Tier quantum of 19,109 Pz (1.0% of it). |
+| [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-I]] | Lex Fontis | Mean draw over one 6 s cast is 62.9 Pz/s, far above the 1 μPz/s divine floor, so the working is classed as divine. |
+| [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-III]] | Lex Limitationis | Draw sits inside the 5th Tier quantum of 19,109 Pz (2.0% of it). |
 | [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-V]] | Lex Interactionis | Can be resisted by the target; a large gap in Divine Power or a direct counter-affinity removes that chance. |
 | [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-XV]] | Lex Reciprocitatis Moralis | Soul and death work returns consequence on the caster in proportion to use. |
 | [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-XVIII]] | Lex Curvae Magisterii | Mastery runs from access at 5th Tier up through upcasting; see [[Caster Capacity and Tiers]]. |
