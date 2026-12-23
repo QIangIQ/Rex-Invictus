@@ -4,11 +4,11 @@ tags:
   - rex-invictus/spell-registry
 aliases:
   - "Spell Registry (Parzival Thaumaturgy)"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-The **[[Spell Registry]]** is the catalogue of every documented working in [[Parzival Thaumaturgy]]: 319 source corpus spells, 107 from [[Science Spellbook Registry|The Science Spellbook]], 19 Rex Invictus originals and 144 Magus World workings ([[Warlock of the Magus World Series]]). Each working has its own profile note with an energy model, glyph, incantation, somatic kata, spectral signature, aspect vector, MINT and MCM profile and ULMTU compliance table.
+The **[[Spell Registry]]** is the catalogue of every documented working in [[Parzival Thaumaturgy]]: 319 source corpus spells, 107 from [[Science Spellbook Registry|The Science Spellbook]], 19 Rex Invictus originals, 144 Magus World workings ([[Warlock of the Magus World Series]]) and 7 workings reported in [[To Fly on Borrowed Wings]]. Each working has its own profile note with an energy model, glyph, incantation, somatic kata, spectral signature, aspect vector, MINT and MCM profile and ULMTU compliance table.
 
 ---
 
@@ -34,12 +34,12 @@ The **[[Spell Registry]]** is the catalogue of every documented working in [[Par
 
 | Tier | Workings | Quantum Q_T (Pz) | Median draw (Pz) |
 |---|---|---|---|
-| [[Tier 0 Workings\|Cantrip (Tier 0)]] | 50 | 129 | 2.4 |
-| [[Tier 1 Workings\|1st Tier]] | 96 | 350 | 9.1 |
+| [[Tier 0 Workings\|Cantrip (Tier 0)]] | 51 | 129 | 2.4 |
+| [[Tier 1 Workings\|1st Tier]] | 98 | 350 | 9.1 |
 | [[Tier 2 Workings\|2nd Tier]] | 97 | 951 | 27.9 |
-| [[Tier 3 Workings\|3rd Tier]] | 76 | 2,586 | 372 |
+| [[Tier 3 Workings\|3rd Tier]] | 77 | 2,586 | 333 |
 | [[Tier 4 Workings\|4th Tier]] | 68 | 7,030 | 269 |
-| [[Tier 5 Workings\|5th Tier]] | 65 | 19,109 | 935 |
+| [[Tier 5 Workings\|5th Tier]] | 68 | 19,109 | 767 |
 | [[Tier 6 Workings\|6th Tier]] | 40 | 51,945 | 13,039 |
 | [[Tier 7 Workings\|7th Tier]] | 26 | 141,200 | 17,771 |
 | [[Tier 8 Workings\|8th Tier]] | 21 | 383,822 | 57,417 |
@@ -48,28 +48,30 @@ The **[[Spell Registry]]** is the catalogue of every documented working in [[Par
 
 ## By school
 
+The school, grade and affinity counts below leave out the 144 Magus World workings, which are listed in [[Magus World Registry]].
+
 | School | Workings |
 |---|---|
-| [[Abjuration]] | 56 |
-| [[Conjuration]] | 73 |
-| [[Divination]] | 46 |
+| [[Abjuration]] | 57 |
+| [[Conjuration]] | 74 |
+| [[Divination]] | 48 |
 | [[Enchantment]] | 35 |
-| [[Evocation]] | 82 |
+| [[Evocation]] | 83 |
 | [[Illusion]] | 38 |
-| [[Necromancy (School)\|Necromancy]] | 25 |
-| [[Transmutation]] | 89 |
+| [[Necromancy (School)\|Necromancy]] | 26 |
+| [[Transmutation]] | 90 |
 | [[Pure]] | 1 |
 
 ## By grade and affinity
 
 | Grade | Count |
 |---|---|
-| Low (L) | 380 |
+| Low (L) | 387 |
 | Medium (M) | 51 |
 | High (H) | 12 |
 | Extreme (X) | 2 |
 
-Affinity tags: A 53, C 69, D 46, E 35, I 38, N 25, P 24, T 84, V 71.
+Affinity tags: A 54, C 69, D 48, E 35, I 38, N 26, P 25, T 85, V 72.
 
 ## Over-curve workings
 

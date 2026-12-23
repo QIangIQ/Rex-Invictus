@@ -2,11 +2,11 @@
 tags:
   - rex-invictus/magic-system
   - rex-invictus/spell-family
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Force Workings]]** is a element family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 14 workings. Workings that strike with raw magical force. κ = 0.40. Most are tagged Pure.
+**[[Force Workings]]** is a element family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 15 workings. Workings that strike with raw magical force. κ = 0.40. Most are tagged Pure.
 
 ---
 
@@ -52,6 +52,12 @@ updated: 2026-11-16
 | [[Dimension Door (4-P-L-DD)\|Dimension Door]] | [[Conjuration]] | 72.7 | L |
 | [[Planetary Rings (4-P-L-PR)\|Planetary Rings]] | [[Transmutation]] | 507 | L |
 | [[Tidal Force (4-P-L-TF)\|Tidal Force]] | [[Transmutation]] | 74.5 | L |
+
+## 5th Tier
+
+| Working | School | Draw (Pz) | Grade |
+|---|---|---|---|
+| [[Steel Wind Strike (5-P-L-SWS)\|Steel Wind Strike]] | [[Conjuration]] | 197 | L |
 
 ## 6th Tier
 

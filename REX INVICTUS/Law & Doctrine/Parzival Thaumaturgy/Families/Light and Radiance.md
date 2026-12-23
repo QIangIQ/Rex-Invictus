@@ -2,11 +2,11 @@
 tags:
   - rex-invictus/magic-system
   - rex-invictus/spell-family
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Light and Radiance]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 18 workings. Workings whose main output is light, flame-light or radiant energy: lights, flares, daylight, sunbursts and radiant strikes.
+**[[Light and Radiance]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 19 workings. Workings whose main output is light, flame-light or radiant energy: lights, flares, daylight, sunbursts and radiant strikes.
 
 ---
 
@@ -22,6 +22,7 @@ updated: 2026-11-16
 
 | Working | School | Draw (Pz) | Grade |
 |---|---|---|---|
+| [[Arcane Spark (0-V-L-ASN)\|Arcane Spark]] | [[Evocation]] | 1.3 | L |
 | [[Dancing Lights (0-V-L-DL)\|Dancing Lights]] | [[Evocation]] | 3.7 | L |
 | [[Light (0-V-L-LGH)\|Light]] | [[Evocation]] | 241 | L |
 | [[Magelight (0-V-L-MGL)\|Magelight]] | [[Evocation]] | 42.3 | L |

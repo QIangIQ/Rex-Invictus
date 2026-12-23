@@ -4,7 +4,7 @@ tags:
   - rex-invictus/spell-family
 aliases:
   - "Spell Classifiers"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
@@ -33,22 +33,22 @@ updated: 2026-11-16
 |---|---|
 | [[Area Destruction]] | 55 |
 | [[Concealment and Illusion]] | 33 |
-| [[Divination and Sensing]] | 71 |
+| [[Divination and Sensing]] | 73 |
 | [[Healing and Restoration]] | 23 |
-| [[Light and Radiance]] | 18 |
-| [[Linking and Triggers]] | 11 |
+| [[Light and Radiance]] | 19 |
+| [[Linking and Triggers]] | 12 |
 | [[Mind and Will]] | 42 |
 | [[Movement and Flight]] | 23 |
 | [[Necromantic and Soul Workings]] | 24 |
 | [[Negation and Counterspell]] | 31 |
-| [[Precision Strikes]] | 41 |
+| [[Precision Strikes]] | 43 |
 | [[Summoning and Conjured Creatures]] | 38 |
-| [[Teleportation and Planar Travel]] | 25 |
-| [[Terrain and Matter Shaping]] | 36 |
+| [[Teleportation and Planar Travel]] | 26 |
+| [[Terrain and Matter Shaping]] | 37 |
 | [[Transformation]] | 15 |
 | [[Utility Workings]] | 25 |
 | [[Walls and Barriers]] | 15 |
-| [[Wards and Shields]] | 31 |
+| [[Wards and Shields]] | 32 |
 
 ## By element
 
@@ -58,9 +58,9 @@ updated: 2026-11-16
 | [[Bludgeoning Workings]] | 8 |
 | [[Cold and Ice Workings]] | 9 |
 | [[Fire Workings]] | 27 |
-| [[Force Workings]] | 14 |
+| [[Force Workings]] | 15 |
 | [[Lightning Workings]] | 6 |
-| [[Necrotic Workings]] | 7 |
+| [[Necrotic Workings]] | 8 |
 | [[Piercing Workings]] | 5 |
 | [[Poison Workings]] | 3 |
 | [[Psychic Workings]] | 4 |

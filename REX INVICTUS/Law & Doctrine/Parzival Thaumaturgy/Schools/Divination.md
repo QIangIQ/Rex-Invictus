@@ -5,7 +5,7 @@ tags:
 aliases:
   - "School of Divination"
   - "Divination (School)"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
@@ -48,6 +48,7 @@ updated: 2026-11-16
 | 1 | [[Expectation Values (1-D-L-EV)\|Expectation Values]] | 4.5 | L |
 | 1 | [[Hunter's Mark (1-D-L-HSM)\|Hunter's Mark]] | 15.2 | L |
 | 1 | [[Identify (1-D-L-IDN)\|Identify]] | 7.1 | L |
+| 1 | [[Life Sense (1-D-L-LSF)\|Life Sense]] | 4.5 | L |
 | 1 | [[Magic Antenna (1-D-L-MAG)\|Magic Antenna]] | 7.0 | L |
 | 1 | [[Migration Patterns (1-D-L-MP)\|Migration Patterns]] | 4.5 | L |
 | 1 | [[Mycelium Network (1-D-M-MN)\|Mycelium Network]] | 272 | M |
@@ -65,6 +66,7 @@ updated: 2026-11-16
 | 2 | [[Radar (2-D-L-RDR)\|Radar]] | 10.5 | L |
 | 2 | [[See Invisibility (2-D-L-SIE)\|See Invisibility]] | 45.5 | L |
 | 3 | [[Clairvoyance (3-D-L-CLR)\|Clairvoyance]] | 143 | L |
+| 3 | [[Eagle Eye (3-D-L-EE)\|Eagle Eye]] | 333 | L |
 | 3 | [[Shannon's Coding Theorem (3-D-L-SSCT)\|Shannon's Coding Theorem]] | 170 | L |
 | 3 | [[Tongues (3-D-L-TNG)\|Tongues]] | 135 | L |
 | 4 | [[Arcane Eye (4-D-L-AE)\|Arcane Eye]] | 269 | L |

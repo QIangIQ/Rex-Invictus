@@ -5,7 +5,7 @@ tags:
 aliases:
   - "School of Abjuration"
   - "Abjuration (School)"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
@@ -41,6 +41,7 @@ updated: 2026-11-16
 | 1 | [[Arcane Ward (1-A-L-AW)\|Arcane Ward]] | 9.4 | L |
 | 1 | [[Faraday Cage (1-A-L-FCR)\|Faraday Cage]] | 8.4 | L |
 | 1 | [[Mage Armor (1-P-L-MA)\|Mage Armor]] | 16.0 | L |
+| 1 | [[Projected Ward (1-A-L-PWO)\|Projected Ward]] | 10.9 | L |
 | 1 | [[Protection from Evil and Good (1-A-L-PEG)\|Protection from Evil and Good]] | 15.8 | L |
 | 1 | [[Refraction (1-A-L-RFR)\|Refraction]] | 4.8 | L |
 | 1 | [[Sanctuary (1-A-L-SNC)\|Sanctuary]] | 22.9 | L |

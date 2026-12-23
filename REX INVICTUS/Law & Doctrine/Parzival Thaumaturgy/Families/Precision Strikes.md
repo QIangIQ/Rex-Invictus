@@ -2,11 +2,11 @@
 tags:
   - rex-invictus/magic-system
   - rex-invictus/spell-family
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Precision Strikes]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 41 workings. Workings that deliver injury to one or a few targets by ray, bolt, touch or projectile. Single-target delivery is cheap per point of injury, so most of their draw is pattern.
+**[[Precision Strikes]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 43 workings. Workings that deliver injury to one or a few targets by ray, bolt, touch or projectile. Single-target delivery is cheap per point of injury, so most of their draw is pattern.
 
 ---
 
@@ -81,6 +81,8 @@ updated: 2026-11-16
 | Working | School | Draw (Pz) | Grade |
 |---|---|---|---|
 | [[Dream (5-I-L-DRM)\|Dream]] | [[Illusion]] | 527 | L |
+| [[Negative Energy Flood (5-N-L-NEF)\|Negative Energy Flood]] | [[Necromancy (School)\|Necromancy]] | 198 | L |
+| [[Steel Wind Strike (5-P-L-SWS)\|Steel Wind Strike]] | [[Conjuration]] | 197 | L |
 
 ## 6th Tier
 

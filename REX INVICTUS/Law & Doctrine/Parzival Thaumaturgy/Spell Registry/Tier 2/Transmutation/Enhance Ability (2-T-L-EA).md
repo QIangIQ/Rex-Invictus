@@ -9,6 +9,7 @@ aliases:
   - "2nd Tier Spell: Enhance Ability"
   - "Enhance Ability"
   - "2-T-L-EA"
+  - "Cat's Grace"
 registry_id: 2-T-L-EA
 attribute_code: "2·Tra·None·None·Touch·Up to 1 hour"
 incantation: "Hielixsi"
@@ -19,7 +20,7 @@ grade: L
 pz_total: 31.3
 pz_quantum: 951.4
 t_e: -1.41
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 **Enhance Ability** (`2-T-L-EA`) is a 2nd Tier working of the [[Transmutation]] school in [[Parzival Thaumaturgy]]. Source corpus spell (mechanics reference: System Reference Document 5.1). Its modelled draw is **31.3 Pz** against a slot quantum of 951 Pz, which puts its energy-equivalent tier at T_E -1.41 and its handling grade at **Low**.
@@ -63,6 +64,15 @@ updated: 2026-11-16
 ### Mechanism
 
 A touch enhances one aspect of a creature, such as endurance, strength, agility or mental focus, for up to an hour.
+
+### To Fly on Borrowed Wings record
+
+| Field | Value |
+|---|---|
+| Reported name | Cat's Grace |
+| Reported circle | 2nd Circle |
+| Chapters | 41, 49 |
+| Use | [[To Fly on Borrowed Wings]] reports the dexterity option of this working under its own name, Cat's Grace. |
 
 ---
 

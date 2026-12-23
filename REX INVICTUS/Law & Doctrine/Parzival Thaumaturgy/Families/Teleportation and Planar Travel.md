@@ -2,11 +2,11 @@
 tags:
   - rex-invictus/magic-system
   - rex-invictus/spell-family
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Teleportation and Planar Travel]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 25 workings. Workings that move bodies through folds, planes or worlds. Priced by the translocation rule and Lex Nexus.
+**[[Teleportation and Planar Travel]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 26 workings. Workings that move bodies through folds, planes or worlds. Priced by the translocation rule and Lex Nexus.
 
 ---
 
@@ -47,6 +47,7 @@ updated: 2026-11-16
 | Working | School | Draw (Pz) | Grade |
 |---|---|---|---|
 | [[Hallow (5-V-L-HLL)\|Hallow]] | [[Evocation]] | 9,084 | L |
+| [[Steel Wind Strike (5-P-L-SWS)\|Steel Wind Strike]] | [[Conjuration]] | 197 | L |
 | [[Teleportation Circle (5-C-M-TC)\|Teleportation Circle]] | [[Conjuration]] | 13,134 | M |
 | [[Tree Stride (5-C-L-TSE)\|Tree Stride]] | [[Conjuration]] | 252 | L |
 

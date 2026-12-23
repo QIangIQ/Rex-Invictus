@@ -5,11 +5,11 @@ tags:
   - spell/tier-1
 aliases:
   - "1st Tier Workings"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Tier 1 Workings]]** lists the 96 registered workings of the 1st Tier in [[Parzival Thaumaturgy]]. A 1st Tier working is supplied by a slot quantum of **350 Pz** (0.53 MJ), per [[Mana-Parzival Conversion]].
+**[[Tier 1 Workings]]** lists the 98 registered workings of the 1st Tier in [[Parzival Thaumaturgy]]. A 1st Tier working is supplied by a slot quantum of **350 Pz** (0.53 MJ), per [[Mana-Parzival Conversion]].
 
 ---
 
@@ -84,6 +84,7 @@ updated: 2026-11-16
 | [[Kilonova (1-V-M-KLN)\|Kilonova]] | `1-V-M-KLN` | [[Evocation]] | 1,054 | 2.10 | M | *Suire-Seusin* | Science Spellbook |
 | [[Ladder Operation (1-E-L-LOD)\|Ladder Operation]] | `1-E-L-LOD` | [[Enchantment]] | 4.5 | -3.35 | L | *Solix* | Science Spellbook |
 | [[Level Two Lock (1-A-L-LTL)\|Level Two Lock]] | `1-A-L-LTL` | [[Abjuration]] | 27 | -1.56 | L | *Salixis* | Warlock of the Magus World |
+| [[Life Sense (1-D-L-LSF)\|Life Sense]] | `1-D-L-LSF` | [[Divination]] | 4.5 | -3.35 | L | *Si’-Seipor* | To Fly on Borrowed Wings |
 | [[Longstrider (1-T-L-LNG)\|Longstrider]] | `1-T-L-LNG` | [[Transmutation]] | 199 | 0.43 | L | *Sielixa* | SRD |
 | [[Mage Armor (1-P-L-MA)\|Mage Armor]] | `1-P-L-MA` | [[Abjuration]] | 16.0 | -2.09 | L | *Salixiy* | SRD |
 | [[Magic Antenna (1-D-L-MAG)\|Magic Antenna]] | `1-D-L-MAG` | [[Divination]] | 7.0 | -2.91 | L | *Si’-Sébalsi* | Science Spellbook |
@@ -95,6 +96,7 @@ updated: 2026-11-16
 | [[One Way Mirror (1-I-L-OWM)\|One Way Mirror]] | `1-I-L-OWM` | [[Illusion]] | 3.5 | -3.60 | L | *Sailixa* | Science Spellbook |
 | [[Osteonum (1-D-L-OST)\|Osteonum]] | `1-D-L-OST` | [[Divination]] | 4.5 | -3.35 | L | *Silix* | Science Spellbook |
 | [[Pascal's Revenge (1-I-L-PSR)\|Pascal's Revenge]] | `1-I-L-PSR` | [[Illusion]] | 5.0 | -3.25 | L | *Saiusinse* | Science Spellbook |
+| [[Projected Ward (1-A-L-PWO)\|Projected Ward]] | `1-A-L-PWO` | [[Abjuration]] | 10.9 | -2.47 | L | *Sausin* | To Fly on Borrowed Wings |
 | [[Protection from Evil and Good (1-A-L-PEG)\|Protection from Evil and Good]] | `1-A-L-PEG` | [[Abjuration]] | 15.8 | -2.10 | L | *Salixly* | SRD |
 | [[Purify Food and Drink (1-T-L-PFD)\|Purify Food and Drink]] | `1-T-L-PFD` | [[Transmutation]] | 11.0 | -2.46 | L | *Siespul* | SRD |
 | [[Reduce Relative Velocity (1-T-L-RRV)\|Reduce Relative Velocity]] | `1-T-L-RRV` | [[Transmutation]] | 9.7 | -2.58 | L | *Sieusini* | Science Spellbook |

@@ -2,11 +2,11 @@
 tags:
   - rex-invictus/magic-system
   - rex-invictus/spell-family
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Wards and Shields]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 31 workings. Workings that absorb, deflect or forbid harm: personal shields, armour fields, protective auras and warded spheres. In Parzival terms they are priced by absorption capacity at 0.20 Pz per point of injury held.
+**[[Wards and Shields]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 32 workings. Workings that absorb, deflect or forbid harm: personal shields, armour fields, protective auras and warded spheres. In Parzival terms they are priced by absorption capacity at 0.20 Pz per point of injury held.
 
 ---
 
@@ -32,6 +32,7 @@ updated: 2026-11-16
 | [[Bless (1-E-L-BLSS)\|Bless]] | [[Enchantment]] | 6.3 | L |
 | [[False Life (1-N-L-FL)\|False Life]] | [[Necromancy (School)\|Necromancy]] | 4.8 | L |
 | [[Mage Armor (1-P-L-MA)\|Mage Armor]] | [[Abjuration]] | 16.0 | L |
+| [[Projected Ward (1-A-L-PWO)\|Projected Ward]] | [[Abjuration]] | 10.9 | L |
 | [[Protection from Evil and Good (1-A-L-PEG)\|Protection from Evil and Good]] | [[Abjuration]] | 15.8 | L |
 | [[Sanctuary (1-A-L-SNC)\|Sanctuary]] | [[Abjuration]] | 22.9 | L |
 | [[Shield (1-P-L-SHL)\|Shield]] | [[Abjuration]] | 6.4 | L |

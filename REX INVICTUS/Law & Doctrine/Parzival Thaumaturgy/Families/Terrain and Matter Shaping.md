@@ -2,11 +2,11 @@
 tags:
   - rex-invictus/magic-system
   - rex-invictus/spell-family
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Terrain and Matter Shaping]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 36 workings. Workings that reshape ground, stone, water or weather, or that coat and alter surfaces: grease, webs, mud, quakes and floods.
+**[[Terrain and Matter Shaping]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 37 workings. Workings that reshape ground, stone, water or weather, or that coat and alter surfaces: grease, webs, mud, quakes and floods.
 
 ---
 
@@ -78,6 +78,7 @@ updated: 2026-11-16
 |---|---|---|---|
 | [[Creation (5-I-L-CRT)\|Creation]] | [[Illusion]] | 27,848 | L |
 | [[Passwall (5-T-L-PSS)\|Passwall]] | [[Transmutation]] | 17,861 | L |
+| [[Transmute Rock (5-T-L-TRA)\|Transmute Rock]] | [[Transmutation]] | 41,873 | L |
 | [[Wall of Stone (5-V-M-WS)\|Wall of Stone]] | [[Evocation]] | 111,039 | M |
 
 ## 6th Tier

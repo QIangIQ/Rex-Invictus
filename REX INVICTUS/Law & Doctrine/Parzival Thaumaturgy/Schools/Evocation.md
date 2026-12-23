@@ -5,7 +5,7 @@ tags:
 aliases:
   - "School of Evocation"
   - "Evocation (School)"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
@@ -35,6 +35,7 @@ updated: 2026-11-16
 
 | Tier | Working | Draw (Pz) | Grade |
 |---|---|---|---|
+| 0 | [[Arcane Spark (0-V-L-ASN)\|Arcane Spark]] | 1.3 | L |
 | 0 | [[Dancing Lights (0-V-L-DL)\|Dancing Lights]] | 3.7 | L |
 | 0 | [[Eldritch Blast (0-P-L-EB)\|Eldritch Blast]] | 2.4 | L |
 | 0 | [[Fire Bolt (0-V-L-FB)\|Fire Bolt]] | 3.2 | L |

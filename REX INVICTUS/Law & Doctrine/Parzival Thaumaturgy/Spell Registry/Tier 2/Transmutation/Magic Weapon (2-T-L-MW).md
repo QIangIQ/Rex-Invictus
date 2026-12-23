@@ -9,6 +9,7 @@ aliases:
   - "2nd Tier Spell: Magic Weapon"
   - "Magic Weapon"
   - "2-T-L-MW"
+  - "Enchant Weapon"
 registry_id: 2-T-L-MW
 attribute_code: "2·Tra·None·None·Touch·Up to 1 hour"
 incantation: "Hielixsi"
@@ -19,7 +20,7 @@ grade: L
 pz_total: 13.3
 pz_quantum: 951.4
 t_e: -2.27
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 **Magic Weapon** (`2-T-L-MW`) is a 2nd Tier working of the [[Transmutation]] school in [[Parzival Thaumaturgy]]. Source corpus spell (mechanics reference: System Reference Document 5.1). Its modelled draw is **13.3 Pz** against a slot quantum of 951 Pz, which puts its energy-equivalent tier at T_E -2.27 and its handling grade at **Low**.
@@ -63,6 +64,15 @@ updated: 2026-11-16
 ### Mechanism
 
 The field charges an ordinary weapon so it strikes truer and harder, and it counts as enchanted against beings that resist mundane arms.
+
+### To Fly on Borrowed Wings record
+
+| Field | Value |
+|---|---|
+| Reported name | Enchant Weapon |
+| Reported circle | 2nd Circle |
+| Chapters | 26 |
+| Use | [[To Fly on Borrowed Wings]] reports this working as Enchant Weapon when it unlocks at caster level 4. |
 
 ---
 

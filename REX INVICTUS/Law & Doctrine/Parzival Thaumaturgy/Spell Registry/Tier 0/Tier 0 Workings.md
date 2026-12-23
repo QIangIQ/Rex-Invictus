@@ -5,11 +5,11 @@ tags:
   - spell/tier-0
 aliases:
   - "Cantrip (Tier 0) Workings"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Tier 0 Workings]]** lists the 50 registered workings of the Cantrip (Tier 0) in [[Parzival Thaumaturgy]]. A Cantrip (Tier 0) working is supplied by a slot quantum of **129 Pz** (0.19 MJ), per [[Mana-Parzival Conversion]].
+**[[Tier 0 Workings]]** lists the 51 registered workings of the Cantrip (Tier 0) in [[Parzival Thaumaturgy]]. A Cantrip (Tier 0) working is supplied by a slot quantum of **129 Pz** (0.19 MJ), per [[Mana-Parzival Conversion]].
 
 ---
 
@@ -27,6 +27,7 @@ updated: 2026-11-16
 | [[Aquire Funding (0-C-L-AFU)\|Aquire Funding]] | `0-C-L-AFU` | [[Conjuration]] | 15.8 | -2.10 | L | *Cepor* | Science Spellbook |
 | [[Arcane Die (0-C-L-ADC)\|Arcane Die]] | `0-C-L-ADC` | [[Conjuration]] | 2.3 | -4.02 | L | *Cepor* | Science Spellbook |
 | [[Arcane Gravitational Lens (0-D-L-AGL)\|Arcane Gravitational Lens]] | `0-D-L-AGL` | [[Divination]] | 1.6 | -4.37 | L | *Cibalse* | Science Spellbook |
+| [[Arcane Spark (0-V-L-ASN)\|Arcane Spark]] | `0-V-L-ASN` | [[Evocation]] | 1.3 | -4.57 | L | *Culix* | To Fly on Borrowed Wings |
 | [[Chill Touch (0-N-L-CT)\|Chill Touch]] | `0-N-L-CT` | [[Necromancy (School)\|Necromancy]] | 1.8 | -4.29 | L | *Courho-’muli* | SRD |
 | [[Dancing Lights (0-V-L-DL)\|Dancing Lights]] | `0-V-L-DL` | [[Evocation]] | 3.7 | -3.56 | L | *Cumulse* | SRD |
 | [[Detect Poison (0-D-L-DPT)\|Detect Poison]] | `0-D-L-DPT` | [[Divination]] | 2.3 | -4.03 | L | *Ciusin* | Warlock of the Magus World |

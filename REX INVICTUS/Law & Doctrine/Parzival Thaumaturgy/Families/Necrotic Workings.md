@@ -2,11 +2,11 @@
 tags:
   - rex-invictus/magic-system
   - rex-invictus/spell-family
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Necrotic Workings]]** is a element family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 7 workings. Workings that deal necrotic injury by draining life force. κ = 0.20.
+**[[Necrotic Workings]]** is a element family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 8 workings. Workings that deal necrotic injury by draining life force. κ = 0.20.
 
 ---
 
@@ -41,6 +41,12 @@ updated: 2026-11-16
 | Working | School | Draw (Pz) | Grade |
 |---|---|---|---|
 | [[Blight (4-N-L-BLG)\|Blight]] | [[Necromancy (School)\|Necromancy]] | 77.5 | L |
+
+## 5th Tier
+
+| Working | School | Draw (Pz) | Grade |
+|---|---|---|---|
+| [[Negative Energy Flood (5-N-L-NEF)\|Negative Energy Flood]] | [[Necromancy (School)\|Necromancy]] | 198 | L |
 
 ## 6th Tier
 

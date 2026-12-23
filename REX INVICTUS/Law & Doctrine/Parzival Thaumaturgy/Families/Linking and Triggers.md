@@ -2,11 +2,11 @@
 tags:
   - rex-invictus/magic-system
   - rex-invictus/spell-family
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Linking and Triggers]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 11 workings. Workings that connect, store or release other workings: field threads, fuzes, contingencies and glyphs. They are the wiring of every combination in [[Combat Combination Analysis]].
+**[[Linking and Triggers]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 12 workings. Workings that connect, store or release other workings: field threads, fuzes, contingencies and glyphs. They are the wiring of every combination in [[Combat Combination Analysis]].
 
 ---
 
@@ -22,6 +22,7 @@ updated: 2026-11-16
 
 | Working | School | Draw (Pz) | Grade |
 |---|---|---|---|
+| [[Arcane Spark (0-V-L-ASN)\|Arcane Spark]] | [[Evocation]] | 1.3 | L |
 | [[Tripwire (0-A-L-TRP)\|Tripwire]] | [[Abjuration]] | 4.7 | L |
 
 ## 1st Tier

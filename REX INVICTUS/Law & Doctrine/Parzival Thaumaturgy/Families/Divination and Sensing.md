@@ -2,11 +2,11 @@
 tags:
   - rex-invictus/magic-system
   - rex-invictus/spell-family
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Divination and Sensing]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 71 workings. Workings that gather information: detection, scrying, remote senses, true sight and communion with powers.
+**[[Divination and Sensing]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 73 workings. Workings that gather information: detection, scrying, remote senses, true sight and communion with powers.
 
 ---
 
@@ -49,6 +49,7 @@ updated: 2026-11-16
 | [[Hunter's Mark (1-D-L-HSM)\|Hunter's Mark]] | [[Divination]] | 15.2 | L |
 | [[Identify (1-D-L-IDN)\|Identify]] | [[Divination]] | 7.1 | L |
 | [[Illusory Script (1-I-L-IS)\|Illusory Script]] | [[Illusion]] | 8.0 | L |
+| [[Life Sense (1-D-L-LSF)\|Life Sense]] | [[Divination]] | 4.5 | L |
 | [[Magic Antenna (1-D-L-MAG)\|Magic Antenna]] | [[Divination]] | 7.0 | L |
 | [[Magic Link (1-P-L-MLK)\|Magic Link]] | [[Pure]] | 8.1 | L |
 | [[Migration Patterns (1-D-L-MP)\|Migration Patterns]] | [[Divination]] | 4.5 | L |
@@ -82,6 +83,7 @@ updated: 2026-11-16
 |---|---|---|---|
 | [[Arcane Singularity (3-C-L-ASA)\|Arcane Singularity]] | [[Conjuration]] | 686 | L |
 | [[Clairvoyance (3-D-L-CLR)\|Clairvoyance]] | [[Divination]] | 143 | L |
+| [[Eagle Eye (3-D-L-EE)\|Eagle Eye]] | [[Divination]] | 333 | L |
 | [[Nondetection (3-A-L-NND)\|Nondetection]] | [[Abjuration]] | 183 | L |
 | [[Sending (3-V-L-SND)\|Sending]] | [[Evocation]] | 627 | L |
 | [[Shannon's Coding Theorem (3-D-L-SSCT)\|Shannon's Coding Theorem]] | [[Divination]] | 170 | L |

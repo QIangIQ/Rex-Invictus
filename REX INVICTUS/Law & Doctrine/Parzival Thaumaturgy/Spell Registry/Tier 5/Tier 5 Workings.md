@@ -5,11 +5,11 @@ tags:
   - spell/tier-5
 aliases:
   - "5th Tier Workings"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Tier 5 Workings]]** lists the 65 registered workings of the 5th Tier in [[Parzival Thaumaturgy]]. A 5th Tier working is supplied by a slot quantum of **19,109 Pz** (28.66 MJ), per [[Mana-Parzival Conversion]].
+**[[Tier 5 Workings]]** lists the 68 registered workings of the 5th Tier in [[Parzival Thaumaturgy]]. A 5th Tier working is supplied by a slot quantum of **19,109 Pz** (28.66 MJ), per [[Mana-Parzival Conversion]].
 
 ---
 
@@ -65,6 +65,7 @@ updated: 2026-11-16
 | [[Mass Cure Wounds (5-C-L-MCW)\|Mass Cure Wounds]] | `5-C-L-MCW` | [[Conjuration]] | 221 | 0.54 | L | *Te’-Sorwyn* | SRD |
 | [[Mislead (5-I-L-MSL)\|Mislead]] | `5-I-L-MSL` | [[Illusion]] | 646 | 1.61 | L | *Taiporsi* | SRD |
 | [[Modify Memory (5-E-L-MMD)\|Modify Memory]] | `5-E-L-MMD` | [[Enchantment]] | 479 | 1.31 | L | *Tousinse* | SRD |
+| [[Negative Energy Flood (5-N-L-NEF)\|Negative Energy Flood]] | `5-N-L-NEF` | [[Necromancy (School)\|Necromancy]] | 198 | 0.43 | L | *Tourho-’wyn* | To Fly on Borrowed Wings |
 | [[Outflows (5-A-L-OTF)\|Outflows]] | `5-A-L-OTF` | [[Abjuration]] | 1,993 | 2.74 | L | *Taire-Nuporse* | Science Spellbook |
 | [[Passwall (5-T-L-PSS)\|Passwall]] | `5-T-L-PSS` | [[Transmutation]] | 17,861 | 4.93 | L | *Tieusina* | SRD |
 | [[Pauli Exclusion Principle (5-A-L-PEP)\|Pauli Exclusion Principle]] | `5-A-L-PEP` | [[Abjuration]] | 265 | 0.72 | L | *Ta’-Séporly* | Science Spellbook |
@@ -78,11 +79,13 @@ updated: 2026-11-16
 | [[Soul Armour (5-A-L-SAU)\|Soul Armour]] | `5-A-L-SAU` | [[Abjuration]] | 1,090 | 2.14 | L | *Taporly* | Warlock of the Magus World |
 | [[Soul Guard (5-A-L-SGU)\|Soul Guard]] | `5-A-L-SGU` | [[Abjuration]] | 657 | 1.63 | L | *Taporsi* | Warlock of the Magus World |
 | [[Soul Web (5-T-L-SWU)\|Soul Web]] | `5-T-L-SWU` | [[Transmutation]] | 243 | 0.63 | L | *Tieusinly* | Warlock of the Magus World |
+| [[Steel Wind Strike (5-P-L-SWS)\|Steel Wind Strike]] | `5-P-L-SWS` | [[Conjuration]] | 197 | 0.42 | L | *Teton-’usin* | To Fly on Borrowed Wings |
 | [[Supersonic Omnidirectional Jet (5-C-M-SOJ)\|Supersonic Omnidirectional Jet]] | `5-C-M-SOJ` | [[Conjuration]] | 91,697 | 6.57 | M | *Tedeg-Sorwyn* | Science Spellbook |
 | [[Telekinesis (5-P-L-TLK)\|Telekinesis]] | `5-P-L-TLK` | [[Transmutation]] | 2,987 | 3.14 | L | *Tie’-Sorwynly* | SRD |
 | [[Telepathic Bond (5-D-L-TB)\|Telepathic Bond]] | `5-D-L-TB` | [[Divination]] | 3,991 | 3.43 | L | *Tiusina* | SRD |
 | [[Teleportation Circle (5-C-M-TC)\|Teleportation Circle]] | `5-C-M-TC` | [[Conjuration]] | 13,134 | 4.63 | M | *Te’-Sespuli* | SRD |
 | [[Time Dilation (5-I-L-TD)\|Time Dilation]] | `5-I-L-TD` | [[Illusion]] | 601 | 1.54 | L | *Taiusinsi* | Science Spellbook |
+| [[Transmute Rock (5-T-L-TRA)\|Transmute Rock]] | `5-T-L-TRA` | [[Transmutation]] | 41,873 | 5.78 | L | *Tie’-Boemulis* | To Fly on Borrowed Wings |
 | [[Tree Stride (5-C-L-TSE)\|Tree Stride]] | `5-C-L-TSE` | [[Conjuration]] | 252 | 0.67 | L | *Teporse* | SRD |
 | [[Void Devourer (5-P-L-VDI)\|Void Devourer]] | `5-P-L-VDI` | [[Conjuration]] | 26,191 | 5.32 | L | *Teton-Sorpor* | Warlock of the Magus World |
 | [[Voltaic Arc (5-V-L-VA)\|Voltaic Arc]] | `5-V-L-VA` | [[Evocation]] | 12,070 | 4.54 | L | *Tunin-Lewynse* | Science Spellbook |

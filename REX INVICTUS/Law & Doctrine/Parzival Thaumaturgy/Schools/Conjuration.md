@@ -5,7 +5,7 @@ tags:
 aliases:
   - "School of Conjuration"
   - "Conjuration (School)"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
@@ -84,6 +84,7 @@ updated: 2026-11-16
 | 5 | [[Insect Plague (5-C-L-IP)\|Insect Plague]] | 21,769 | L |
 | 5 | [[Magic Polarising Filter (Simplified) (5-C-L-MPFS)\|Magic Polarising Filter (Simplified)]] | 254 | L |
 | 5 | [[Mass Cure Wounds (5-C-L-MCW)\|Mass Cure Wounds]] | 221 | L |
+| 5 | [[Steel Wind Strike (5-P-L-SWS)\|Steel Wind Strike]] | 197 | L |
 | 5 | [[Supersonic Omnidirectional Jet (5-C-M-SOJ)\|Supersonic Omnidirectional Jet]] | 91,697 | M |
 | 5 | [[Teleportation Circle (5-C-M-TC)\|Teleportation Circle]] | 13,134 | M |
 | 5 | [[Tree Stride (5-C-L-TSE)\|Tree Stride]] | 252 | L |

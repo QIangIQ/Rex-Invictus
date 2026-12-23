@@ -7,7 +7,7 @@ aliases:
   - Parzival Magic System
   - Thaumaturgy (Parzival)
   - Theory of Magic (Rex Invictus)
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 **[[Parzival Thaumaturgy]]** is the Rex Invictus science of magic measured in [[Parzival|Parzivals]]. It treats every working as a pattern held on the thaumic field: a set of six attributes that can be written as a glyph, spoken as an incantation, traced as a kata, seen as a spectrum and broken into aspects, and whose cost in Pz follows from what it physically does. It ports the University of Theoretical Magic corpus ([[Source Texts (Theoretical Magic Corpus)]]) and the standard workings into the setting's units and laws, under the [[Universal Legum of Metaphysic-Thaumological Utilization]].
@@ -83,7 +83,7 @@ See [[Mana-Parzival Conversion]] for the derivation.
 
 ### Registry and browsing
 
-- [[Spell Registry]]: all 589 workings, with tier pages ([[Tier 0 Workings]] to [[Tier 10 Workings]]).
+- [[Spell Registry]]: all 596 workings, with tier pages ([[Tier 0 Workings]] to [[Tier 10 Workings]]).
 - [[Spell Families]]: browse by function (for example [[Wards and Shields]]) or by element (for example [[Fire Workings]] and [[Cold and Ice Workings]]).
 - [[Magus World Registry]]: Magus World potions, techniques, bloodlines, formations and artifacts. Source hub: [[Warlock of the Magus World Series]].
 - Schools: [[Abjuration]] · [[Conjuration]] · [[Divination]] · [[Enchantment]] · [[Evocation]] · [[Illusion]] · [[Necromancy (School)|Necromancy]] · [[Transmutation]] · [[Pure]] · [[Composite]].

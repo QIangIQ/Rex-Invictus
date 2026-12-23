@@ -4,7 +4,7 @@ tags:
   - rex-invictus/magic-school
 aliases:
   - "School of Necromancy"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
@@ -48,6 +48,7 @@ updated: 2026-11-16
 | 3 | [[Vampiric Touch (3-N-L-VT)\|Vampiric Touch]] | 58.6 | L |
 | 4 | [[Blight (4-N-L-BLG)\|Blight]] | 77.5 | L |
 | 5 | [[Contagion (5-N-L-CNTT)\|Contagion]] | 240 | L |
+| 5 | [[Negative Energy Flood (5-N-L-NEF)\|Negative Energy Flood]] | 198 | L |
 | 5 | [[Raise Dead (5-N-M-RD)\|Raise Dead]] | 20,342 | M |
 | 6 | [[Circle of Death (6-N-L-CD)\|Circle of Death]] | 34,272 | L |
 | 6 | [[Create Undead (6-N-L-CU)\|Create Undead]] | 16,399 | L |

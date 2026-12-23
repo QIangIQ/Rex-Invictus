@@ -5,7 +5,7 @@ tags:
 aliases:
   - "School of Transmutation"
   - "Transmutation (School)"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
@@ -107,6 +107,7 @@ updated: 2026-11-16
 | 5 | [[Passwall (5-T-L-PSS)\|Passwall]] | 17,861 | L |
 | 5 | [[Reincarnate (5-T-M-RNC)\|Reincarnate]] | 21,134 | M |
 | 5 | [[Telekinesis (5-P-L-TLK)\|Telekinesis]] | 2,987 | L |
+| 5 | [[Transmute Rock (5-T-L-TRA)\|Transmute Rock]] | 41,873 | L |
 | 6 | [[Create Chimera (6-T-L-CCE)\|Create Chimera]] | 13,039 | L |
 | 6 | [[Disintegrate (6-P-L-DSN)\|Disintegrate]] | 19,734 | L |
 | 6 | [[Flesh to Stone (6-T-L-FSE)\|Flesh to Stone]] | 1,019 | L |
