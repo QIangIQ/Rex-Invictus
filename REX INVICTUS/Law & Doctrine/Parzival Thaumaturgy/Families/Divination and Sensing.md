@@ -83,7 +83,7 @@ updated: 2026-12-23
 |---|---|---|---|
 | [[Arcane Singularity (3-C-L-ASA)\|Arcane Singularity]] | [[Conjuration]] | 686 | L |
 | [[Clairvoyance (3-D-L-CLR)\|Clairvoyance]] | [[Divination]] | 143 | L |
-| [[Eagle Eye (3-D-L-EE)\|Eagle Eye]] | [[Divination]] | 333 | L |
+| [[Eagle Eye (3-D-L-EE)\|Eagle Eye]] | [[Divination]] | 93.3 | L |
 | [[Nondetection (3-A-L-NND)\|Nondetection]] | [[Abjuration]] | 183 | L |
 | [[Sending (3-V-L-SND)\|Sending]] | [[Evocation]] | 627 | L |
 | [[Shannon's Coding Theorem (3-D-L-SSCT)\|Shannon's Coding Theorem]] | [[Divination]] | 170 | L |

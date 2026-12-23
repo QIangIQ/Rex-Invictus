@@ -35,8 +35,10 @@ updated: 2026-12-23
 
 | Tier | Working | Draw (Pz) | Grade |
 |---|---|---|---|
+| 0 | [[Blade Ward (0-A-L-BW)\|Blade Ward]] | 2.8 | L |
 | 0 | [[Resistance (0-A-L-RSS)\|Resistance]] | 2.1 | L |
 | 0 | [[Tripwire (0-A-L-TRP)\|Tripwire]] | 4.7 | L |
+| 1 | [[Absorb Elements (1-A-L-AES)\|Absorb Elements]] | 7.4 | L |
 | 1 | [[Alarm (1-A-L-ALR)\|Alarm]] | 32.6 | L |
 | 1 | [[Arcane Ward (1-A-L-AW)\|Arcane Ward]] | 9.4 | L |
 | 1 | [[Faraday Cage (1-A-L-FCR)\|Faraday Cage]] | 8.4 | L |
@@ -53,6 +55,7 @@ updated: 2026-12-23
 | 2 | [[Lesser Restoration (2-A-L-LR)\|Lesser Restoration]] | 12.5 | L |
 | 2 | [[Moderator (2-A-L-MDR)\|Moderator]] | 14.9 | L |
 | 2 | [[Pass Without Trace (2-A-L-PWT)\|Pass Without Trace]] | 49.4 | L |
+| 2 | [[Protection from Arrows (2-A-L-PAT)\|Protection from Arrows]] | 15.5 | L |
 | 2 | [[Protection from Poison (2-A-L-PP)\|Protection from Poison]] | 31.2 | L |
 | 2 | [[Warding Bond (2-A-L-WB)\|Warding Bond]] | 44.7 | L |
 | 3 | [[Arcane Redirection (3-A-L-AR)\|Arcane Redirection]] | 686 | L |

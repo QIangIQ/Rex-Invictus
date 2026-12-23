@@ -79,6 +79,7 @@ The field releases the bonds between grains and lets ground water into the gaps.
 | Reported circle | 5th Circle |
 | Chapters | 5, 12 |
 | Use | Cast by [[Ainsley (Avalonic High Mentor)\|High Mentor Ainsley]] on the Teutonic Knights at Seville and by an unnamed mage on the trench outside Madrid. [[Stoyan Marinov]] also knows it. |
+| Rules reference | D&D 5e, Xanathar's Guide to Everything: 5th-level transmutation, 120 feet, 40-foot cube, V S M, until dispelled. |
 
 ---
 

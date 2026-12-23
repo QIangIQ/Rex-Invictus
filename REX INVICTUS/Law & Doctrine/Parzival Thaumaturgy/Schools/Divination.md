@@ -66,7 +66,7 @@ updated: 2026-12-23
 | 2 | [[Radar (2-D-L-RDR)\|Radar]] | 10.5 | L |
 | 2 | [[See Invisibility (2-D-L-SIE)\|See Invisibility]] | 45.5 | L |
 | 3 | [[Clairvoyance (3-D-L-CLR)\|Clairvoyance]] | 143 | L |
-| 3 | [[Eagle Eye (3-D-L-EE)\|Eagle Eye]] | 333 | L |
+| 3 | [[Eagle Eye (3-D-L-EE)\|Eagle Eye]] | 93.3 | L |
 | 3 | [[Shannon's Coding Theorem (3-D-L-SSCT)\|Shannon's Coding Theorem]] | 170 | L |
 | 3 | [[Tongues (3-D-L-TNG)\|Tongues]] | 135 | L |
 | 4 | [[Arcane Eye (4-D-L-AE)\|Arcane Eye]] | 269 | L |

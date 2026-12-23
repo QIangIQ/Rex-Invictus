@@ -76,6 +76,7 @@ A single outward pulse is reflected by living tissue and read on its return. Sto
 | Reported circle | 1st Circle |
 | Chapters | 3, 7, 38, 49 |
 | Use | Cast by Avalonic Order apprentices at Seville and later by [[Gabriel Jagdfeld]]. |
+| Rules reference | No D&D spell of this name found. The nearest is Detect Life, a 2nd-level divination in AD&D. The First Circle stated in the story stands. |
 
 ---
 

@@ -16,13 +16,13 @@ tier: 3
 school: Divination
 affinity: D
 grade: L
-pz_total: 333.3
+pz_total: 93.3
 pz_quantum: 2586.2
-t_e: 0.95
+t_e: -0.32
 updated: 2026-12-23
 ---
 
-**Eagle Eye** (`3-D-L-EE`) is a 3rd Tier working of the [[Divination]] school in [[Parzival Thaumaturgy]]. Working reported in [[To Fly on Borrowed Wings]]. Its modelled draw is **333 Pz** against a slot quantum of 2,586 Pz, which puts its energy-equivalent tier at T_E 0.95 and its handling grade at **Low**.
+**Eagle Eye** (`3-D-L-EE`) is a 3rd Tier working of the [[Divination]] school in [[Parzival Thaumaturgy]]. Working reported in [[To Fly on Borrowed Wings]]. Its modelled draw is **93.3 Pz** against a slot quantum of 2,586 Pz, which puts its energy-equivalent tier at T_E -0.32 and its handling grade at **Low**.
 
 ---
 
@@ -76,6 +76,7 @@ The field gathers light along the line of sight over an aperture far wider than 
 | Reported circle | 3rd Circle |
 | Chapters | 3, 30, 32 |
 | Use | Considered by [[Ainsley (Avalonic High Mentor)\|High Mentor Ainsley]], used by Professor Max Planck at the Jormungandr test and by [[Ewan (Avalonic mage)\|Ewan]]. |
+| Rules reference | Pathfinder, Advanced Player's Guide: a 2nd-level druid and ranger divination that places a sensor above the caster. The Third Circle stated in the story stands. |
 
 ---
 
@@ -86,23 +87,23 @@ Computed under [[Parzival Energy Budget]] at ideal efficiency (η = 1). Constant
 | Term | Formula | Pz |
 |---|---|---|
 | instant information | `fixed` | 1.0 |
-| [upkeep] remote view at 5 km, 600 s | `0.001*(5000/10)*600` | 300 |
+| [upkeep] remote view at 5 km, 600 s | `0.1 Pz/s*600  [C2]` | 60.0 |
 | Pattern cost | `0.01 × Q3 × (1 + 0.25)` | 32.3 |
 
 | Quantity | Value |
 |---|---|
 | Effect energy | 1.0 Pz |
-| Upkeep energy | 300 Pz (0.5 Pz/s) |
-| **Total draw** | **333 Pz** (500.0 kJ) |
+| Upkeep energy | 60.0 Pz (0.1 Pz/s) |
+| **Total draw** | **93.3 Pz** (140.0 kJ) |
 | Slot quantum Q3 | 2,586 Pz |
-| Field gain (draw / quantum) | 0.129 |
-| Energy-equivalent tier T_E | 0.95 |
+| Field gain (draw / quantum) | 0.0361 |
+| Energy-equivalent tier T_E | -0.32 |
 | Handling points | 0.25 |
 | Grade score | -0.75 → L |
 
 **Handling flags:** concentration.
 
-**Assumptions:** Neither range nor duration is stated in the text. 5 km and 10 minutes are registry estimates from its use for gunnery observation.
+**Assumptions:** Neither range nor duration is stated in the text. 5 km and 10 minutes are registry estimates from its use for gunnery observation. Beyond 1 km the view is charged at the flat rate of rule C2.
 
 ---
 
@@ -155,7 +156,7 @@ Line positions follow the rule recovered from the published plates in [[Arcane S
 | Duration | Up to 10 minutes | 0.789 | 0.887 | `#1e00ff` (463 nm eq.) | source grid |
 | Range | Self | 0.706 | 0.921 | `#0058ff` (488 nm eq.) | source grid |
 
-Relative luminosity scales with initial energy: log10(E) = 2.52. Stationary castings show only the rest lines; a travelling working shifts them by v/c and brightens with speed.
+Relative luminosity scales with initial energy: log10(E) = 1.97. Stationary castings show only the rest lines; a travelling working shifts them by v/c and brightens with speed.
 
 ### MINT and MCM profile
 
@@ -164,10 +165,10 @@ Under [[Magical Countermeasures and Magical Intelligence (MCM-MINT)]] a field [[
 | Quantity | Value |
 |---|---|
 | Threat trigram (k1·k2·k3) | `3·D·None` |
-| Standard spectrometer detection range | 1.83 km (r = 1 km × √(E/100 Pz)) |
+| Standard spectrometer detection range | 0.97 km (r = 1 km × √(E/100 Pz)) |
 | Counter with pre-loaded trigram | 129 Pz (0.05 × Q3) |
 | Counter drawn cold (all six layers) | 259 Pz (0.10 × Q3) |
-| Unravel after completion | 319 Pz (cold counter + 20% of remaining upkeep) |
+| Unravel after completion | 271 Pz (cold counter + 20% of remaining upkeep) |
 
 ### Aspect vector
 
@@ -181,8 +182,8 @@ Assessed against the [[Universal Legum of Metaphysic-Thaumological Utilization]]
 
 | Lex | Name | Application |
 |---|---|---|
-| [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-I]] | Lex Fontis | Mean draw over one 6 s cast is 55.6 Pz/s, far above the 1 μPz/s divine floor, so the working is classed as divine. |
-| [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-III]] | Lex Limitationis | Draw sits inside the 3rd Tier quantum of 2,586 Pz (12.9% of it). |
+| [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-I]] | Lex Fontis | Mean draw over one 6 s cast is 15.6 Pz/s, far above the 1 μPz/s divine floor, so the working is classed as divine. |
+| [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-III]] | Lex Limitationis | Draw sits inside the 3rd Tier quantum of 2,586 Pz (3.6% of it). |
 | [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-IV]] | Lex Persistens Ontologica | Held by the caster's attention; the effect ceases without that support. |
 | [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-XVIII]] | Lex Curvae Magisterii | Mastery runs from access at 3rd Tier up through upcasting; see [[Caster Capacity and Tiers]]. |
 | [[Universal Legum of Metaphysic-Thaumological Utilization\|ULMTU-XIX]] | Lex Specialisationis Thematicae | Specialised under the Divination school with aspect lean Beyond, Light, 2x Extraspection. |

@@ -6,7 +6,7 @@ updated: 2026-12-23
 ---
 
 
-**[[Wards and Shields]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 32 workings. Workings that absorb, deflect or forbid harm: personal shields, armour fields, protective auras and warded spheres. In Parzival terms they are priced by absorption capacity at 0.20 Pz per point of injury held.
+**[[Wards and Shields]]** is a function family of the [[Spell Registry]] in [[Parzival Thaumaturgy]], with 35 workings. Workings that absorb, deflect or forbid harm: personal shields, armour fields, protective auras and warded spheres. In Parzival terms they are priced by absorption capacity at 0.20 Pz per point of injury held.
 
 ---
 
@@ -22,12 +22,14 @@ updated: 2026-12-23
 
 | Working | School | Draw (Pz) | Grade |
 |---|---|---|---|
+| [[Blade Ward (0-A-L-BW)\|Blade Ward]] | [[Abjuration]] | 2.8 | L |
 | [[Resistance (0-A-L-RSS)\|Resistance]] | [[Abjuration]] | 2.1 | L |
 
 ## 1st Tier
 
 | Working | School | Draw (Pz) | Grade |
 |---|---|---|---|
+| [[Absorb Elements (1-A-L-AES)\|Absorb Elements]] | [[Abjuration]] | 7.4 | L |
 | [[Arcane Ward (1-A-L-AW)\|Arcane Ward]] | [[Abjuration]] | 9.4 | L |
 | [[Bless (1-E-L-BLSS)\|Bless]] | [[Enchantment]] | 6.3 | L |
 | [[False Life (1-N-L-FL)\|False Life]] | [[Necromancy (School)\|Necromancy]] | 4.8 | L |
@@ -46,6 +48,7 @@ updated: 2026-12-23
 | [[Barkskin (2-T-L-BRK)\|Barkskin]] | [[Transmutation]] | 27.9 | L |
 | [[Enhance Ability (2-T-L-EA)\|Enhance Ability]] | [[Transmutation]] | 31.3 | L |
 | [[Leadskin (2-A-L-LDS)\|Leadskin]] | [[Abjuration]] | 13.0 | L |
+| [[Protection from Arrows (2-A-L-PAT)\|Protection from Arrows]] | [[Abjuration]] | 15.5 | L |
 | [[Protection from Poison (2-A-L-PP)\|Protection from Poison]] | [[Abjuration]] | 31.2 | L |
 | [[Warding Bond (2-A-L-WB)\|Warding Bond]] | [[Abjuration]] | 44.7 | L |
 

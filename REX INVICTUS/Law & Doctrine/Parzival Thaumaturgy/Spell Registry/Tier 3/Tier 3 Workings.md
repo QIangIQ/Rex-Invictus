@@ -38,7 +38,7 @@ updated: 2026-12-23
 | [[Create Food and Water (3-C-L-CFW)\|Create Food and Water]] | `3-C-L-CFW` | [[Conjuration]] | 1,037 | 2.09 | L | *Leusin* | SRD |
 | [[Daylight (3-V-L-DYL)\|Daylight]] | `3-V-L-DYL` | [[Evocation]] | 5,426 | 3.74 | L | *Lu’-Siwyna* | SRD |
 | [[Dispel Magic (3-A-L-DM)\|Dispel Magic]] | `3-A-L-DM` | [[Abjuration]] | 52.7 | -0.89 | L | *Lamul* | SRD |
-| [[Eagle Eye (3-D-L-EE)\|Eagle Eye]] | `3-D-L-EE` | [[Divination]] | 333 | 0.95 | L | *Liporly* | To Fly on Borrowed Wings |
+| [[Eagle Eye (3-D-L-EE)\|Eagle Eye]] | `3-D-L-EE` | [[Divination]] | 93.3 | -0.32 | L | *Liporly* | To Fly on Borrowed Wings |
 | [[Entangle Spell Slots (3-E-L-ESS)\|Entangle Spell Slots]] | `3-E-L-ESS` | [[Enchantment]] | 64.2 | -0.70 | L | *Lousinly* | Science Spellbook |
 | [[Fear (3-I-L-FEA)\|Fear]] | `3-I-L-FEA` | [[Illusion]] | 40.0 | -1.17 | L | *Lai’-Neporse* | SRD |
 | [[Fireball (3-V-M-FRB)\|Fireball]] | `3-V-M-FRB` | [[Evocation]] | 13,101 | 4.62 | M | *Luire-Sonosin* | SRD |
