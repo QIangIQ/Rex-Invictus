@@ -14,7 +14,7 @@ gender: male
 first_appearance: "ch 123"
 draft_tag: "Male Side Character 137"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 **[[Valentin von Hohenfels]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].
@@ -61,7 +61,7 @@ Not stated.
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - new commanding officer who suggests the staff get properly acquainted (ch123).
-- [[Detlef von Raschke]] - Executive Officer of the unit (ch123).
+- Ewald von Kleist - Executive Officer of the unit (ch123).
 - [[Benedikt von Wurzen]] and Erich von Manstein (real historical figure, introduced as Junior Staff Officer, Operations Department, Army General Staff) - fellow new staff introduced in the same scene (ch123).
 
 ---

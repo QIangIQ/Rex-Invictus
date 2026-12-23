@@ -14,7 +14,7 @@ gender: male
 first_appearance: "ch 321"
 draft_tag: "Male Side Character 59"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 **[[Captain Lehnert]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon General Staff and War College]] of the [[Saxon Empire]].
@@ -64,7 +64,7 @@ Staff liaison with military police and a headquarters vehicle; no combat or magi
 
 - [[Gabriel Jagdfeld]] - old acquaintance; [[Gabriel Jagdfeld]] cooperates calmly ("Let's go, Captain ") so as not to embarrass the General, and the captain thanks him (ch333).
 - General Mackensen (historical) - his superior, whose order he carries out.
-- Manstein (historical) and [[Detlef von Raschke]] - know him as an acquaintance; Manstein challenges the arrest (ch333).
+- Manstein (historical) and Ewald von Kleist - know him as an acquaintance; Manstein challenges the arrest (ch333).
 
 ---
 

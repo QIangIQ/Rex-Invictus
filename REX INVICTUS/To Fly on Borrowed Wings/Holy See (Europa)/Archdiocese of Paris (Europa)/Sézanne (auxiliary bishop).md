@@ -17,7 +17,7 @@ gender: male
 first_appearance: "ch 277"
 draft_tag: "Male Side Character 115"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 **[[Sézanne (auxiliary bishop)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Archdiocese of Paris (Europa)]] of the [[Holy See (Europa)]].
@@ -68,13 +68,13 @@ Known in the story as:
 ## Relationships
 
 - [[Archbishop Anselme]] - his archbishop; [[Sézanne (auxiliary bishop)]] acts on his order and shares his views.
-- [[Detlef von Raschke]] - Saxon company commander whom he reinforces (ch282, 285).
+- Ewald von Kleist - Saxon company commander whom he reinforces (ch282, 285).
 
 ---
 
 ## Lore & Key Events
 
-- ch277: With the archbishop on the bell tower, senses massive necromancy from the Eiffel Tower. ch282: Brings Holy Water and Oil from Notre-Dame to [[Detlef von Raschke]]'s Fourth Company, blesses weapons and soldiers and forms a barricade with the armed priests. ch285: Fights ghouls; senses the necromancy intensify.
+- ch277: With the archbishop on the bell tower, senses massive necromancy from the Eiffel Tower. ch282: Brings Holy Water and Oil from Notre-Dame to Ewald von Kleist's Fourth Company, blesses weapons and soldiers and forms a barricade with the armed priests. ch285: Fights ghouls; senses the necromancy intensify.
 
 ---
 

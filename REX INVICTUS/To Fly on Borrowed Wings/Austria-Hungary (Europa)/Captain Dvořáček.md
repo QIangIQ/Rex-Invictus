@@ -14,7 +14,7 @@ gender: male
 first_appearance: "ch396"
 draft_tag: "Male Side Character 80"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 **[[Captain Dvořáček]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Austria-Hungary (Europa)]] of the [[Austria-Hungary (Europa)]].
@@ -59,7 +59,7 @@ Carries a Gasser M1898 revolver (standard Austro-Hungarian officer sidearm), lat
 ## Relationships
 
 - [[Gabriel Jagdfeld]] - captor; interrogates him with a Russian roulette game using Simon's own revolver, with several empty clicks (ch396).
-- [[Detlef von Raschke]] - takes down his name, rank and unit at the start of the interrogation (ch396).
+- Ewald von Kleist - takes down his name, rank and unit at the start of the interrogation (ch396).
 - 35th Regiment staff - mock him as useless and lose contact with his detachment (ch397).
 
 ---

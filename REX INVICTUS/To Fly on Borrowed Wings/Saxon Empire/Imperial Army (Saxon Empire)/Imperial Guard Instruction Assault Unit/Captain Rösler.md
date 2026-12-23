@@ -14,7 +14,7 @@ gender: male
 first_appearance: "ch 314"
 draft_tag: "Male Side Character 38"
 name_record: "[[TFBW Name Conversion Bank]]"
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 **[[Captain Rösler]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].
@@ -65,7 +65,7 @@ updated: 2026-11-26
 
 - [[Gabriel Jagdfeld]] - his battalion/regiment commander (Lieutenant Colonel at the time); gives key suggestions such as the Forward and Middle Maintenance Teams, and this officer finds him "increasingly unfathomable" (ch314-315).
 - Heinz Wilhelm Guderian (real) - radio platoon leader and fellow mechanical enthusiast; helps with the spare-parts list and checks (ch314-315).
-- [[Detlef von Raschke]] - staff officer overseeing the march; [[Gabriel Jagdfeld]] cites this officer's work to calm him (ch316).
+- Ewald von Kleist - staff officer overseeing the march; [[Gabriel Jagdfeld]] cites this officer's work to calm him (ch316).
 
 ---
 
