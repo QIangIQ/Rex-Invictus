@@ -14,7 +14,6 @@ nationality: "Czech"
 gender: male
 first_appearance: "ch 402"
 draft_tag: "Male Side Character 118"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-12-23
 ---
 
@@ -88,6 +87,5 @@ Dead (ch402).
 - **Gender:** male
 - **First appearance:** ch 402
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 118")
 
 > Source: author-supplied profile "Male Side Character 118.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

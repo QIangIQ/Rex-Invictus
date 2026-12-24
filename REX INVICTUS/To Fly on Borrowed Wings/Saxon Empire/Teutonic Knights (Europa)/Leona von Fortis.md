@@ -18,7 +18,6 @@ nationality: "Saxon"
 gender: female
 first_appearance: "ch 115 (unnamed as Grand Master); named ch 249/253"
 draft_tag: "Female Side Character 3"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-12-23
 ---
 
@@ -113,6 +112,5 @@ Alive; last seen in ch446 at Marienburg working on the new Knight concept.
 - **Gender:** female
 - **First appearance:** ch 115 (unnamed as Grand Master); named ch 249/253
 - **Origin:** Original character, name kept by the author
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Female Side Character 3")
 
 > Source: author-supplied profile "Female Side Character 3.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

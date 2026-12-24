@@ -14,7 +14,6 @@ nationality: "Hispanian"
 gender: male
 first_appearance: "ch 51"
 draft_tag: "Male Side Character 86"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
@@ -89,6 +88,5 @@ Known in the story as:
 - **Gender:** male
 - **First appearance:** ch 51
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 86")
 
 > Source: author-supplied profile "Male Side Character 86.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

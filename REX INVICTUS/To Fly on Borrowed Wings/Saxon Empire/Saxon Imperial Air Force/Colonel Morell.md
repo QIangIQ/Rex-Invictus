@@ -14,7 +14,6 @@ nationality: "Saxon"
 gender: unknown (not stated)
 first_appearance: "ch 286"
 draft_tag: "Side Character 2"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
@@ -93,6 +92,5 @@ Not stated after ch289.
 - **Gender:** unknown (not stated)
 - **First appearance:** ch 286
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Side Character 2")
 
 > Source: author-supplied profile "Side Character 2.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

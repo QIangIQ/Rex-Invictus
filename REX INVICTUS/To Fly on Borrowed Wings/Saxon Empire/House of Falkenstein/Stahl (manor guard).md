@@ -13,7 +13,6 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 443"
 draft_tag: "Male Side Character 126"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-12-23
 ---
 
@@ -86,6 +85,5 @@ Still head bodyguard at the manor as of ch443; later not stated.
 - **Gender:** male
 - **First appearance:** ch 443
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 126")
 
 > Source: author-supplied profile "Male Side Character 126.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

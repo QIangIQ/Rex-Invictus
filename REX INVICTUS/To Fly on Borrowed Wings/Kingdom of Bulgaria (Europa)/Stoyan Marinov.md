@@ -15,7 +15,6 @@ nationality: "Bulgarian"
 gender: male
 first_appearance: "ch466"
 draft_tag: "Male Side Character 81"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
@@ -94,6 +93,5 @@ Dead.
 - **Gender:** male
 - **First appearance:** ch466
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 81")
 
 > Source: author-supplied profile "Male Side Character 81.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

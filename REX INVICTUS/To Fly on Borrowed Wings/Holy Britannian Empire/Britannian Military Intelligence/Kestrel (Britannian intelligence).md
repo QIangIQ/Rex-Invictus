@@ -14,7 +14,6 @@ nationality: "Britannian"
 gender: male (referred to as "he" in the text)
 first_appearance: "ch 394"
 draft_tag: "Side Character 1"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
@@ -101,6 +100,5 @@ Known in the story as:
 - **Gender:** male (referred to as "he" in the text)
 - **First appearance:** ch 394
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Side Character 1")
 
 > Source: author-supplied profile "Side Character 1.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

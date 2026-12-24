@@ -15,7 +15,6 @@ nationality: "Gallic"
 gender: male
 first_appearance: "ch 169"
 draft_tag: "Male Side Character 112"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-12-23
 ---
 
@@ -91,6 +90,5 @@ Alive at ch175; later fate not stated.
 - **Gender:** male
 - **First appearance:** ch 169
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 112")
 
 > Source: author-supplied profile "Male Side Character 112.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

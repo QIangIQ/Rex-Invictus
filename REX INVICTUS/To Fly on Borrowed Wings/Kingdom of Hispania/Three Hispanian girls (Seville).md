@@ -16,7 +16,6 @@ nationality: "Hispanian"
 gender: female
 first_appearance: "ch 23"
 draft_tag: "Female Side Character 8"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
@@ -95,6 +94,5 @@ Not stated after ch25.
 - **Gender:** female
 - **First appearance:** ch 23
 - **Origin:** Original character, unnamed in the draft
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Female Side Character 8")
 
 > Source: author-supplied profile "Female Side Character 8.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

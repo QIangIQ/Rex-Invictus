@@ -21,7 +21,6 @@ nationality: "Saxon"
 gender: female
 first_appearance: "ch 40 (mentioned); on stage ch 103"
 draft_tag: "Female Side Character 1"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
@@ -120,6 +119,5 @@ Alive at Falkenstein Manor near Dresden, running the logistics for the Balkan ca
 - **Gender:** female
 - **First appearance:** ch 40 (mentioned); on stage ch 103
 - **Origin:** Original character, name kept by the author
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Female Side Character 1")
 
 > Source: author-supplied profile "Female Side Character 1.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

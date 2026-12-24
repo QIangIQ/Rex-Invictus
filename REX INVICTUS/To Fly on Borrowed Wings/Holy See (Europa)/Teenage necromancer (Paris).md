@@ -15,7 +15,6 @@ nationality: "unknown"
 gender: not stated (referred to as 'he')
 first_appearance: "ch 366"
 draft_tag: "Side Character 5"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
@@ -97,6 +96,5 @@ Known in the story as:
 - **Gender:** not stated (referred to as 'he')
 - **First appearance:** ch 366
 - **Origin:** Original character, unnamed in the draft
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Side Character 5")
 
 > Source: author-supplied profile "Side Character 5.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

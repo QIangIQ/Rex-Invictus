@@ -16,7 +16,6 @@ nationality: "Austrian (Tyrolean)"
 gender: male
 first_appearance: "ch 448"
 draft_tag: "Male Side Character 72"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-12-23
 ---
 
@@ -99,6 +98,5 @@ Alive and serving with the allied force after ch454; later fate not stated.
 - **Gender:** male
 - **First appearance:** ch 448
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 72")
 
 > Source: author-supplied profile "Male Side Character 72.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

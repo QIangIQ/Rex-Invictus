@@ -9,7 +9,7 @@ updated: 2026-12-23
 ---
 # Character Roster (To Fly on Borrowed Wings)
 
-Up: [[To Fly on Borrowed Wings]]. Names: [[TFBW Name Conversion Bank]].
+Up: [[To Fly on Borrowed Wings]].
 
 > [!note] Converted 2026-11-26
 > Placeholder tags were replaced with the new names from the conversion bank. Where the draft's placeholder pass had overwritten real names (for example Otto Moritz Walter Model, Georges Cuvier, Primo de Rivera, the footballer names) the real name was restored. Protagonist nicknames that the placeholder pass erased are marked "(nickname lost in the draft placeholder pass)". The premise section still reflects the older "Blue Star" origin; the UOE origin in [[Gabriel Jagdfeld]] supersedes it.

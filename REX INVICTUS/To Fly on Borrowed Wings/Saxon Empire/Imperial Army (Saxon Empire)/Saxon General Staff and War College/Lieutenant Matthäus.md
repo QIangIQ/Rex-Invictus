@@ -14,7 +14,6 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 374"
 draft_tag: "Male Side Character 74"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
@@ -95,6 +94,5 @@ Not stated after ch377.
 - **Gender:** male
 - **First appearance:** ch 374
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 74")
 
 > Source: author-supplied profile "Male Side Character 74.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

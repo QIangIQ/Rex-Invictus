@@ -21,7 +21,6 @@ nationality: "Saxon (host body); UOE Athenian demigod (soul)"
 gender: male
 first_appearance: "ch 1"
 draft_tag: "Protagonist"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-12-23
 ---
 
@@ -163,7 +162,6 @@ Colonel commanding the Kampfgruppe (20,000+ men, 1,700+ trucks), alive, level 9 
 - **Gender:** male
 - **First appearance:** ch 1
 - **Origin:** Original character, name kept by the author
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Protagonist")
 
 - **Link to the UOE:** [[UOE]], [[The Citadel]], [[Demigod]], [[Athena]], [[Répertoire du Savoir Athénien]]
 > Source: author-supplied profile "Protagonist.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

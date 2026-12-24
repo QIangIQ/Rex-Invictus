@@ -14,7 +14,6 @@ nationality: "Saxon"
 gender: unknown (not stated; later passages are ambiguous)
 first_appearance: "ch 307"
 draft_tag: "Side Character 3"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-12-23
 ---
 
@@ -97,6 +96,5 @@ Working on light, mobile Armored Knight development at the Marienburg base; aliv
 - **Gender:** unknown (not stated; later passages are ambiguous)
 - **First appearance:** ch 307
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Side Character 3")
 
 > Source: author-supplied profile "Side Character 3.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

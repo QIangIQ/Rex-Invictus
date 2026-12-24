@@ -16,7 +16,6 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 390"
 draft_tag: "Male Side Character 31"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-12-23
 ---
 
@@ -97,6 +96,5 @@ Arrested and confessed (ch391); fate after that not stated.
 - **Gender:** male
 - **First appearance:** ch 390
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 31")
 
 > Source: author-supplied profile "Male Side Character 31.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

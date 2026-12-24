@@ -16,7 +16,6 @@ nationality: "Britannian (Scottish)"
 gender: male
 first_appearance: "ch 331"
 draft_tag: "Male Side Character 70"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
@@ -99,6 +98,5 @@ Last seen awaiting court-martial sentence after ch332; fate not stated.
 - **Gender:** male
 - **First appearance:** ch 331
 - **Origin:** Original character, unnamed in the draft
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 70")
 
 > Source: author-supplied profile "Male Side Character 70.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

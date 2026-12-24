@@ -14,7 +14,6 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 332"
 draft_tag: "Male Side Character 134"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-12-23
 ---
 
@@ -92,6 +91,5 @@ Not stated after ch332.
 - **Gender:** male
 - **First appearance:** ch 332
 - **Origin:** Original character, renamed on 2026-11-26
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 134")
 
 > Source: author-supplied profile "Male Side Character 134.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

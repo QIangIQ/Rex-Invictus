@@ -15,7 +15,6 @@ nationality: "Romanian"
 gender: male
 first_appearance: "ch 471"
 draft_tag: "Male Side Character 66"
-name_record: "[[TFBW Name Conversion Bank]]"
 updated: 2026-11-26
 ---
 
@@ -95,6 +94,5 @@ Active in Bucharest, converting Blood Thralls and feeding on civilians; the king
 - **Gender:** male
 - **First appearance:** ch 471
 - **Origin:** Original character, unnamed in the draft
-- **Name record:** [[TFBW Name Conversion Bank]] (draft tag "Male Side Character 66")
 
 > Source: author-supplied profile "Male Side Character 66.md" and the character roster (chapters 1-473), thread "Build new story section in vault", 2026-11-26.

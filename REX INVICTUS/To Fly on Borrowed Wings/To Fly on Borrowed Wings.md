@@ -57,7 +57,6 @@ updated: 2026-11-26
 ## Reference
 
 - [[Character Roster (To Fly on Borrowed Wings)]]: full roster with real versus original tags and chapter citations
-- [[TFBW Name Conversion Bank]]: draft name to new name conversion bank (for patching the manuscript later)
 - [[TFBW Section Rules and Decisions]]: rules, decisions and open questions for this section
 
 > Source: author-supplied character roster and 153 profiles, thread "Build new story section in vault", 2026-11-26.

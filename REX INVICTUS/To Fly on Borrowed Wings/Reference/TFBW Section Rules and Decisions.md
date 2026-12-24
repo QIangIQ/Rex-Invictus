@@ -11,7 +11,7 @@ updated: 2026-12-23
 
 # TFBW Section Rules and Decisions
 
-Up: [[To Fly on Borrowed Wings]]. Names: [[TFBW Name Conversion Bank]]. Roster: [[Character Roster (To Fly on Borrowed Wings)]].
+Up: [[To Fly on Borrowed Wings]]. Roster: [[Character Roster (To Fly on Borrowed Wings)]].
 
 Every rule, decision and open question for this story section, with who set it. "Author" means the vault owner's own instruction; "PROPOSAL" means a choice made while building the section that the author has not confirmed yet.
 
@@ -21,7 +21,6 @@ Every rule, decision and open question for this story section, with who set it. 
 - "For all new/own names/characters, generate a new name for them, do follow the same naming style of their original names." The draft names are disliked.
 - Do not replace any confirmed real people.
 - Gabriel, Therese, Leona and Eugenia keep their names.
-- Keep a conversion bank, because patching the old names in the manuscript may be a later task: [[TFBW Name Conversion Bank]].
 - The protagonist must link to the [[UOE]]: [[Gabriel Jagdfeld]].
 - Once the characters are done, sync the vault with the GitHub repository 1 for 1.
 - Only this section syncs between the Datavault and the BLACKSTAR vault and GitHub. Datavault material such as Darktide modding or RxDt must never sync to BLACKSTAR or go into the Rex Invictus repository.
@@ -29,7 +28,7 @@ Every rule, decision and open question for this story section, with who set it. 
 
 ## Author rule (2026-12-23)
 
-- Character names must be easy for an English reader to say and remember. 32 character names were replaced for this reason. Kunze, Verhaegen, Haack and Veit were reviewed and stay. The old and new names are listed in [[TFBW Name Conversion Bank]].
+- Character names must be easy for an English reader to say and remember. 32 character names were replaced for this reason. Kunze, Verhaegen, Haack and Veit were reviewed and stay.
 - Every spell that the AtRep reports carries its UOE designation, as in Rex Invictus. The ID goes in parentheses straight after the closing pipe, in plain type: `[SPELL // | Arcane Sword | (7-P-L-ASC) // Seventh Circle // Scroll]`. This covers every bracketed AtRep line that names a spell, in current and future chapters. Narration and dialogue get no ID.
 - IDs come from the [[Spell Registry]] under the [[Spell Registry Identifier Standard]]. A reported Circle equals the registry Tier. A spell with no entry gets a registry note before its ID is used.
 - Report names that share an existing entry: Cat's Grace and Bull's Strength are [[Enhance Ability (2-T-L-EA)|Enhance Ability]], Enchant Weapon is [[Magic Weapon (2-T-L-MW)|Magic Weapon]] and Transmute Rock to Mud is [[Transmute Rock (5-T-L-TRA)|Transmute Rock]].
