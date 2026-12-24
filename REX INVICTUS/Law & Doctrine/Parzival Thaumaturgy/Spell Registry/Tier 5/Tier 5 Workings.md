@@ -65,7 +65,7 @@ updated: 2026-12-23
 | [[Mass Cure Wounds (5-C-L-MCW)\|Mass Cure Wounds]] | `5-C-L-MCW` | [[Conjuration]] | 221 | 0.54 | L | *Te’-Sorwyn* | SRD |
 | [[Mislead (5-I-L-MSL)\|Mislead]] | `5-I-L-MSL` | [[Illusion]] | 646 | 1.61 | L | *Taiporsi* | SRD |
 | [[Modify Memory (5-E-L-MMD)\|Modify Memory]] | `5-E-L-MMD` | [[Enchantment]] | 479 | 1.31 | L | *Tousinse* | SRD |
-| [[Negative Energy Flood (5-N-L-NEF)\|Negative Energy Flood]] | `5-N-L-NEF` | [[Necromancy (School)\|Necromancy]] | 198 | 0.43 | L | *Tourho-’wyn* | To Fly on Borrowed Wings |
+| [[Negative Energy Flood (5-N-L-NEF)\|Negative Energy Flood]] | `5-N-L-NEF` | [[Necromancy (School)\|Necromancy]] | 378 | 1.08 | L | *Tourho-’wyn* | To Fly on Borrowed Wings |
 | [[Outflows (5-A-L-OTF)\|Outflows]] | `5-A-L-OTF` | [[Abjuration]] | 1,993 | 2.74 | L | *Taire-Nuporse* | Science Spellbook |
 | [[Passwall (5-T-L-PSS)\|Passwall]] | `5-T-L-PSS` | [[Transmutation]] | 17,861 | 4.93 | L | *Tieusina* | SRD |
 | [[Pauli Exclusion Principle (5-A-L-PEP)\|Pauli Exclusion Principle]] | `5-A-L-PEP` | [[Abjuration]] | 265 | 0.72 | L | *Ta’-Séporly* | Science Spellbook |

@@ -10,6 +10,7 @@ aliases:
   - "Enhance Ability"
   - "2-T-L-EA"
   - "Cat's Grace"
+  - "Bull's Strength"
 registry_id: 2-T-L-EA
 attribute_code: "2·Tra·None·None·Touch·Up to 1 hour"
 incantation: "Hielixsi"
@@ -69,10 +70,10 @@ A touch enhances one aspect of a creature, such as endurance, strength, agility 
 
 | Field | Value |
 |---|---|
-| Reported name | Cat's Grace |
-| Reported circle | 2nd Circle |
-| Chapters | 41, 49 |
-| Use | [[To Fly on Borrowed Wings]] reports the dexterity option of this working under its own name, Cat's Grace. |
+| Reported name | Cat's Grace, Bull's Strength |
+| Reported circle | 2nd Circle; 4th Circle when cast on three targets |
+| Chapters | 37, 41, 49 |
+| Use | [[To Fly on Borrowed Wings]] names the dexterity and strength options of this working separately, as Cat's Grace and Bull's Strength. In chapter 37 Bull's Strength is laid on three men at once and called Fourth Circle work, which matches the upcast rule of one more target per tier above the second. |
 
 ---
 

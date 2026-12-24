@@ -81,7 +81,7 @@ updated: 2026-12-23
 | Working | School | Draw (Pz) | Grade |
 |---|---|---|---|
 | [[Dream (5-I-L-DRM)\|Dream]] | [[Illusion]] | 527 | L |
-| [[Negative Energy Flood (5-N-L-NEF)\|Negative Energy Flood]] | [[Necromancy (School)\|Necromancy]] | 198 | L |
+| [[Negative Energy Flood (5-N-L-NEF)\|Negative Energy Flood]] | [[Necromancy (School)\|Necromancy]] | 378 | L |
 | [[Steel Wind Strike (5-P-L-SWS)\|Steel Wind Strike]] | [[Conjuration]] | 197 | L |
 
 ## 6th Tier

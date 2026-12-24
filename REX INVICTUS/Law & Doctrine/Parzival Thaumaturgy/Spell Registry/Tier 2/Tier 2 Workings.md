@@ -5,11 +5,11 @@ tags:
   - spell/tier-2
 aliases:
   - "2nd Tier Workings"
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 
-**[[Tier 2 Workings]]** lists the 97 registered workings of the 2nd Tier in [[Parzival Thaumaturgy]]. A 2nd Tier working is supplied by a slot quantum of **951 Pz** (1.43 MJ), per [[Mana-Parzival Conversion]].
+**[[Tier 2 Workings]]** lists the 98 registered workings of the 2nd Tier in [[Parzival Thaumaturgy]]. A 2nd Tier working is supplied by a slot quantum of **951 Pz** (1.43 MJ), per [[Mana-Parzival Conversion]].
 
 ---
 
@@ -91,6 +91,7 @@ updated: 2026-11-16
 | [[Pass Without Trace (2-A-L-PWT)\|Pass Without Trace]] | `2-A-L-PWT` | [[Abjuration]] | 49.4 | -0.96 | L | *Haporsi* | SRD |
 | [[Prayer of Healing (2-V-L-PH)\|Prayer of Healing]] | `2-V-L-PH` | [[Evocation]] | 33.5 | -1.35 | L | *Huusin* | SRD |
 | [[Predict Projectiles (2-D-L-PPE)\|Predict Projectiles]] | `2-D-L-PPE` | [[Divination]] | 12.2 | -2.36 | L | *Hilixse* | Science Spellbook |
+| [[Protection from Arrows (2-A-L-PAT)\|Protection from Arrows]] | `2-A-L-PAT` | [[Abjuration]] | 15.5 | -2.12 | L | *Halixa* | To Fly on Borrowed Wings |
 | [[Protection from Poison (2-A-L-PP)\|Protection from Poison]] | `2-A-L-PP` | [[Abjuration]] | 31.2 | -1.42 | L | *Halixa* | SRD |
 | [[Quantum Tunnelling (2-C-L-QT)\|Quantum Tunnelling]] | `2-C-L-QT` | [[Conjuration]] | 18.0 | -1.97 | L | *Heusin* | Science Spellbook |
 | [[Radar (2-D-L-RDR)\|Radar]] | `2-D-L-RDR` | [[Divination]] | 10.5 | -2.51 | L | *Hi’-Seiusin* | Science Spellbook |

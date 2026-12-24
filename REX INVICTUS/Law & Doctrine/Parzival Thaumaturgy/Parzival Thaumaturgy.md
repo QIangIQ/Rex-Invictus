@@ -83,7 +83,7 @@ See [[Mana-Parzival Conversion]] for the derivation.
 
 ### Registry and browsing
 
-- [[Spell Registry]]: all 596 workings, with tier pages ([[Tier 0 Workings]] to [[Tier 10 Workings]]).
+- [[Spell Registry]]: all 599 workings, with tier pages ([[Tier 0 Workings]] to [[Tier 10 Workings]]).
 - [[Spell Families]]: browse by function (for example [[Wards and Shields]]) or by element (for example [[Fire Workings]] and [[Cold and Ice Workings]]).
 - [[Magus World Registry]]: Magus World potions, techniques, bloodlines, formations and artifacts. Source hub: [[Warlock of the Magus World Series]].
 - Schools: [[Abjuration]] · [[Conjuration]] · [[Divination]] · [[Enchantment]] · [[Evocation]] · [[Illusion]] · [[Necromancy (School)|Necromancy]] · [[Transmutation]] · [[Pure]] · [[Composite]].

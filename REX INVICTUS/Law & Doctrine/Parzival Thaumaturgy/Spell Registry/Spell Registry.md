@@ -8,7 +8,7 @@ updated: 2026-12-23
 ---
 
 
-The **[[Spell Registry]]** is the catalogue of every documented working in [[Parzival Thaumaturgy]]: 319 source corpus spells, 107 from [[Science Spellbook Registry|The Science Spellbook]], 19 Rex Invictus originals, 144 Magus World workings ([[Warlock of the Magus World Series]]) and 7 workings reported in [[To Fly on Borrowed Wings]]. Each working has its own profile note with an energy model, glyph, incantation, somatic kata, spectral signature, aspect vector, MINT and MCM profile and ULMTU compliance table.
+The **[[Spell Registry]]** is the catalogue of every documented working in [[Parzival Thaumaturgy]]: 319 source corpus spells, 107 from [[Science Spellbook Registry|The Science Spellbook]], 19 Rex Invictus originals, 144 Magus World workings ([[Warlock of the Magus World Series]]) and 10 workings reported in [[To Fly on Borrowed Wings]]. Each working has its own profile note with an energy model, glyph, incantation, somatic kata, spectral signature, aspect vector, MINT and MCM profile and ULMTU compliance table.
 
 ---
 
@@ -34,10 +34,10 @@ The **[[Spell Registry]]** is the catalogue of every documented working in [[Par
 
 | Tier | Workings | Quantum Q_T (Pz) | Median draw (Pz) |
 |---|---|---|---|
-| [[Tier 0 Workings\|Cantrip (Tier 0)]] | 51 | 129 | 2.4 |
-| [[Tier 1 Workings\|1st Tier]] | 98 | 350 | 9.1 |
-| [[Tier 2 Workings\|2nd Tier]] | 97 | 951 | 27.9 |
-| [[Tier 3 Workings\|3rd Tier]] | 77 | 2,586 | 333 |
+| [[Tier 0 Workings\|Cantrip (Tier 0)]] | 52 | 129 | 2.4 |
+| [[Tier 1 Workings\|1st Tier]] | 99 | 350 | 9.0 |
+| [[Tier 2 Workings\|2nd Tier]] | 98 | 951 | 25.5 |
+| [[Tier 3 Workings\|3rd Tier]] | 77 | 2,586 | 183 |
 | [[Tier 4 Workings\|4th Tier]] | 68 | 7,030 | 269 |
 | [[Tier 5 Workings\|5th Tier]] | 68 | 19,109 | 767 |
 | [[Tier 6 Workings\|6th Tier]] | 40 | 51,945 | 13,039 |
@@ -52,7 +52,7 @@ The school, grade and affinity counts below leave out the 144 Magus World workin
 
 | School | Workings |
 |---|---|
-| [[Abjuration]] | 57 |
+| [[Abjuration]] | 60 |
 | [[Conjuration]] | 74 |
 | [[Divination]] | 48 |
 | [[Enchantment]] | 35 |
@@ -66,12 +66,12 @@ The school, grade and affinity counts below leave out the 144 Magus World workin
 
 | Grade | Count |
 |---|---|
-| Low (L) | 387 |
+| Low (L) | 390 |
 | Medium (M) | 51 |
 | High (H) | 12 |
 | Extreme (X) | 2 |
 
-Affinity tags: A 54, C 69, D 48, E 35, I 38, N 26, P 25, T 85, V 72.
+Affinity tags: A 57, C 69, D 48, E 35, I 38, N 26, P 25, T 85, V 72.
 
 ## Over-curve workings
 

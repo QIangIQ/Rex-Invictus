@@ -76,6 +76,7 @@ The ward's pattern stays anchored to the caster while its surface is re-formed a
 | Reported circle | 1st Circle (not stated in the text; registry filing) |
 | Chapters | 27, 43 |
 | Use | [[Gabriel Jagdfeld]] stops a revolver bullet at the temple of the Emperor Franz Joseph with it. |
+| Rules reference | D&D 5e, School of Abjuration wizard feature at 6th level: a reaction, 30 feet, the Arcane Ward absorbs the damage. It is a class feature there, not a spell. |
 
 ---
 

@@ -76,6 +76,7 @@ The cut paths give one discharge several exits. The field holds a single event a
 | Reported circle | Cantrip |
 | Chapters | 13, 14 |
 | Use | Taught to first-term students at the Imperial Arcane Institute. [[Eugenia von Seeckt]] cuts the first fuse chip; [[Gabriel Jagdfeld]] produces the effect with no chip and no lesson, and the System disputes that it was a cantrip. |
+| Rules reference | None found. No D&D spell of this name turned up, so the story text is the only source. |
 
 ---
 
