@@ -18,7 +18,7 @@ nationality: "Saxon"
 gender: female
 first_appearance: "ch 115 (unnamed as Grand Master); named ch 249/253"
 draft_tag: "Female Side Character 3"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Leona von Fortis]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Teutonic Knights (Europa)]] of the [[Saxon Empire]].

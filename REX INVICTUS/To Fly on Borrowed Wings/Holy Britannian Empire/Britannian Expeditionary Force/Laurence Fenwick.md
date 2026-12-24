@@ -16,7 +16,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 357"
 draft_tag: "Male Side Character 46"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Laurence Fenwick]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

@@ -15,7 +15,7 @@ nationality: "Britannian (Yorkshire)"
 gender: male
 first_appearance: "ch 337"
 draft_tag: "Male Side Character 107"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Holroyd (Britannian private)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

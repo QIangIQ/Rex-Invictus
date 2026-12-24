@@ -16,7 +16,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 35"
 draft_tag: "Male Side Character 44"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Edward (Konrad's adjutant)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Teutonic Knights (Europa)]] of the [[Saxon Empire]].

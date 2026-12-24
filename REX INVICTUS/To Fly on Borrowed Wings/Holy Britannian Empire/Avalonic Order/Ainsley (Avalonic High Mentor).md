@@ -16,7 +16,7 @@ nationality: "Britannian (Scottish-trained)"
 gender: male
 first_appearance: "ch 23"
 draft_tag: "Male Side Character 3"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Ainsley (Avalonic High Mentor)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].

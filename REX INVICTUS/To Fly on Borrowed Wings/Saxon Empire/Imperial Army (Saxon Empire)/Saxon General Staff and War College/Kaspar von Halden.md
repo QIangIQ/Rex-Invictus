@@ -16,7 +16,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 390"
 draft_tag: "Male Side Character 31"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Kaspar von Halden]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon General Staff and War College]] of the [[Saxon Empire]].

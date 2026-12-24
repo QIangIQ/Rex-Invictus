@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 374"
 draft_tag: "Male Side Character 74"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Lieutenant Matthäus]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon General Staff and War College]] of the [[Saxon Empire]].

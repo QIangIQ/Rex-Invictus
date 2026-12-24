@@ -13,7 +13,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch5"
 draft_tag: "Male Side Character 85"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Sander (messenger)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[32nd Zwickau Infantry Regiment]] of the [[Saxon Empire]].

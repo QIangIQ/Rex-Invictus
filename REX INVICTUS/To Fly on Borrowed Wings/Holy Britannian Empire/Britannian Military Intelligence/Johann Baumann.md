@@ -14,7 +14,7 @@ nationality: "Saxon (Britannian agent)"
 gender: male
 first_appearance: "ch 388"
 draft_tag: "Male Side Character 67"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Johann Baumann]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Military Intelligence]] of the [[Holy Britannian Empire]].

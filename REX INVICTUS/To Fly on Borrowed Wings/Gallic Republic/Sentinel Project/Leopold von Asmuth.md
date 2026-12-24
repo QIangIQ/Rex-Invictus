@@ -14,7 +14,7 @@ nationality: "Saxon-born"
 gender: male
 first_appearance: "ch 360"
 draft_tag: "Male Side Character 13"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Leopold von Asmuth]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Sentinel Project]] of the [[Gallic Republic]].

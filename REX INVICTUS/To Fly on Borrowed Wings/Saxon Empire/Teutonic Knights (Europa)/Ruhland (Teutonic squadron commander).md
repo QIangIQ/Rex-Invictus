@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: not stated (referred to as 'he')
 first_appearance: "ch 249"
 draft_tag: "Side Character 6"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Ruhland (Teutonic squadron commander)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Teutonic Knights (Europa)]] of the [[Saxon Empire]].

@@ -15,7 +15,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 469"
 draft_tag: "Side Character 4"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Selwyn (Avalonic archmage)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].

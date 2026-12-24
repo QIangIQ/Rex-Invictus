@@ -16,7 +16,7 @@ nationality: "Gallic"
 gender: male
 first_appearance: "ch 169"
 draft_tag: "Male Side Character 55"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Émile Bonnard]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Gallic Army]] of the [[Gallic Republic]].

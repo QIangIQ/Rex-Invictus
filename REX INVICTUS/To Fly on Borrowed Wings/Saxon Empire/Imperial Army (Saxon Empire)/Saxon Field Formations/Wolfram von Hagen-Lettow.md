@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 444"
 draft_tag: "Male Side Character 104"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Wolfram von Hagen-Lettow]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Field Formations]] of the [[Saxon Empire]].

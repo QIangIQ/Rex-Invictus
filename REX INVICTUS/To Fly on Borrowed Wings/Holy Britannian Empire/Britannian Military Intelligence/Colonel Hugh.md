@@ -13,7 +13,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 419"
 draft_tag: "Male Side Character 45"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Colonel Hugh]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Military Intelligence]] of the [[Holy Britannian Empire]].

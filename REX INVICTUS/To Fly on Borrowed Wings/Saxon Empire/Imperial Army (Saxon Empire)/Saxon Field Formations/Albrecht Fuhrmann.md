@@ -17,7 +17,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 27"
 draft_tag: "Male Side Character 11"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Albrecht Fuhrmann]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Field Formations]] of the [[Saxon Empire]].

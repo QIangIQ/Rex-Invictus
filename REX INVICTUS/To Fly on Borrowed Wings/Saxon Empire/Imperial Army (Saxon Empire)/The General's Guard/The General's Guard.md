@@ -16,7 +16,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 2"
 draft_tag: "Male Side Character 24"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[The General's Guard]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Army (Saxon Empire)]] of the [[Saxon Empire]].

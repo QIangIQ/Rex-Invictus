@@ -13,7 +13,7 @@ nationality: "Britannian (North American Legion)"
 gender: male
 first_appearance: "ch 329"
 draft_tag: "Male Side Character 71"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Uncle Lem]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

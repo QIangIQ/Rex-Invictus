@@ -15,7 +15,7 @@ nationality: "Romanian"
 gender: male
 first_appearance: "ch 471"
 draft_tag: "Male Side Character 66"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Black-robed old man (Bucharest)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Romania (Europa)]] of the [[Kingdom of Romania (Europa)]].

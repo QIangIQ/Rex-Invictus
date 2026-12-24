@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 250"
 draft_tag: "Male Side Character 48"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Kurt (Saxon private)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Field Formations]] of the [[Saxon Empire]].

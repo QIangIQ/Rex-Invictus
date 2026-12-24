@@ -15,7 +15,7 @@ nationality: "Gallic"
 gender: male
 first_appearance: "ch 288"
 draft_tag: "Male Side Character 117"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Renard (priest)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Archdiocese of Paris (Europa)]] of the [[Holy See (Europa)]].

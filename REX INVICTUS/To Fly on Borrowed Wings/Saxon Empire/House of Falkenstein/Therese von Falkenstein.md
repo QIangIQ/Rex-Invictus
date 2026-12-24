@@ -21,7 +21,7 @@ nationality: "Saxon"
 gender: female
 first_appearance: "ch 40 (mentioned); on stage ch 103"
 draft_tag: "Female Side Character 1"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Therese von Falkenstein]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[House of Falkenstein]] of the [[Saxon Empire]].

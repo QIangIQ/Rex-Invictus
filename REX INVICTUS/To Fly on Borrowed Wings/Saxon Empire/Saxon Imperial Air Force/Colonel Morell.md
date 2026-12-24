@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: unknown (not stated)
 first_appearance: "ch 286"
 draft_tag: "Side Character 2"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Colonel Morell]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Imperial Air Force]] of the [[Saxon Empire]].

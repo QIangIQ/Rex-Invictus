@@ -21,7 +21,7 @@ nationality: "Saxon (host body); UOE Athenian demigod (soul)"
 gender: male
 first_appearance: "ch 1"
 draft_tag: "Protagonist"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Gabriel Jagdfeld]]** is the viewpoint protagonist of [[To Fly on Borrowed Wings]]: a [[Demigod]] cadet of [[The Citadel]] in the far-future [[Undying Olympian Empire]] ([[UOE]]) whose soul wakes in the body of a junior officer of the [[Saxon Empire]] in 1914, and who rises to command the [[Imperial Guard Instruction Assault Unit]] and the Jagdfeld Kampfgruppe.

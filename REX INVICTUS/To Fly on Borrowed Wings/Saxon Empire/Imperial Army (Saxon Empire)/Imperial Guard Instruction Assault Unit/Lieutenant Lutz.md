@@ -13,7 +13,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 458"
 draft_tag: "Male Side Character 96"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Lieutenant Lutz]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].

@@ -16,7 +16,7 @@ nationality: "Britannian (Scottish)"
 gender: male
 first_appearance: "ch 331"
 draft_tag: "Male Side Character 70"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Scottish Captain (Christmas truce)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

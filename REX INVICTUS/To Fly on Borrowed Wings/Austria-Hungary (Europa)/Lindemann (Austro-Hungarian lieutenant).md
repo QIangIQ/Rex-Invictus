@@ -16,7 +16,7 @@ nationality: "Austrian"
 gender: male
 first_appearance: "ch 394"
 draft_tag: "Male Side Character 106"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Lindemann (Austro-Hungarian lieutenant)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Austria-Hungary (Europa)]] of the [[Austria-Hungary (Europa)]].

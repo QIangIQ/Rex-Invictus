@@ -15,7 +15,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 7"
 draft_tag: "Male Side Character 5"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Emil Reinholt]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[32nd Zwickau Infantry Regiment]] of the [[Saxon Empire]].

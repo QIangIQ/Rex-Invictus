@@ -13,7 +13,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 430"
 draft_tag: "Male Side Character 58"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Major Danneberg]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Field Formations]] of the [[Saxon Empire]].

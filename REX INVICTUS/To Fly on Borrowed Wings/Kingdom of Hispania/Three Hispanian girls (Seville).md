@@ -16,7 +16,7 @@ nationality: "Hispanian"
 gender: female
 first_appearance: "ch 23"
 draft_tag: "Female Side Character 8"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Three Hispanian girls (Seville)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Hispania]] of the [[Kingdom of Hispania]].

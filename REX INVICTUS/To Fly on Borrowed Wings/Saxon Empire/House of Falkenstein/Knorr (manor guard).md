@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 443"
 draft_tag: "Male Side Character 127"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Knorr (manor guard)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[House of Falkenstein]] of the [[Saxon Empire]].

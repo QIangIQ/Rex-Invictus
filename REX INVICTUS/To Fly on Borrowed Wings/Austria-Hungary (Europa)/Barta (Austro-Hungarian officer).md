@@ -16,7 +16,7 @@ nationality: "Hungarian"
 gender: male
 first_appearance: "ch 393"
 draft_tag: "Male Side Character 26"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Barta (Austro-Hungarian officer)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Austria-Hungary (Europa)]] of the [[Austria-Hungary (Europa)]].

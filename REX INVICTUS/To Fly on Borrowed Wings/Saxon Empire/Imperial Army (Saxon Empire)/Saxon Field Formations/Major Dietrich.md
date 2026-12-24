@@ -13,7 +13,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 196"
 draft_tag: "Male Side Character 103"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Major Dietrich]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Field Formations]] of the [[Saxon Empire]].

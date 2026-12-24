@@ -15,7 +15,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 350"
 draft_tag: "Male Side Character 16"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Jakob (Saxon officer)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].

@@ -15,7 +15,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 88"
 draft_tag: "Male Side Character 100"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Adler (Saxon captain)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[32nd Zwickau Infantry Regiment]] of the [[Saxon Empire]].

@@ -14,7 +14,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 345"
 draft_tag: "Male Side Character 63"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Montague (Britannian intelligence)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Military Intelligence]] of the [[Holy Britannian Empire]].

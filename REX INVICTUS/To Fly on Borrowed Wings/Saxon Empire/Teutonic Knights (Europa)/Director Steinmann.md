@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: unknown (not stated; later passages are ambiguous)
 first_appearance: "ch 307"
 draft_tag: "Side Character 3"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Director Steinmann]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Teutonic Knights (Europa)]] of the [[Saxon Empire]].

@@ -15,7 +15,7 @@ nationality: "Gallic"
 gender: male
 first_appearance: "ch 283"
 draft_tag: "Male Side Character 116"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Julien (deacon)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Archdiocese of Paris (Europa)]] of the [[Holy See (Europa)]].

@@ -14,7 +14,7 @@ nationality: "Flemish"
 gender: male
 first_appearance: "ch166"
 draft_tag: "Male Side Character 79"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Major Verhaegen]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Grand Duchy of Flanders]] of the [[Grand Duchy of Flanders]].

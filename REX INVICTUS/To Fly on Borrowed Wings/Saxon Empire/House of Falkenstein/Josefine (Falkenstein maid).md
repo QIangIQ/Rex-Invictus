@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: female
 first_appearance: "ch 105"
 draft_tag: "Female Side Character 7"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Josefine (Falkenstein maid)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[House of Falkenstein]] of the [[Saxon Empire]].

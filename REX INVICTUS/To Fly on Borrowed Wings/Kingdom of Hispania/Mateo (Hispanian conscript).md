@@ -14,7 +14,7 @@ nationality: "Hispanian"
 gender: male
 first_appearance: "ch 51"
 draft_tag: "Male Side Character 86"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Mateo (Hispanian conscript)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Hispania]] of the [[Kingdom of Hispania]].

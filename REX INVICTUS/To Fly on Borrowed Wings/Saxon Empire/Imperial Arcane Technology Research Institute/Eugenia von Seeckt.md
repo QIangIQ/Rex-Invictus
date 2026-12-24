@@ -18,7 +18,7 @@ nationality: "Saxon"
 gender: female
 first_appearance: "ch 40 (mentioned); on stage ch 115"
 draft_tag: "Female Side Character 2"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Eugenia von Seeckt]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Arcane Technology Research Institute]] of the [[Saxon Empire]].

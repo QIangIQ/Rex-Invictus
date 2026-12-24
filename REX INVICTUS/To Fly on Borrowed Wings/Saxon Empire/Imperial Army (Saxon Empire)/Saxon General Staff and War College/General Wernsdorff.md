@@ -16,7 +16,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 126"
 draft_tag: "Male Side Character 27"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[General Wernsdorff]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon General Staff and War College]] of the [[Saxon Empire]].

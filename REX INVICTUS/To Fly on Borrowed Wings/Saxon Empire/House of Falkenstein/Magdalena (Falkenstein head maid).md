@@ -16,7 +16,7 @@ nationality: "Saxon"
 gender: female
 first_appearance: "ch 111"
 draft_tag: "Female Side Character 4"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Magdalena (Falkenstein head maid)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[House of Falkenstein]] of the [[Saxon Empire]].

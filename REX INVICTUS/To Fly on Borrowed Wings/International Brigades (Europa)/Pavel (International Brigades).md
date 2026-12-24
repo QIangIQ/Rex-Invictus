@@ -16,7 +16,7 @@ nationality: "West-Lucian"
 gender: male
 first_appearance: "ch 33"
 draft_tag: "Male Side Character 10"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Pavel (International Brigades)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[International Brigades (Europa)]] of the [[International Brigades (Europa)]].

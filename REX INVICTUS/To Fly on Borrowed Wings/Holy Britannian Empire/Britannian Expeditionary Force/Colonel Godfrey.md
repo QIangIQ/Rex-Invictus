@@ -13,7 +13,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 53"
 draft_tag: "Male Side Character 89"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Colonel Godfrey]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

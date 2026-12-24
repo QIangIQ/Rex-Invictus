@@ -13,7 +13,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 473"
 draft_tag: "Male Side Character 99"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Oskar (later orderly)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].

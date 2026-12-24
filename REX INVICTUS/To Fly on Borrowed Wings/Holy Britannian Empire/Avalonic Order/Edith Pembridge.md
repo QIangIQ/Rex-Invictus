@@ -14,7 +14,7 @@ nationality: "Britannian"
 gender: female
 first_appearance: "ch 467"
 draft_tag: "Female Side Character 6"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Edith Pembridge]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].

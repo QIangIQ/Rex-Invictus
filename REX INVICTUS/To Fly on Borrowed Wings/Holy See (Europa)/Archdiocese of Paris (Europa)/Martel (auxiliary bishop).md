@@ -16,7 +16,7 @@ nationality: "Gallic"
 gender: male
 first_appearance: "ch 277"
 draft_tag: "Male Side Character 115"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Martel (auxiliary bishop)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Archdiocese of Paris (Europa)]] of the [[Holy See (Europa)]].

@@ -14,7 +14,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 350"
 draft_tag: "Male Side Character 41"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Master Pennington]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].

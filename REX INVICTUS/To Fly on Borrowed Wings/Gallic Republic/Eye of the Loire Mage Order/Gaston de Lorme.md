@@ -14,7 +14,7 @@ nationality: "Gallic"
 gender: male
 first_appearance: "ch 372"
 draft_tag: "Male Side Character 33"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Gaston de Lorme]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Eye of the Loire Mage Order]] of the [[Gallic Republic]].

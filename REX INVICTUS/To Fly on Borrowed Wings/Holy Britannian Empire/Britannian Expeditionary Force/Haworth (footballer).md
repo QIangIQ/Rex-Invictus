@@ -14,7 +14,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 332"
 draft_tag: "Male Side Character 134"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Haworth (footballer)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

@@ -14,7 +14,7 @@ nationality: "Hispanian-born (Saxon service)"
 gender: male
 first_appearance: "ch328"
 draft_tag: "Male Side Character 83"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Valdés (Falkenstein butler)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[House of Falkenstein]] of the [[Saxon Empire]].

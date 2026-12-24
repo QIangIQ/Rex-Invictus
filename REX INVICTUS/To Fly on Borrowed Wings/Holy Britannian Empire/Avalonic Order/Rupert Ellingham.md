@@ -16,7 +16,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 409"
 draft_tag: "Male Side Character 14"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Rupert Ellingham]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Avalonic Order]] of the [[Holy Britannian Empire]].

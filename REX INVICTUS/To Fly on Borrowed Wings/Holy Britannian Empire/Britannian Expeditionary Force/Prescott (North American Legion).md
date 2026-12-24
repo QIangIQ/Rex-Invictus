@@ -15,7 +15,7 @@ nationality: "Britannian (North American Legion)"
 gender: male
 first_appearance: "ch 330"
 draft_tag: "Male Side Character 69"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Prescott (North American Legion)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

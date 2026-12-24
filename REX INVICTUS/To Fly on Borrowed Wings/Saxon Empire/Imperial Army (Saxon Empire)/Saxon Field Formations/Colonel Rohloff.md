@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 50"
 draft_tag: "Male Side Character 62"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Colonel Rohloff]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Field Formations]] of the [[Saxon Empire]].

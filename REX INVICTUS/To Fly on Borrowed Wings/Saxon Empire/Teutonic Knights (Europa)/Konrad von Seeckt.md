@@ -18,7 +18,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 35"
 draft_tag: "Male Side Character 1"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Konrad von Seeckt]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Teutonic Knights (Europa)]] of the [[Saxon Empire]].

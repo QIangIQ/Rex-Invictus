@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 106"
 draft_tag: "Male Side Character 49"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Benno Reinholt]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Civilians and Officials]] of the [[Saxon Empire]].

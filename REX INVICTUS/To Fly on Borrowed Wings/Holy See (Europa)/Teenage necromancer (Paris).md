@@ -15,7 +15,7 @@ nationality: "unknown"
 gender: not stated (referred to as 'he')
 first_appearance: "ch 366"
 draft_tag: "Side Character 5"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Teenage necromancer (Paris)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Holy See (Europa)]] of the [[Holy See (Europa)]].

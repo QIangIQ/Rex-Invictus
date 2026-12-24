@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 332"
 draft_tag: "Male Side Character 130"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Schaller (footballer)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon Field Formations]] of the [[Saxon Empire]].

@@ -15,7 +15,7 @@ nationality: "Britannian (Kent)"
 gender: male
 first_appearance: "ch 336"
 draft_tag: "Male Side Character 108"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Cuthbert (Britannian lieutenant)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

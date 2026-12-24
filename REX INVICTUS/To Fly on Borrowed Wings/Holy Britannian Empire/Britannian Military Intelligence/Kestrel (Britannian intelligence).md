@@ -14,7 +14,7 @@ nationality: "Britannian"
 gender: male (referred to as "he" in the text)
 first_appearance: "ch 394"
 draft_tag: "Side Character 1"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Kestrel (Britannian intelligence)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Military Intelligence]] of the [[Holy Britannian Empire]].

@@ -14,7 +14,7 @@ nationality: "Austrian"
 gender: male
 first_appearance: "ch 431"
 draft_tag: "Male Side Character 57"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Josef Hofer]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Austria-Hungary (Europa)]] of the [[Austria-Hungary (Europa)]].

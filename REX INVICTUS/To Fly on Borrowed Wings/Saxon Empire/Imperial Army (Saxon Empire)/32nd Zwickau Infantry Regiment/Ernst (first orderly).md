@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 18"
 draft_tag: "Male Side Character 43"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Ernst (first orderly)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[32nd Zwickau Infantry Regiment]] of the [[Saxon Empire]].

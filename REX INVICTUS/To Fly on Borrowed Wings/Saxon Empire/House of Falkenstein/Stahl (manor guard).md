@@ -13,7 +13,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 443"
 draft_tag: "Male Side Character 126"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Stahl (manor guard)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[House of Falkenstein]] of the [[Saxon Empire]].

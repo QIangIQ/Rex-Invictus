@@ -14,7 +14,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 238"
 draft_tag: "Male Side Character 36"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Colonel Reginald]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

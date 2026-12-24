@@ -14,7 +14,7 @@ nationality: "Czech"
 gender: male
 first_appearance: "ch 402"
 draft_tag: "Male Side Character 118"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Marek (Bohemian conscript)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Austria-Hungary (Europa)]] of the [[Austria-Hungary (Europa)]].

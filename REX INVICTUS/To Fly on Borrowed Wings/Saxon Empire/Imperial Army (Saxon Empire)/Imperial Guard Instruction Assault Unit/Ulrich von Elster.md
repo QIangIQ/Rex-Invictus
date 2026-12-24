@@ -14,7 +14,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 123"
 draft_tag: "Male Side Character 136"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Ulrich von Elster]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Imperial Guard Instruction Assault Unit]] of the [[Saxon Empire]].

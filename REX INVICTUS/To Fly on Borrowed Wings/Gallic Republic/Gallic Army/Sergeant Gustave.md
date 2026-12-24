@@ -13,7 +13,7 @@ nationality: "Gallic"
 gender: male
 first_appearance: "ch 270"
 draft_tag: "Male Side Character 110"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Sergeant Gustave]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Gallic Army]] of the [[Gallic Republic]].

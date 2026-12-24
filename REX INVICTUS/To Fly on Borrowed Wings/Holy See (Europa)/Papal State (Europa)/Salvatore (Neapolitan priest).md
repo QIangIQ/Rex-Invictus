@@ -14,7 +14,7 @@ nationality: "Neapolitan"
 gender: male
 first_appearance: "ch 455"
 draft_tag: "Male Side Character 119"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Salvatore (Neapolitan priest)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Papal State (Europa)]] of the [[Holy See (Europa)]].

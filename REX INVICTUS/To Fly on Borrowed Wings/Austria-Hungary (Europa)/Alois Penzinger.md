@@ -16,7 +16,7 @@ nationality: "Austrian (Tyrolean)"
 gender: male
 first_appearance: "ch 448"
 draft_tag: "Male Side Character 72"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Alois Penzinger]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Austria-Hungary (Europa)]] of the [[Austria-Hungary (Europa)]].

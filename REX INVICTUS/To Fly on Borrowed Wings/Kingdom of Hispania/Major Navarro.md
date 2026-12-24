@@ -14,7 +14,7 @@ nationality: "Hispanian"
 gender: male
 first_appearance: "ch 91"
 draft_tag: "Male Side Character 50"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Major Navarro]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Hispania]] of the [[Kingdom of Hispania]].

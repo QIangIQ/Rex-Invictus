@@ -14,7 +14,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 346"
 draft_tag: "Male Side Character 37"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Gaffer (Spell Jaeger captain)]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

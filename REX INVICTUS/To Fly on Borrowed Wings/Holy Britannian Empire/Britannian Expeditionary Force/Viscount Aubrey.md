@@ -13,7 +13,7 @@ nationality: "Britannian"
 gender: male
 first_appearance: "ch 341"
 draft_tag: "Male Side Character 60"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Viscount Aubrey]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Britannian Expeditionary Force]] of the [[Holy Britannian Empire]].

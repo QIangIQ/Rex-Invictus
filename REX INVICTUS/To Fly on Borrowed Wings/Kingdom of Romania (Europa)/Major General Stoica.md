@@ -14,7 +14,7 @@ nationality: "Romanian"
 gender: male
 first_appearance: "ch 473"
 draft_tag: "Male Side Character 65"
-updated: 2026-11-26
+updated: 2026-12-24
 ---
 
 **[[Major General Stoica]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Kingdom of Romania (Europa)]] of the [[Kingdom of Romania (Europa)]].

@@ -13,7 +13,7 @@ nationality: "Saxon"
 gender: male
 first_appearance: "ch 352"
 draft_tag: "Male Side Character 77"
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 **[[Colonel Engel]]** is a character in [[To Fly on Borrowed Wings]], placed under the [[Saxon General Staff and War College]] of the [[Saxon Empire]].
